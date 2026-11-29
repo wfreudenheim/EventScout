@@ -7909,5 +7909,172 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:18:40.679Z"
+  },
+  {
+    "id": "roulette-2026-12-10-darmstadt-at-80-festival-mivos-quartet-p",
+    "title": "Darmstadt at 80 Festival: Mivos Quartet plays Rebecca Saunders and Herbert Brun // GBSR Duo // Yaron Deutsch",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2026-12-10",
+    "time_start": "20:00",
+    "description": "Two evenings of the Darmstadt at 80 Festival bring together artists representing the radical spirit that continues to shape the landscape of contemporary music.",
+    "url": "https://roulette.org/event/darmstadt-at-80-festival-mivos-quartet-rebecca-saunders-herbert-brun-yaron-deutsch-gbsr-duo/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 3.1,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:20:16.582Z"
+  },
+  {
+    "id": "roulette-2026-12-18-aacm-nyc-celebrating-61-years-of-creativ",
+    "title": "AACM NYC: Celebrating 61 Years of Creative Music with Thurman Barker, The Rhythm Method, Noah Barker, and David Virelles",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2026-12-18",
+    "time_start": "20:00",
+    "description": "One of the longest-standing musicians' associations in the United States celebrates 61 years of fostering creative music.",
+    "url": "https://roulette.org/event/aacm-celebrating-61-years-of-creative-music-2/",
+    "price": "$35",
+    "format": "music",
+    "interest_score": 2.5,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:20:16.582Z"
+  },
+  {
+    "id": "national-sawdust-2027-04-28-national-sawdust-presents-silkroad-up-cl",
+    "title": "National Sawdust Presents: Silkroad Up-Close featuring Shane Shanahan Quartet and Edward Perez Trio with guest Mahya Hamedi",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-04-28",
+    "time_start": "19:30",
+    "description": "An intimate counterpart to Silkroad Ensemble's large-scale concerts, with members leading their own programs and tracing musical lineages across traditions.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shane-shanahan-quartet-and-edward-perez-trio-with-guest-mahya-hamedi",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:20:16.606Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-05-walking-tour-how-to-read-the-city",
+    "title": "Walking Tour: How to Read the City",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-05",
+    "time_start": "10:30",
+    "time_end": "12:30",
+    "description": "A guided walking tour teaching participants how to read the urban landscape, decoding the architectural and historical clues embedded in New York City's streets.",
+    "url": "https://calendar.aiany.org/2026/12/05/walking-tour-how-to-read-the-city/",
+    "format": "walk",
+    "interest_score": 3.5,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Architecture & Urbanism",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:20:16.616Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-03-historic-factory-modern-makers-a-tour-of",
+    "title": "Historic Factory, Modern Makers: A Tour of Adaptive Reuse in Action",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-03",
+    "description": "A tour exploring the adaptive reuse of a historic factory building, examining how industrial architecture is repurposed for contemporary use.",
+    "url": "https://calendar.aiany.org/2026/12/03/historic-factory-modern-makers-a-tour-of-adaptive-reuse-in-action/",
+    "format": "tour",
+    "interest_score": 3,
+    "tags": [
+      "adaptive-reuse"
+    ],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:20:16.616Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-04-reuse-as-repair-reframing-the-cultural-l",
+    "title": "Reuse as Repair: Reframing the Cultural Legacy of Complex Spaces",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-04",
+    "time_start": "09:00",
+    "time_end": "13:00",
+    "description": "A discussion on adaptive reuse as a form of repair, examining how communities reframe the cultural legacy of complex, contested built spaces.",
+    "url": "https://calendar.aiany.org/2026/12/04/reuse-as-repair-reframing-the-cultural-legacy-of-complex-spaces/",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [
+      "adaptive-reuse"
+    ],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:20:16.616Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-03-designing-across-a-lifetime",
+    "title": "Designing Across a Lifetime",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-03",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "A talk examining how New York City's aging population, projected to grow 40% among those 65 and older between 2010 and 2040, is reshaping housing and design priorities.",
+    "url": "https://calendar.aiany.org/2026/12/03/designing-across-a-lifetime/",
+    "format": "talk",
+    "interest_score": 2.5,
+    "tags": [
+      "housing"
+    ],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:20:16.616Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-02-idkc-town-hall-the-architecture-of-relig",
+    "title": "IDKC Town Hall: The Architecture of Religious Growth in the USA",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-02",
+    "description": "A town hall discussion on the architecture of religious institutional growth in the United States, presented elsewhere and listed via the Center for Architecture calendar.",
+    "url": "https://calendar.aiany.org/2026/12/02/idkc-town-hall-the-architecture-of-religious-growth-in-the-usa/",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:20:16.616Z"
   }
 ]
