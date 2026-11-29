@@ -7052,5 +7052,782 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-25T08:27:37.263Z"
+  },
+  {
+    "id": "la-mama-2026-11-29-mirrored-pool-puppet-festival-2026-",
+    "title": "Mirrored Pool (Puppet Festival 2026)",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2026-11-29",
+    "time_start": null,
+    "time_end": null,
+    "description": "Tom Lee, Matthew Duvall, and Lisa Kaplan's puppetry meditation on humanity's place in the universe, part of La MaMa's Puppet Festival 2026.",
+    "url": "https://www.lamama.org",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Worldbuilding & Speculative Design"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.184Z"
+  },
+  {
+    "id": "la-mama-2026-12-03-en-mer-avec-louise-bourgeois",
+    "title": "En Mer Avec Louise Bourgeois",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2026-12-03",
+    "time_start": null,
+    "time_end": null,
+    "description": "A theatrical/puppetry work engaging with the art and legacy of sculptor Louise Bourgeois, running Dec 3-6 at La MaMa.",
+    "url": "https://www.lamama.org",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.184Z"
+  },
+  {
+    "id": "la-mama-2026-12-03-husks-from-iran",
+    "title": "Husks from Iran",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2026-12-03",
+    "time_start": null,
+    "time_end": null,
+    "description": "A new performance work at La MaMa, running Dec 3-6, exploring Iranian diaspora themes.",
+    "url": "https://www.lamama.org",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [
+      "diaspora"
+    ],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.184Z"
+  },
+  {
+    "id": "la-mama-2026-12-10-allegra-the-cello-in-movements-a-new-ope",
+    "title": "Allegra & the Cello, In Movements, A New Opera",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2026-12-10",
+    "time_start": null,
+    "time_end": null,
+    "description": "New opera by Catherine Filloux (libretto) and Julia Schwartz (music) about the first female doctor to take the stage in opera, set amid a pretrial discovery; stage run Dec 10-20 at La MaMa.",
+    "url": "https://www.lamama.org",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.184Z"
+  },
+  {
+    "id": "la-mama-2026-12-04-to-the-playground",
+    "title": "To The Playground",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2026-12-04",
+    "time_start": null,
+    "time_end": null,
+    "description": "A new work at La MaMa running Dec 4-20.",
+    "url": "https://www.lamama.org",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.184Z"
+  },
+  {
+    "id": "union-docs-2026-12-04-in-the-garden-of-shadows-animated-shorts",
+    "title": "In the Garden of Shadows: Animated Shorts from Iran",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2026-12-04",
+    "time_start": "19:30",
+    "time_end": null,
+    "description": "Program of animated shorts curated by Hoda Ramy and Naghmeh Farzaneh, co-presented with ArteEast and Emruz Film Festival, exploring memory, migration, and political repression through animation.",
+    "url": "https://uniondocs.org",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "animation",
+      "film-festival"
+    ],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Language & Culture",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.198Z"
+  },
+  {
+    "id": "union-docs-2026-12-10-first-things-first-audio-performance-lab",
+    "title": "First Things First: Audio & Performance Lab Showcase (Night 1)",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2026-12-10",
+    "time_start": "19:30",
+    "time_end": null,
+    "description": "Live audio-driven performances by the 8 artists of UnionDocs' Audio & Performance Lab, presented with Audio Flux in a Fluxus-inspired showcase of experimental sound storytelling. Free.",
+    "url": "https://uniondocs.org",
+    "price": "free",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.198Z"
+  },
+  {
+    "id": "union-docs-2026-12-11-first-things-first-audio-performance-lab",
+    "title": "First Things First: Audio & Performance Lab Showcase (Night 2)",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2026-12-11",
+    "time_start": "19:30",
+    "time_end": null,
+    "description": "Second night of live audio-driven performances by the UnionDocs Audio & Performance Lab cohort. Free.",
+    "url": "https://uniondocs.org",
+    "price": "free",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.198Z"
+  },
+  {
+    "id": "union-docs-2026-12-06-the-question-of-the-real-finding-form-in",
+    "title": "The Question of the Real: Finding Form in Practice with Sameera Jain",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2026-12-06",
+    "time_start": "14:00",
+    "time_end": null,
+    "description": "Filmmaker Sameera Jain discusses experimental nonfiction cinema and the pedagogy of documentary form, drawing on her Fulbright-Nehru research.",
+    "url": "https://uniondocs.org",
+    "price": "varies",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.198Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-04-what-is-the-city-but-the-people-",
+    "title": "What is the City but the People?",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-04",
+    "time_start": null,
+    "time_end": null,
+    "description": "Guest-programmed series by Lauren Lee White surveying NYC life, housing crisis, displacement, and surveillance through film, running Dec 4-14.",
+    "url": "https://anthologyfilmarchives.org",
+    "price": "varies",
+    "format": "festival",
+    "interest_score": 4,
+    "tags": [
+      "housing"
+    ],
+    "matched_categories": [
+      "Architecture & Urbanism",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.206Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-01-doppelganger-presences-doppelganger-",
+    "title": "Doppelganger (Presences + Doppelganger)",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-01",
+    "time_start": "18:45",
+    "time_end": null,
+    "description": "Joe Gibbons's long-term portrait project PRESENCES paired with Peggy Ahwesh's DOPPELGANGER, a Super 8 portrait of trauma and memory in postwar Berlin.",
+    "url": "https://anthologyfilmarchives.org",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.206Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2026-12-05-kevin-jerome-everson-universal-blur",
+    "title": "Kevin Jerome Everson: Universal Blur",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2026-12-05",
+    "time_start": null,
+    "time_end": null,
+    "description": "Workshop with filmmaker/photographer Kevin Jerome Everson creating an animated short from 16mm and Super 8 film, part of the MAKE WITH series at Little Valley School.",
+    "url": "https://www.filmlinc.org",
+    "price": "varies",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.213Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2026-12-17-marine-atlan-in-person-la-gradiva-q-a",
+    "title": "Marine Atlan in Person: La Gradiva Q&A",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2026-12-17",
+    "time_start": "18:30",
+    "time_end": null,
+    "description": "Director Marine Atlan in person for a Q&A following her feature debut La Gradiva, an NYFF64 Main Slate selection.",
+    "url": "https://www.filmlinc.org",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.213Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2026-12-03-free-screening-the-virgin-of-the-quarry-",
+    "title": "Free Screening: The Virgin of the Quarry Lake",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2026-12-03",
+    "time_start": null,
+    "time_end": null,
+    "description": "Argentina's official Academy Awards entry, screened free at Espacio de Culturas at NYU.",
+    "url": "https://www.filmlinc.org",
+    "price": "free",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.213Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2026-12-06-dash-shaw-blank-pages",
+    "title": "Dash Shaw: Blank Pages",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2026-12-06",
+    "time_start": null,
+    "time_end": null,
+    "description": "Cartoonist and filmmaker Dash Shaw leads a panel-to-panel drawing workshop at Little Valley School (also Dec 13, 20).",
+    "url": "https://www.filmlinc.org",
+    "price": "varies",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.213Z"
+  },
+  {
+    "id": "japan-society-2026-12-04-nikkatsu-s-golden-age-of-eros",
+    "title": "Nikkatsu's Golden Age of Eros",
+    "venue_id": "japan-society",
+    "venue_name": "Japan Society",
+    "date": "2026-12-04",
+    "time_start": null,
+    "time_end": null,
+    "description": "Film series surveying Nikkatsu studio's erotic film output, running Dec 4-6.",
+    "url": "https://www.japansociety.org",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.221Z"
+  },
+  {
+    "id": "japan-society-2026-12-08-b-nenkai-year-end-toast",
+    "title": "Bōnenkai: Year-End Toast",
+    "venue_id": "japan-society",
+    "venue_name": "Japan Society",
+    "date": "2026-12-08",
+    "time_start": "18:30",
+    "time_end": null,
+    "description": "Japan Society's traditional year-end 'forget-the-year' party with izakaya food and drink and a visit to the Inokuma NYC Salon gallery exhibition.",
+    "url": "https://www.japansociety.org",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.221Z"
+  },
+  {
+    "id": "japan-society-2026-12-05-public-lecture-post-war-japan-to-the-pre",
+    "title": "Public Lecture: Post-War Japan to the Present",
+    "venue_id": "japan-society",
+    "venue_name": "Japan Society",
+    "date": "2026-12-05",
+    "time_start": "09:30",
+    "time_end": null,
+    "description": "Free virtual public lecture on Japanese history from the postwar period to today.",
+    "url": "https://www.japansociety.org",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture",
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.221Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-06-desperately-seeking-susan-with-susan-sei",
+    "title": "Desperately Seeking Susan, with Susan Seidelman in Conversation",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-06",
+    "time_start": "13:00",
+    "time_end": null,
+    "description": "Director Susan Seidelman discusses her 1985 downtown NYC cult classic with The New Yorker's Rachel Syme, part of the New York Stories series.",
+    "url": "https://www.movingimage.org",
+    "price": "free",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.228Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-03-full-metal-jacket-35mm-with-vincent-d-on",
+    "title": "Full Metal Jacket (35mm) with Vincent D'Onofrio and Matthew Modine in Person",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-03",
+    "time_start": "19:00",
+    "time_end": null,
+    "description": "Special 35mm screening of Kubrick's Vietnam drama with stars Vincent D'Onofrio and Matthew Modine in person, part of the Kubrick retrospective.",
+    "url": "https://www.movingimage.org",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.228Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-05-anitomo-nye-anime-rewind",
+    "title": "AniTOMO NYE Anime Rewind",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-05",
+    "time_start": "15:30",
+    "time_end": null,
+    "description": "Live panel of digital content creators discussing 2026's most popular anime, with cosplay contest and giveaways.",
+    "url": "https://www.movingimage.org",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.228Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-06-gunpla-builders-day",
+    "title": "GUNPLA Builders Day",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-06",
+    "time_start": "13:00",
+    "time_end": "18:00",
+    "description": "Second annual model-kit-building day inspired by Mobile Suit Gundam and other franchises.",
+    "url": "https://www.movingimage.org",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech",
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.228Z"
+  },
+  {
+    "id": "triple-canopy-2026-12-11-holiday-party-2026-with-signal-route-lou",
+    "title": "Holiday Party 2026 with Signal Route & Louis Osmosis",
+    "venue_id": "triple-canopy",
+    "venue_name": "Triple Canopy",
+    "date": "2026-12-11",
+    "time_start": "21:30",
+    "time_end": "01:00",
+    "description": "Triple Canopy's holiday party featuring a 'bootleg aurora borealis' installation by artist Louis Osmosis and DJ/live sets from Signal Route artists Arsene, Fabiola, and Sweater On Polo.",
+    "url": "https://canopycanopycanopy.com",
+    "price": "$10",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [
+      "installation"
+    ],
+    "matched_categories": [
+      "Art & Technology",
+      "Sound & Music",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.236Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-12-press-play",
+    "title": "Press Play",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-12",
+    "time_start": "12:00",
+    "time_end": "19:00",
+    "description": "Pioneer Works' annual small-press and art-book fair, this year themed 'Crashout', with a full talks program including a discussion on Adderall culture; Saturday ticketed, Sunday free.",
+    "url": "https://www.pioneerworks.org",
+    "price": "varies",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.243Z"
+  },
+  {
+    "id": "columbia-gsapp-2027-02-05-columbia-gsapp-world-conference-on-housi",
+    "title": "Columbia GSAPP World Conference on Housing",
+    "venue_id": "columbia-gsapp",
+    "venue_name": "Columbia GSAPP",
+    "date": "2027-02-05",
+    "time_start": "09:00",
+    "time_end": "18:00",
+    "description": "Six panels of designers, policymakers, activists, elected officials, researchers, and housing practitioners discussing responses to the housing crisis in New York and worldwide, presenting research led by Juan Herreros.",
+    "url": "https://www.arch.columbia.edu",
+    "price": "free",
+    "format": "conference",
+    "interest_score": 4,
+    "tags": [
+      "housing"
+    ],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.249Z"
+  },
+  {
+    "id": "brooklyn-rail-2026-12-01-the-new-social-environment-olivia-reavey",
+    "title": "The New Social Environment: Olivia Reavey — Distension",
+    "venue_id": "brooklyn-rail",
+    "venue_name": "The Brooklyn Rail",
+    "date": "2026-12-01",
+    "time_start": "13:00",
+    "time_end": null,
+    "description": "Zoom conversation between artist Olivia Reavey and Justine Kurland on Reavey's exhibition Distension at Thomas Erben Gallery.",
+    "url": "https://brooklynrail.org",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.257Z"
+  },
+  {
+    "id": "brooklyn-rail-2026-12-03-the-new-social-environment-brice-marden-",
+    "title": "The New Social Environment: Brice Marden — I Am Plane Image",
+    "venue_id": "brooklyn-rail",
+    "venue_name": "The Brooklyn Rail",
+    "date": "2026-12-03",
+    "time_start": "13:00",
+    "time_end": null,
+    "description": "Zoom conversation on painter Brice Marden's exhibition at Gagosian with art historians and artists.",
+    "url": "https://brooklynrail.org",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.257Z"
+  },
+  {
+    "id": "brooklyn-rail-2026-12-04-lee-krasner-the-long-view-1978-",
+    "title": "Lee Krasner: The Long View (1978)",
+    "venue_id": "brooklyn-rail",
+    "venue_name": "The Brooklyn Rail",
+    "date": "2026-12-04",
+    "time_start": null,
+    "time_end": null,
+    "description": "Virtual screening of Barbara Rose's 1978 documentary on painter Lee Krasner's life and work.",
+    "url": "https://brooklynrail.org",
+    "price": "free",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Contemporary Art",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.257Z"
+  },
+  {
+    "id": "barbes-2026-12-03-imal-gnawa",
+    "title": "Imal Gnawa",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-03",
+    "time_start": "22:00",
+    "time_end": null,
+    "description": "A contemporary take on traditional Moroccan Gnawa music.",
+    "url": "https://www.barbesbrooklyn.com",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "gnawa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.264Z"
+  },
+  {
+    "id": "barbes-2026-12-02-mamady-kouyate-s-mandingo-ambassadors",
+    "title": "Mamady Kouyate's Mandingo Ambassadors",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-02",
+    "time_start": "22:00",
+    "time_end": null,
+    "description": "Guinean 70s funk from a master of the legendary Syliphone label.",
+    "url": "https://www.barbesbrooklyn.com",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.264Z"
+  },
+  {
+    "id": "barbes-2026-12-06-clube-do-choro-with-regional-samauma",
+    "title": "Clube do Choro with Regional Samauma",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-06",
+    "time_start": "15:30",
+    "time_end": null,
+    "description": "Weekly choro jam with a rotating cast of Brazilian musicians.",
+    "url": "https://www.barbesbrooklyn.com",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.264Z"
+  },
+  {
+    "id": "barbes-2026-12-06-stephane-wrembel-django-l-impressionnist",
+    "title": "Stephane Wrembel: Django L'Impressionniste",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-06",
+    "time_start": "18:00",
+    "time_end": null,
+    "description": "Gypsy jazz master Stephane Wrembel performs the complete cycle of Django Reinhardt's solo-guitar improvisations, treated as classical preludes influenced by Ravel and Debussy.",
+    "url": "https://www.barbesbrooklyn.com",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.264Z"
+  },
+  {
+    "id": "barbes-2026-12-06-daisy-castro",
+    "title": "Daisy Castro",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-06",
+    "time_start": "22:00",
+    "time_end": null,
+    "description": "Virtuoso violinist Daisy Castro hopscotches between Gypsy jazz, Arabic, and Balkan music.",
+    "url": "https://www.barbesbrooklyn.com",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "balkan"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.264Z"
+  },
+  {
+    "id": "electronic-arts-intermix-2026-12-08-heaven-earth-catalog-release",
+    "title": "Heaven+Earth Catalog Release",
+    "venue_id": "electronic-arts-intermix",
+    "venue_name": "Electronic Arts Intermix",
+    "date": "2026-12-08",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "US launch of a catalog documenting John Sanborn and ionee Waterhouse's immersive multimedia installation blending baroque stucco scans, facial scans of local residents, and AI/digital tech discourse; Sanborn present with signed catalogs.",
+    "url": "https://www.eai.org",
+    "price": "free",
+    "format": "opening",
+    "interest_score": 4,
+    "tags": [
+      "installation"
+    ],
+    "matched_categories": [
+      "Art & Technology",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.271Z"
+  },
+  {
+    "id": "roulette-2026-12-05-remembering-kit-fitzgerald-a-memorial-sc",
+    "title": "Remembering Kit Fitzgerald: A Memorial Screening",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2026-12-05",
+    "time_start": "19:00",
+    "time_end": null,
+    "description": "Roulette, with EAI, celebrates pioneering video artist Kit Fitzgerald with two US premieres, including a live video performance with composer Peter Gordon; free livestream at 8pm.",
+    "url": "https://www.eai.org",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "video-art"
+    ],
+    "matched_categories": [
+      "Art & Technology",
+      "Sound & Music",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:14:36.279Z"
   }
 ]
