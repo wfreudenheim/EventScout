@@ -1,36 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "the-brick",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-04T07:36:34.673Z",
-    "completed_at": "2026-11-04T07:36:34.673Z",
-    "events_found": 2,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "white-columns",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-04T07:36:34.710Z",
-    "completed_at": "2026-11-04T07:36:34.710Z",
-    "events_found": 6,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "whitney",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-04T07:37:29.538Z",
-    "completed_at": "2026-11-04T07:37:29.538Z",
-    "events_found": 3,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "wonderville",
     "scrape_tier_used": 3,
     "started_at": "2026-11-04T07:37:29.566Z",
@@ -4997,6 +4967,36 @@
     "started_at": "2026-11-29T08:18:40.699Z",
     "completed_at": "2026-11-29T08:18:40.699Z",
     "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "wonderville",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:19:09.303Z",
+    "completed_at": "2026-11-29T08:19:09.303Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "nyu-game-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:19:09.311Z",
+    "completed_at": "2026-11-29T08:19:09.311Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "abrons-arts-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:19:09.317Z",
+    "completed_at": "2026-11-29T08:19:09.317Z",
+    "events_found": 3,
     "events_new": 0,
     "status": "completed"
   }
