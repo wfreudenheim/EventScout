@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "chocolate-factory",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-04T07:23:17.011Z",
-    "completed_at": "2026-11-04T07:23:17.011Z",
-    "events_found": 4,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "city-reliquary",
     "scrape_tier_used": 3,
     "started_at": "2026-11-04T07:23:17.031Z",
@@ -4998,6 +4988,16 @@
     "completed_at": "2026-11-25T08:27:37.299Z",
     "events_found": 1,
     "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "union-docs",
+    "scrape_tier_used": 2,
+    "started_at": "2026-11-29T06:40:48.883Z",
+    "completed_at": "2026-11-29T06:40:48.883Z",
+    "events_found": 0,
+    "events_new": 0,
     "status": "completed"
   }
 ]
