@@ -1093,22 +1093,6 @@
     "discovered_at": "2026-10-07T07:32:03.559Z"
   },
   {
-    "id": "la-mama-2026-11-27-a-view-from-the-bridge",
-    "title": "A View From the Bridge",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-11-27",
-    "description": "Arthur Miller's classic drama comes to La MaMa, announced as a future production.",
-    "url": "https://viewfromthebridgeplay.com/",
-    "format": "performance",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-07T07:36:31.685Z"
-  },
-  {
     "id": "the-brick-2026-12-03-letters-from-tyra",
     "title": "Letters from Tyra",
     "venue_id": "the-brick",
@@ -2313,23 +2297,6 @@
     "discovered_at": "2026-11-01T07:19:24.271Z"
   },
   {
-    "id": "film-at-lincoln-center-2026-11-25-all-of-a-sudden",
-    "title": "All of a Sudden",
-    "venue_id": "film-at-lincoln-center",
-    "venue_name": "Film at Lincoln Center",
-    "date": "2026-11-25",
-    "description": "Ryûsuke Hamaguchi's NYFF64 Main Slate film about a nursing home director promoting a radical new care program, with Virginie Efira and Tao Okamoto sharing Cannes' Best Actress prize. Opens Nov 25.",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-01T07:19:24.295Z"
-  },
-  {
     "id": "bitforms-2027-01-09-lajun-mcmillian-to-see-for-oneself",
     "title": "LaJuné McMillian: To See for Oneself",
     "venue_id": "bitforms",
@@ -2350,45 +2317,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-01T07:19:46.536Z"
-  },
-  {
-    "id": "microscope-gallery-2026-11-28-marni-kotak-america-on-the-dark-side-of-",
-    "title": "Marni Kotak: America on the Dark Side of the Moon",
-    "venue_id": "microscope-gallery",
-    "venue_name": "Microscope Gallery",
-    "date": "2026-11-28",
-    "description": "A solo exhibition by performance artist Marni Kotak, presented by Microscope Gallery at Grace Exhibition Space. Runs October 22 through November 28, 2026.",
-    "url": "https://microscopegallery.com/marni-kotak-america-on-the-dark-side-of-the-moon/",
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [
-      "performance-art"
-    ],
-    "matched_categories": [
-      "Contemporary art",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-01T07:19:46.549Z"
-  },
-  {
-    "id": "cooper-union-2026-11-25-publishing-architecture-at-the-cooper-un",
-    "title": "Publishing Architecture at the Cooper Union",
-    "venue_id": "cooper-union",
-    "venue_name": "Cooper Union",
-    "date": "2026-11-25",
-    "description": "An exhibition examining the history and practice of architectural publishing at Cooper Union. Runs October 29 through November 25, 2026.",
-    "url": "https://cooper.edu/index.php/events-and-exhibitions/exhibitions/publishing-architecture-cooper-union",
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-01T07:19:46.568Z"
   },
   {
     "id": "printed-matter-2026-12-05-homes-for-people-not-for-profit-window-i",
@@ -2608,27 +2536,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-04T07:26:13.503Z"
-  },
-  {
-    "id": "poetry-project-2026-11-25-weakness-and-strength-five-session-works",
-    "title": "Weakness and Strength: Five-Session Workshop with Benjamin Krusling",
-    "venue_id": "poetry-project",
-    "venue_name": "The Poetry Project",
-    "date": "2026-11-25",
-    "time_start": "19:00",
-    "time_end": "21:00",
-    "description": "A five-session writing workshop led by poet Benjamin Krusling, running October 28 through November 25, 2026.",
-    "url": "https://www.poetryproject.org/events/weakness-and-strength-five-session-workshop-with-benjamin-krusling",
-    "price": "$200",
-    "format": "workshop",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-04T07:33:55.788Z"
   },
   {
     "id": "poetry-project-2026-12-01-friendly-criticism-5-session-writing-wor",
@@ -3011,26 +2918,6 @@
     "discovered_at": "2026-11-11T08:19:07.894Z"
   },
   {
-    "id": "nitehawk-2026-11-28-the-last-waltz",
-    "title": "The Last Waltz",
-    "venue_id": "nitehawk",
-    "venue_name": "Nitehawk Cinema",
-    "date": "2026-11-28",
-    "description": "Martin Scorsese's documentary on The Band's final performance, Nitehawk's November Classic Pictures brunch pick.",
-    "format": "screening",
-    "interest_score": 2.1,
-    "tags": [
-      "documentary"
-    ],
-    "matched_categories": [
-      "Film & Cinema",
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-11T08:19:07.907Z"
-  },
-  {
     "id": "mono-no-aware-2026-12-02-mono-no-aware-xx-expanded-cinema-arts-fe",
     "title": "Mono No Aware XX: Expanded Cinema Arts Festival",
     "venue_id": "mono-no-aware",
@@ -3330,47 +3217,6 @@
     "discovered_at": "2026-11-11T08:31:11.135Z"
   },
   {
-    "id": "green-wood-2026-11-28-green-wood-after-hours",
-    "title": "Green-Wood After Hours",
-    "venue_id": "green-wood",
-    "venue_name": "Green-Wood Cemetery",
-    "date": "2026-11-28",
-    "time_start": "17:00",
-    "time_end": "19:00",
-    "description": "An after-dark walking tour through Green-Wood's history, legends, and secrets, including access to the normally locked Catacombs.",
-    "url": "https://www.green-wood.com/event/green-wood-after-hours-61/",
-    "format": "tour",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & Urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-11T08:31:31.333Z"
-  },
-  {
-    "id": "terraza-7-2026-11-28-xiomara-torres-la-voz-del-mar-colombian-",
-    "title": "Xiomara Torres | \"La Voz del Mar\" | Colombian Pacific Coast Music",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-11-28",
-    "description": "Vocalist Xiomara Torres performs traditional music from Colombia's Pacific coast.",
-    "url": "https://www.terraza7.com/detalles-y-registro/xiomara-torres-la-voz-del-mar-colombian-pacific-coast-music-first-set-4",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [
-      "traditional-music"
-    ],
-    "matched_categories": [
-      "Experimental Music",
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-11T08:31:31.391Z"
-  },
-  {
     "id": "terraza-7-2026-12-08-dan-neville-sextet-jazz-inspired-by-colo",
     "title": "Dan Neville Sextet | Jazz Inspired by Colombia's Pacific Coast",
     "venue_id": "terraza-7",
@@ -3613,27 +3459,6 @@
     "discovered_at": "2026-11-15T08:15:59.211Z"
   },
   {
-    "id": "film-forum-2026-11-25-all-of-a-sudden-film-forum-run-",
-    "title": "All of a Sudden (Film Forum run)",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-11-25",
-    "time_start": null,
-    "time_end": null,
-    "description": "Ryusuke Hamaguchi's latest film starring Virginie Efira as a nursing-home director whose life shifts after meeting a Japanese playwright, both reckoning with their remaining time.",
-    "url": "",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:15:59.231Z"
-  },
-  {
     "id": "maysles-documentary-center-2026-12-02-the-cool-world",
     "title": "The Cool World",
     "venue_id": "maysles-documentary-center",
@@ -3815,50 +3640,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-15T08:18:18.611Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-27-andy-warhol-s-screen-tests-conrad-ventur",
-    "title": "Andy Warhol's 'Screen Tests' + Conrad Ventur's 'Screen Tests Revisited', Pgm 1",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-27",
-    "time_start": "18:30",
-    "description": "A pairing of Andy Warhol's iconic 1960s Screen Tests portrait films with artist Conrad Ventur's contemporary revisitation of the same subjects.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62293",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Contemporary Art",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:20:26.858Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-27-andy-warhol-s-screen-tests-conrad-ventur",
-    "title": "Andy Warhol's 'Screen Tests' + Conrad Ventur's 'Screen Tests Revisited', Pgm 2",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-27",
-    "time_start": "20:45",
-    "description": "A pairing of Andy Warhol's iconic 1960s Screen Tests portrait films with artist Conrad Ventur's contemporary revisitation of the same subjects.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62296",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Contemporary Art",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:20:26.858Z"
   },
   {
     "id": "simons-foundation-2026-12-04-shades-of-blue",
@@ -4645,26 +4426,6 @@
     "discovered_at": "2026-11-18T08:13:18.512Z"
   },
   {
-    "id": "brooklyn-rail-2026-11-25-screening-paint-me-a-road-out-of-here-20",
-    "title": "Screening: Paint Me a Road Out of Here (2024)",
-    "venue_id": "brooklyn-rail",
-    "venue_name": "The Brooklyn Rail",
-    "date": "2026-11-25",
-    "description": "Documentary following artists Faith Ringgold and Mary Enoch Elizabeth Baxter and the 50-year journey of \"For the Women's House\" from Rikers Island to the Brooklyn Museum.",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [
-      "documentary"
-    ],
-    "matched_categories": [
-      "Film & Cinema",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:13:18.523Z"
-  },
-  {
     "id": "vera-list-center-2026-12-12-war-trash-symposium",
     "title": "War Trash Symposium",
     "venue_id": "vera-list-center",
@@ -4795,45 +4556,6 @@
     "source_agent": "aggregator:eventbrite",
     "status": "staged",
     "discovered_at": "2026-11-18T08:17:15.266Z"
-  },
-  {
-    "id": "nyc-resistor-2026-11-27-synthesizer-night-nyc-resistor",
-    "title": "Synthesizer Night @ NYC Resistor",
-    "venue_id": "nyc-resistor",
-    "venue_name": "NYC Resistor",
-    "date": "2026-11-27",
-    "description": "Gathering musicians, enthusiasts, and curious minds to connect, collaborate, and share their passion for synthesis. BYO synth encouraged!",
-    "url": "https://www.eventbrite.com/e/synthesizer-night-nyc-resistor-tickets-2004492689594",
-    "format": "other",
-    "interest_score": 4,
-    "tags": [
-      "synthesizer"
-    ],
-    "matched_categories": [
-      "Hackerspaces & Creative Tech",
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:17:15.813Z"
-  },
-  {
-    "id": "nyc-resistor-2026-11-25-nycresistor-ham-radio-club",
-    "title": "NYCResistor Ham Radio Club",
-    "venue_id": "nyc-resistor",
-    "venue_name": "NYC Resistor",
-    "date": "2026-11-25",
-    "description": "Monthly Amateur Radio club meeting of NYCResistor",
-    "url": "https://www.eventbrite.com/e/nycresistor-ham-radio-club-tickets-1633091463529",
-    "format": "workshop",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Hackerspaces & Creative Tech"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:17:15.815Z"
   },
   {
     "id": "nyc-resistor-2026-11-29-still-life-painting-masks-on-",
@@ -4983,25 +4705,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-18T08:22:09.861Z"
-  },
-  {
-    "id": "wonderville-2026-11-25-killer-queen-open-hive-night",
-    "title": "Killer Queen Open Hive Night",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-11-25",
-    "time_start": "20:00",
-    "description": "Open hive night for Killer Queen, the multiplayer arcade cabinet game, at Wonderville's Brooklyn arcade.",
-    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-11-25-26",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Games & Interactive"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:22:22.429Z"
   },
   {
     "id": "wonderville-2026-11-29-song-for-medusa-book-release-party",
@@ -5162,29 +4865,6 @@
     "discovered_at": "2026-11-18T08:22:22.472Z"
   },
   {
-    "id": "anthology-film-archives-2026-11-28-ec-jennings-kirsanoff",
-    "title": "EC: JENNINGS / KIRSANOFF",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-28",
-    "time_start": "17:15",
-    "description": "Essential Cinema program pairing British documentary pioneer Humphrey Jennings with French avant-garde silent filmmaker Dimitri Kirsanoff.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62236",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [
-      "documentary",
-      "silent-film"
-    ],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:23:00.959Z"
-  },
-  {
     "id": "anthology-film-archives-2026-11-30-cin-maton-program-2",
     "title": "CINÉMATON, PROGRAM 2",
     "venue_id": "anthology-film-archives",
@@ -5331,26 +5011,6 @@
     "discovered_at": "2026-11-18T08:27:44.740Z"
   },
   {
-    "id": "green-wood-2026-11-27-post-turkey-day-walking-tour",
-    "title": "Post Turkey Day Walking Tour",
-    "venue_id": "green-wood",
-    "venue_name": "Green-Wood Cemetery",
-    "date": "2026-11-27",
-    "time_start": "13:00",
-    "time_end": "15:00",
-    "description": "A post-Thanksgiving walking tour of Green-Wood Cemetery's grounds and history.",
-    "url": "https://www.green-wood.com/event/post-turkey-day-walking-tour-6/",
-    "format": "tour",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & Urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:27:44.740Z"
-  },
-  {
     "id": "terraza-7-2026-11-29-pipiris-nights-new-york-venezuelan-jorop",
     "title": "Pipiris Nights | New York Venezuelan Joropo",
     "venue_id": "terraza-7",
@@ -5367,42 +5027,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-18T08:27:44.756Z"
-  },
-  {
-    "id": "terraza-7-2026-11-25-baden-goyo-trio-venezuelan-jazz",
-    "title": "Baden Goyo Trio | Venezuelan Jazz",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-11-25",
-    "description": "Baden Goyo Trio performs Venezuelan jazz across two sets at Terraza 7.",
-    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-venezuelan-jazz-first-set-2",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:27:44.755Z"
-  },
-  {
-    "id": "terraza-7-2026-11-27-helio-alves-trio-brazilian-jazz",
-    "title": "Helio Alves Trio | Brazilian Jazz",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-11-27",
-    "description": "Helio Alves Trio performs Brazilian jazz across two sets at Terraza 7.",
-    "url": "https://www.terraza7.com/detalles-y-registro/helio-alves-trio-brazilian-jazz-first-set-9",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:27:44.755Z"
   },
   {
     "id": "terraza-7-2026-12-02-anarcoafeminado-by-chico-raro-political-",
@@ -5850,65 +5474,6 @@
     "discovered_at": "2026-11-22T08:19:15.784Z"
   },
   {
-    "id": "bard-graduate-center-2026-11-26-gallery-tour-goddesses-in-the-machine-fa",
-    "title": "Gallery Tour: Goddesses in the Machine: Fashion in American Silent Film",
-    "venue_id": "bard-graduate-center",
-    "venue_name": "Bard Graduate Center",
-    "date": "2026-11-26",
-    "time_start": "12:30",
-    "time_end": "13:15",
-    "description": "A weekly Thursday docent-led tour of Bard Graduate Center's exhibition on fashion in American silent film, led by a BGC gallery educator.",
-    "format": "tour",
-    "interest_score": 2.1,
-    "tags": [
-      "silent-film"
-    ],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.794Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-27-13-most-beautiful-screen-tests-revisited",
-    "title": "13 Most Beautiful / Screen Tests Revisited: Mario Montez (Program 1)",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-27",
-    "time_start": "18:30",
-    "description": "Andy Warhol's 1960s silent Screen Test film portraits paired with Conrad Ventur's 21st-century restagings of the same sitters, a poetic meditation on time and portraiture. Part of the Faces: Moving-Image Portraiture series.",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Experimental animation/video art/moving image",
-      "Film & cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.803Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-28-film-no-5-smile-fluxfilm-no-16-bottoms",
-    "title": "Film No. 5 (Smile) + Fluxfilm No. 16: Bottoms",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-28",
-    "time_start": "20:00",
-    "description": "Yoko Ono and John Lennon's high-speed-camera meditation on Lennon's face, paired with Ono's Fluxus-era Fluxfilm No. 16. Part of the Faces: Moving-Image Portraiture series.",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Experimental animation/video art/moving image",
-      "Film & cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.803Z"
-  },
-  {
     "id": "anthology-film-archives-2026-11-30-galaxie",
     "title": "Galaxie",
     "venue_id": "anthology-film-archives",
@@ -5970,28 +5535,6 @@
     "discovered_at": "2026-11-22T08:19:15.803Z"
   },
   {
-    "id": "anthology-film-archives-2026-11-25-zorn-iii-amalric-zorn-",
-    "title": "ZORN III (Amalric <-> Zorn)",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-25",
-    "time_start": "18:45",
-    "description": "Mathieu Amalric's 2022 documentary portrait of composer John Zorn, following soprano Barbara Hannigan's rehearsals of Zorn's song cycle. Part of the Amalric <-> Zorn series on filmmaker Mathieu Amalric's collaborations with musician John Zorn.",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [
-      "documentary"
-    ],
-    "matched_categories": [
-      "Experimental/electronic music & sound art",
-      "Film & cinema",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.804Z"
-  },
-  {
     "id": "anthology-film-archives-2026-12-04-every-contact-leaves-a-trace",
     "title": "Every Contact Leaves a Trace",
     "venue_id": "anthology-film-archives",
@@ -6007,25 +5550,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-22T08:19:15.803Z"
-  },
-  {
-    "id": "museum-of-moving-image-2026-11-26-momi-lab-public-tour",
-    "title": "MoMI LAB Public Tour",
-    "venue_id": "museum-of-moving-image",
-    "venue_name": "Museum of the Moving Image",
-    "date": "2026-11-26",
-    "time_start": "17:00",
-    "description": "Free, educator-led demo and tour of the MoMI LAB exploring how emerging technologies are reshaping creativity, culture, and everyday life.",
-    "price": "free",
-    "format": "tour",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Hackerspaces & creative tech"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.817Z"
   },
   {
     "id": "asia-society-2026-12-02-mountains-seas-and-the-mallet-living-nat",
@@ -6089,24 +5613,6 @@
     "discovered_at": "2026-11-22T08:19:15.894Z"
   },
   {
-    "id": "barbes-2026-11-27-red-baraat",
-    "title": "Red Baraat",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-11-27",
-    "time_start": "22:00",
-    "description": "Sunny Jain's group merges hard-driving North Indian bhangra with hip-hop, jazz, and punk energy.",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "World music & global traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.902Z"
-  },
-  {
     "id": "barbes-2026-11-29-zack-bullish-solo-shamisen",
     "title": "Zack Bullish: Solo Shamisen",
     "venue_id": "barbes",
@@ -6119,79 +5625,6 @@
     "tags": [],
     "matched_categories": [
       "World music & global traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.902Z"
-  },
-  {
-    "id": "barbes-2026-11-25-mamady-kouyate-s-mandingo-ambassadors",
-    "title": "Mamady Kouyate's Mandingo Ambassadors",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-11-25",
-    "time_start": "22:00",
-    "description": "The sound of 1970s Guinean funk from a master of the legendary Syliphone label.",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World music & global traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.902Z"
-  },
-  {
-    "id": "barbes-2026-11-28-found-sound-nation-presents-mara-rosenbl",
-    "title": "Found Sound Nation presents: Mara Rosenbloom + Selendis S.A. Johnson",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-11-28",
-    "time_start": "15:00",
-    "description": "Found Sound Nation, which encourages the diminishing of ethnic, cultural, and stylistic boundaries in music-making, presents a performance by Mara Rosenbloom and Selendis S.A. Johnson.",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Experimental/electronic music & sound art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.902Z"
-  },
-  {
-    "id": "barbes-2026-11-28-sanda-weigl-friends",
-    "title": "Sanda Weigl & Friends",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-11-28",
-    "time_start": "20:00",
-    "description": "Romanian folk and Gypsy music reimagined by vocalist Sanda Weigl and friends.",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World music & global traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.902Z"
-  },
-  {
-    "id": "barbes-2026-11-28-yallah-yallah",
-    "title": "Yallah Yallah",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-11-28",
-    "time_start": "22:00",
-    "description": "Guitarists Amit Peled and Segev Harosh pay homage to 1980s drum-machine-driven Middle Eastern pop.",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World music & global traditions",
-      "Experimental/electronic music & sound art"
     ],
     "source_agent": "aggregator:inbox",
     "status": "staged",
@@ -6555,28 +5988,6 @@
     "discovered_at": "2026-11-22T08:25:16.684Z"
   },
   {
-    "id": "public-records-2026-11-27-anthony-linell-jin-synth-trailcam-320-r-",
-    "title": "Anthony Linell, Jin Synth / Trailcam, 320 / R Gamble & Scallywag",
-    "venue_id": "public-records",
-    "venue_name": "Public Records",
-    "date": "2026-11-27",
-    "time_start": "23:00",
-    "description": "Multi-room club night across Sound Room, The Atrium, and Upstairs, headlined by dark ambient/techno producer Anthony Linell alongside Jin Synth, Trailcam, 320, and R Gamble & Scallywag.",
-    "url": "https://link.dice.fm/p7ffcae9d842",
-    "format": "music",
-    "interest_score": 2.1,
-    "tags": [
-      "ambient"
-    ],
-    "matched_categories": [
-      "experimental music / sound art",
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:25:16.682Z"
-  },
-  {
     "id": "public-records-2026-12-03-shane-butler-heavy-debt-record-release-w",
     "title": "Shane Butler 'Heavy Debt' Record Release with Silk Fence, Strugglin'",
     "venue_id": "public-records",
@@ -6726,26 +6137,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-22T08:26:00.864Z"
-  },
-  {
-    "id": "center-for-architecture-2026-11-28-walking-tour-two-squares-union-to-madiso",
-    "title": "Walking Tour: Two Squares (Union to Madison)",
-    "venue_id": "center-for-architecture",
-    "venue_name": "Center for Architecture / AIA New York",
-    "date": "2026-11-28",
-    "time_start": "10:30",
-    "time_end": "12:30",
-    "description": "A walking tour tracing 65 years of political and economic history (from 1865 onward) captured in New York City's urban texture, from 14th to 26th Street between Union Square and Madison Square.",
-    "url": "https://calendar.aiany.org/2026/11/28/walking-tour-two-squares-union-to-madison-8/",
-    "format": "walk",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:26:00.874Z"
   },
   {
     "id": "cooper-union-2026-12-04-finnish-cultural-institute-in-new-york-l",
@@ -6941,25 +6332,6 @@
     "discovered_at": "2026-11-22T08:31:08.671Z"
   },
   {
-    "id": "morus-2026-11-28-radical-history-walking-tour",
-    "title": "Radical History Walking Tour",
-    "venue_id": "morus",
-    "venue_name": "Museum of Reclaimed Urban Space",
-    "date": "2026-11-28",
-    "time_start": "15:00",
-    "description": "MoRUS's regularly scheduled Radical History Walking Tour, visiting historic sites of community gardens, former squats, and tenement buildings where residents faced off with gentrification and financial power; runs every Saturday and Sunday at 3pm (custom tours also offered).",
-    "url": "https://morusnyc.org/join-our-tours/",
-    "format": "walk",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & urbanism — lectures, tours, adaptive reuse, public space"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:31:08.682Z"
-  },
-  {
     "id": "terraza-7-2026-11-30-roger-consiglio-m-ximo-vald-s-rafael-mon",
     "title": "Roger Consiglio, Máximo Valdés, Rafael Monteagudo & La Rumba de los Lunes",
     "venue_id": "terraza-7",
@@ -7055,27 +6427,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-22T08:31:12.584Z"
-  },
-  {
-    "id": "la-mama-2026-11-27-jump-start-2026",
-    "title": "Jump Start 2026",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-11-27",
-    "time_start": null,
-    "time_end": null,
-    "description": "Experimental performance festival at La MaMa, running November 27 through 29, 2026.",
-    "url": "https://lamama.org/jump-start-2026/",
-    "price": null,
-    "format": "festival",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:31:24.325Z"
   },
   {
     "id": "la-mama-2026-12-17-allegra-the-cello-in-movements-a-new-ope",
@@ -7498,25 +6849,6 @@
     "discovered_at": "2026-11-25T08:16:05.398Z"
   },
   {
-    "id": "millennium-film-workshop-2026-11-28-the-personal-cinema-of-dylan-mars-greenb",
-    "title": "The Personal Cinema of Dylan Mars Greenberg",
-    "venue_id": "millennium-film-workshop",
-    "venue_name": "Millennium Film Workshop",
-    "date": "2026-11-28",
-    "time_start": "20:00",
-    "description": "Screening of experimental, personal-cinema works by filmmaker Dylan Mars Greenberg at Millennium Film Workshop. Doors at 7:30pm, films at 8:00pm.",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:16:05.419Z"
-  },
-  {
     "id": "bisr-2026-12-04-occasional-evening-who-are-you-polly-mag",
     "title": "Occasional Evening: Who Are You, Polly Maggoo? — a Screening and Discussion",
     "venue_id": "bisr",
@@ -7560,49 +6892,6 @@
     "discovered_at": "2026-11-25T08:17:48.705Z"
   },
   {
-    "id": "anthology-film-archives-2026-11-25-zorn-iii",
-    "title": "ZORN III",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-25",
-    "time_start": "18:45",
-    "description": "The concluding part of a multi-part experimental/structural film work screened across several evenings at Anthology Film Archives.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62203",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:17:48.719Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-28-portraits-of-the-artist",
-    "title": "PORTRAITS OF THE ARTIST",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-28",
-    "time_start": "18:00",
-    "description": "A program in Anthology's avant-garde Portraits series, screening experimental films depicting artists through the portrait film form.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62310",
-    "format": "screening",
-    "interest_score": 3.8,
-    "tags": [
-      "experimental-film"
-    ],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Contemporary Art",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:17:48.719Z"
-  },
-  {
     "id": "anthology-film-archives-2026-11-29-dynamic-portraits",
     "title": "DYNAMIC PORTRAITS",
     "venue_id": "anthology-film-archives",
@@ -7623,28 +6912,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-25T08:17:48.718Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-25-family-portraits",
-    "title": "FAMILY PORTRAITS",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-25",
-    "time_start": "18:30",
-    "description": "A program in Anthology's avant-garde Portraits series, screening experimental short films exploring family relationships through the portrait film form.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62312",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [
-      "short-film"
-    ],
-    "matched_categories": [
-      "Film & Cinema",
-      "Experimental Animation & Moving Image"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:17:48.719Z"
   },
   {
     "id": "wonderville-2026-12-06-creative-media-technology-student-showca",
@@ -7711,24 +6978,6 @@
     "discovered_at": "2026-11-25T08:22:59.375Z"
   },
   {
-    "id": "la-mama-2026-11-27-mirrored-pool",
-    "title": "Mirrored Pool",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-11-27",
-    "description": "An experimental performance work at La MaMa running November 27–29, 2026.",
-    "url": "https://lamama.org/mirrored-pool/",
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:27:36.766Z"
-  },
-  {
     "id": "index-space-2026-12-06-breaking-walled-gardens",
     "title": "Breaking Walled Gardens",
     "venue_id": "index-space",
@@ -7785,27 +7034,6 @@
     "discovered_at": "2026-11-25T08:27:37.236Z"
   },
   {
-    "id": "film-forum-2026-11-26-the-flowers-of-st-francis-introduced-by-",
-    "title": "THE FLOWERS OF ST. FRANCIS — Introduced by Isabella and Tomasso Rossellini",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-11-26",
-    "time_start": "16:45",
-    "description": "A screening of Roberto Rossellini's 1950 film, part of the Rossellini 120 retrospective, introduced in person by his children Isabella and Tomasso Rossellini.",
-    "url": "https://filmforum.org/events/event/the-flowers-of-st-francis-november-26",
-    "price": "$18",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:27:37.263Z"
-  },
-  {
     "id": "film-forum-2026-11-29-when-caesar-was-king-post-event-conversa",
     "title": "WHEN CAESAR WAS KING — Post-Event Conversation",
     "venue_id": "film-forum",
@@ -7824,25 +7052,5 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-25T08:27:37.263Z"
-  },
-  {
-    "id": "whitney-2026-11-25-exhibition-tour-the-lost-world-the-art-o",
-    "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
-    "venue_id": "whitney",
-    "venue_name": "Whitney Museum of American Art",
-    "date": "2026-11-25",
-    "time_start": "14:00",
-    "description": "A free guided tour of The Lost World: The Art of Minnie Evans, a self-taught visionary artist, on Floor 8 of the Whitney. Recurs regularly in the museum's daily schedule.",
-    "url": "https://whitney.org/events/minnie-evans-tour",
-    "price": "free",
-    "format": "tour",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:27:37.291Z"
   }
 ]
