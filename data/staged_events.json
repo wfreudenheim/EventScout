@@ -7829,5 +7829,63 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-29T08:14:36.279Z"
+  },
+  {
+    "id": "e-flux-2026-12-17-fault-lines-films-from-the-9th-edition-o",
+    "title": "Fault Lines: Films from the 9th Edition of the Lubumbashi Biennale",
+    "venue_id": "e-flux",
+    "venue_name": "e-flux",
+    "date": "2026-12-17",
+    "time_start": "18:00",
+    "description": "A film program presenting works from the 9th edition of the Lubumbashi Biennale, organized with international collaborators as part of e-flux's symposia and screening series.",
+    "url": "https://www.e-flux.com/events/6783409/fault-lines-films-from-the-9th-edition-of-the-lubumbashi-biennale/",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:15:43.354Z"
+  },
+  {
+    "id": "e-flux-2026-12-03-reflections-from-a-cinematic-cesspool",
+    "title": "Reflections from a Cinematic Cesspool",
+    "venue_id": "e-flux",
+    "venue_name": "e-flux",
+    "date": "2026-12-03",
+    "time_start": "19:00",
+    "description": "A screening at the e-flux Screening Room, part of e-flux's ongoing public screening program; the title suggests a critical look at disreputable corners of film culture.",
+    "url": "https://www.e-flux.com/events/6783408/reflections-from-a-cinematic-cesspool/",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:15:43.354Z"
+  },
+  {
+    "id": "e-flux-2026-12-08-visible-and-invisible-hands",
+    "title": "Visible and Invisible Hands",
+    "venue_id": "e-flux",
+    "venue_name": "e-flux",
+    "date": "2026-12-08",
+    "time_start": "19:00",
+    "description": "A screening and talk program at the e-flux Screening Room; specific subject matter is not detailed on the listings page.",
+    "url": "https://www.e-flux.com/events/6783407/visible-and-invisible-hands/",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:15:43.354Z"
   }
 ]
