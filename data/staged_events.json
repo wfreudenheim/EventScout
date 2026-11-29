@@ -8114,5 +8114,189 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:23:08.199Z"
+  },
+  {
+    "id": "green-wood-2026-12-20-rest-in-pace-winter-solstice",
+    "title": "Rest in Pace: Winter Solstice",
+    "venue_id": "green-wood",
+    "venue_name": "Green-Wood Cemetery",
+    "date": "2026-12-20",
+    "time_start": "15:00",
+    "time_end": "16:30",
+    "description": "A leisurely winter-solstice walking tour through Green-Wood Cemetery's scenic paths with the Rest in Pace walking group, marking the shortest day of the year.",
+    "url": "https://www.green-wood.com/event/rest-in-pace-winter-solstice/",
+    "format": "walk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.150Z"
+  },
+  {
+    "id": "drom-2026-12-03-sounds-of-the-persian-gulf-mohammad-khod",
+    "title": "Sounds of the Persian Gulf: Mohammad Khodadadi Live",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2026-12-03",
+    "time_start": "18:00",
+    "description": "Mohammad Khodadadi performs the Afro-Iranian musical traditions of Bushehr, born from centuries of cultural exchange between the Persian Gulf, East Africa, and the Indian Ocean.",
+    "url": "https://dromnyc.com/event/sounds-of-the-persian-gulf-mohammad-khodadadi-live/",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "cultural-exchange"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.169Z"
+  },
+  {
+    "id": "drom-2026-11-30-dan-pugach-nonet-new-jazz-works-launch-c",
+    "title": "Dan Pugach Nonet: New Jazz Works Launch Concert",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2026-11-30",
+    "time_start": "18:30",
+    "description": "Grammy-winning drummer/composer Dan Pugach leads his Nonet in a launch concert of new original jazz compositions.",
+    "url": "https://dromnyc.com/event/dan-pugach-nonet-new-jazz-works-launch-concert/",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.168Z"
+  },
+  {
+    "id": "terraza-7-2026-12-04-manuel-valera-trio-modern-cuban-jazz-sec",
+    "title": "Manuel Valera Trio – Modern Cuban Jazz | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-04",
+    "description": "Second set of the Manuel Valera Trio performing modern Cuban jazz, fusing Afro-Cuban rhythms with contemporary jazz improvisation.",
+    "url": "https://www.terraza7.com/detalles-y-registro/manuel-valera-trio-modern-cuban-jazz-second-set-6",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "improvisation"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.180Z"
+  },
+  {
+    "id": "terraza-7-2026-12-05-the-new-bojaira-flamenco-jazz-second-set",
+    "title": "The New Bojaira | Flamenco Jazz | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-05",
+    "description": "Second set of The New Bojaira blending flamenco and jazz traditions.",
+    "url": "https://www.terraza7.com/detalles-y-registro/the-new-bojaira-flamenco-jazz-second-set-2",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "flamenco"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.180Z"
+  },
+  {
+    "id": "film-forum-2026-12-01-all-of-a-sudden-q-a-with-star-tao-okamot",
+    "title": "All of a Sudden: Q&A with Star Tao Okamoto",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-01",
+    "time_start": "18:30",
+    "description": "A post-screening Q&A with star Tao Okamoto following a screening of All of a Sudden.",
+    "url": "https://filmforum.org/events/event/all-of-a-sudden-december-1",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.194Z"
+  },
+  {
+    "id": "sculpture-center-2027-01-27-berenice-olmedo-epithumia-and-in-practic",
+    "title": "Berenice Olmedo: Epithumia and In Practice: Jianxin Tian Opening Reception",
+    "venue_id": "sculpture-center",
+    "venue_name": "SculptureCenter",
+    "date": "2027-01-27",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "Opening reception for Berenice Olmedo's exhibition Epithumia alongside In Practice artist Jianxin Tian.",
+    "url": "https://www.sculpture-center.org/events/15078/berenice-olmedo-epithumia-and-in-practice-jianxin-tian-opening-reception",
+    "format": "opening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.206Z"
+  },
+  {
+    "id": "whitney-2026-11-29-premiere-visual-aids-presents-seeds-in-a",
+    "title": "Premiere: Visual AIDS Presents Seeds in a Dying Colony",
+    "venue_id": "whitney",
+    "venue_name": "Whitney Museum of American Art",
+    "date": "2026-11-29",
+    "time_start": "14:30",
+    "time_end": "17:00",
+    "description": "Visual AIDS premieres the film program Seeds in a Dying Colony in the Whitney's Floor 3 theater.",
+    "url": "https://whitney.org/events/premiere-seeds-in-a-dying-colony",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.218Z"
+  },
+  {
+    "id": "whitney-2026-11-30-seeds-in-a-dying-colony-screening",
+    "title": "Seeds in a Dying Colony Screening",
+    "venue_id": "whitney",
+    "venue_name": "Whitney Museum of American Art",
+    "date": "2026-11-30",
+    "time_start": "11:00",
+    "time_end": "18:00",
+    "description": "Extended all-day screening of Visual AIDS' Seeds in a Dying Colony at the Whitney.",
+    "url": "https://whitney.org/events/seeds-in-a-dying-colony-screening",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:24:30.218Z"
   }
 ]
