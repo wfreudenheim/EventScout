@@ -1,26 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "public-records",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.642Z",
-    "completed_at": "2026-11-08T08:18:00.642Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "national-sawdust",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.658Z",
-    "completed_at": "2026-11-08T08:18:00.658Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "film-at-lincoln-center",
     "scrape_tier_used": 3,
     "started_at": "2026-11-08T08:18:00.675Z",
@@ -4996,6 +4976,26 @@
     "scrape_tier_used": 3,
     "started_at": "2026-11-29T08:23:08.233Z",
     "completed_at": "2026-11-29T08:23:08.233Z",
+    "events_found": 5,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "elsewhere",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:21.480Z",
+    "completed_at": "2026-11-29T08:23:21.480Z",
+    "events_found": 8,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "the-brick",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:21.486Z",
+    "completed_at": "2026-11-29T08:23:21.486Z",
     "events_found": 5,
     "events_new": 0,
     "status": "completed"
