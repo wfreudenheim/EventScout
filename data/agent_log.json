@@ -1,76 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "union-docs",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.553Z",
-    "completed_at": "2026-11-08T08:18:00.553Z",
-    "events_found": 4,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "bard-graduate-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.573Z",
-    "completed_at": "2026-11-08T08:18:00.573Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "abrons-arts-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.587Z",
-    "completed_at": "2026-11-08T08:18:00.587Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "asia-society",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.598Z",
-    "completed_at": "2026-11-08T08:18:00.598Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "museum-of-moving-image",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.609Z",
-    "completed_at": "2026-11-08T08:18:00.609Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "nublu",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.620Z",
-    "completed_at": "2026-11-08T08:18:00.620Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "drom",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:18:00.632Z",
-    "completed_at": "2026-11-08T08:18:00.632Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "public-records",
     "scrape_tier_used": 3,
     "started_at": "2026-11-08T08:18:00.642Z",
@@ -4998,6 +4928,76 @@
     "completed_at": "2026-11-29T08:20:16.625Z",
     "events_found": 5,
     "events_new": 5,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "white-columns",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:08.196Z",
+    "completed_at": "2026-11-29T08:23:08.196Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "participant-inc",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:08.206Z",
+    "completed_at": "2026-11-29T08:23:08.206Z",
+    "events_found": 2,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "recess-art",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:08.210Z",
+    "completed_at": "2026-11-29T08:23:08.210Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "amant",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:08.214Z",
+    "completed_at": "2026-11-29T08:23:08.214Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "index-space",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:08.218Z",
+    "completed_at": "2026-11-29T08:23:08.218Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "movement-research",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:08.224Z",
+    "completed_at": "2026-11-29T08:23:08.224Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "danspace-project",
+    "scrape_tier_used": 3,
+    "started_at": "2026-11-29T08:23:08.233Z",
+    "completed_at": "2026-11-29T08:23:08.233Z",
+    "events_found": 5,
+    "events_new": 0,
     "status": "completed"
   }
 ]

@@ -8076,5 +8076,43 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:20:16.616Z"
+  },
+  {
+    "id": "white-columns-2026-12-19-a-closing-event-holiday-party-",
+    "title": "A Closing Event & Holiday Party!",
+    "venue_id": "white-columns",
+    "venue_name": "White Columns",
+    "date": "2026-12-19",
+    "time_start": "16:00",
+    "description": "Closing event and holiday party for the Marc Hundley and Claire Watson exhibitions, featuring a talk between Marc Hundley and Collier Schorr moderated by Matthew Higgs, followed by drinks and refreshments.",
+    "url": "https://whitecolumns.org/exhibitions/marc-hundley/",
+    "format": "talk",
+    "interest_score": 2.5,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:23:08.188Z"
+  },
+  {
+    "id": "participant-inc-2026-12-01-afeef-nessouli-in-god-s-shadow",
+    "title": "Afeef Nessouli, In God's Shadow",
+    "venue_id": "participant-inc",
+    "venue_name": "Participant Inc",
+    "date": "2026-12-01",
+    "time_start": "19:00",
+    "description": "Video screenings of Afeef Nessouli's \"In God's Shadow,\" introduced by the filmmaker, with screenings at 7pm and 8pm.",
+    "url": "https://participantinc.org/seasons/season-25/afeef-nessouli-in-gods-shadow",
+    "format": "screening",
+    "interest_score": 2.5,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:23:08.199Z"
   }
 ]
