@@ -7887,5 +7887,27 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:15:43.354Z"
+  },
+  {
+    "id": "public-records-2027-02-10-shane-parish-autechre-guitar-",
+    "title": "Shane Parish – 'Autechre Guitar'",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-02-10",
+    "time_start": "19:00",
+    "time_end": null,
+    "description": "Guitarist Shane Parish performs solo guitar arrangements of tracks by seminal experimental electronic duo Autechre.",
+    "url": "https://link.dice.fm/Bd3266e56f72",
+    "price": null,
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-11-29T08:18:40.679Z"
   }
 ]
