@@ -282,6 +282,27 @@
     "discovered_at": "2026-11-18T08:17:16.323Z"
   },
   {
+    "id": "columbia-heyman-2026-12-01-law-and-climate-action",
+    "title": "Law and Climate Action",
+    "venue_id": "columbia-heyman",
+    "venue_name": "Columbia Society of Fellows / Heyman Center",
+    "date": "2026-12-01",
+    "time_start": "18:30",
+    "description": "Climate Change Conversations roundtable with lawyers and environmental-humanities scholars on how current law facilitates and impedes climate action.",
+    "format": "talk",
+    "interest_score": 4,
+    "tags": [
+      "climate-change"
+    ],
+    "matched_categories": [
+      "Climate & Environment",
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-02T08:14:13.746Z"
+  },
+  {
     "id": "columbia-heyman-2026-12-01-law-and-climate-action-climate-conversat",
     "title": "Law and Climate Action (Climate Conversations)",
     "venue_id": "columbia-heyman",
@@ -318,6 +339,23 @@
     "source_agent": "aggregator:inbox",
     "status": "archived",
     "discovered_at": "2026-11-25T08:12:03.909Z"
+  },
+  {
+    "id": "columbia-heyman-2026-12-01-new-visions-of-globality",
+    "title": "New Visions of Globality",
+    "venue_id": "columbia-heyman",
+    "venue_name": "Columbia Society of Fellows / Heyman Center",
+    "date": "2026-12-01",
+    "description": "Committee on Global Thought panel, with the Open Society Foundations, exploring new ways of thinking about the global amid shifting international relationships.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-02T08:14:13.747Z"
   },
   {
     "id": "public-records-2026-12-01-offsite-ryan-schreiber-weird-era-w-amand",

@@ -15601,6 +15601,26 @@
     "discovered_at": "2026-10-11T07:25:38.684Z"
   },
   {
+    "id": "nyu-game-center-2026-11-30-game-design-days-2026",
+    "title": "Game Design Days 2026",
+    "venue_id": "nyu-game-center",
+    "venue_name": "NYU Game Center",
+    "date": "2026-11-30",
+    "description": "Week-long citywide series highlighting NYC's underground independent game development community, running through December 5.",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [
+      "game-design",
+      "game-development"
+    ],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-02T08:14:13.870Z"
+  },
+  {
     "id": "nitehawk-2026-11-30-little-children-35mm-with-q-a-with-patri",
     "title": "Little Children (35mm) with Q&A with Patrick Wilson",
     "venue_id": "nitehawk",

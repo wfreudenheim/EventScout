@@ -1,18 +1,15 @@
-# Event Scout · Week of Sun, Nov 29
+# Event Scout · Week of Wed, Dec 2
 
-114 events scoring 3+ from Sun, Nov 29 to Sun, Dec 6.
+102 events scoring 3+ from Wed, Dec 2 to Wed, Dec 9.
 
 ## Top picks
 
-- **Tue, Dec 1** — A Conversation with DeeDee Halleck and Miss Video 4 u (5)  
-  Light Industry · Brooklyn  
-  A conversation with media activist and video art pioneer DeeDee Halleck, co-founder of Paper Tiger TV and Deep Dish TV, exploring her decades of work in community video and media activism, at Light Industry.
-- **Tue, Dec 1** — [Counterfictional Futures: Speculations On Biological Intelligence](https://www.index-space.org/programming/counterfictional-futures-speculations-on-biological-intelligence-evt-PYpXNSziFSHMFd5?view=list) (5)  
-  Index Space · Chinatown  
-  A speculative talk exploring counterfictional futures and biological intelligence, hosted by Tony Wang at Index Chinatown.
 - **Wed, Dec 2** — [Mono No Aware XX: Expanded Cinema Arts Festival](http://www.mononoawarefilm.com/mono-no-aware-xx-program) (5)  
   Mono No Aware · Gowanus · free  
   Mono No Aware's 20th anniversary Expanded Cinema Arts Festival, featuring over 100 artists of the moving image across multiple host venues. Free and open to the public, December 2-14, 2026; RSVP required due to limited…
+- **Thu, Dec 3 · 7pm** — NYU Game Center Lecture Series Presents Patrick Trinh (5)  
+  NYU Game Center · Downtown Brooklyn  
+  Experimental performance/talk exploring the similarities between games and music/rave spaces via McKenzie Wark's Gamer Theory and Raving, the Situationist International, and the origins of techno.
 - **Thu, Dec 3 · 7:30pm** — TIME/LIFE/BEAUTY: A Tribute to Ryuichi Sakamoto (5)  
   Asia Society · Upper East Side  
   Butoh dance theater, hip-hop mixology, new music, and multimedia performance works by Michael Sakamoto and Paul Miller (DJ Spooky) with Palestinian dancer Mohamed Smahneh, inspired by Ryuichi Sakamoto.
@@ -22,132 +19,24 @@
 - **Fri, Dec 4 · 7pm** — No Quarter 2026 (5)  
   NYU Game Center · Downtown Brooklyn · free  
   The 15th iteration of NYU Game Center's annual playable exhibition, debuting four newly commissioned works by artists working across games, performance, dance, and software, moving off-campus to Life World in Bushwick…
-
-## Sunday, November 29
-
-- **2:30pm** — [Premiere: Visual AIDS Presents Seeds in a Dying Colony](https://whitney.org/events/premiere-seeds-in-a-dying-colony) (3)  
-  Whitney Museum of American Art · Meatpacking  
-  Visual AIDS premieres the film program Seeds in a Dying Colony in the Whitney's Floor 3 theater.
-- **3:30pm** — [WHEN CAESAR WAS KING — Post-Event Conversation](https://filmforum.org/film/when-caesar-was-king-2026) (3)  
-  Film Forum · West Village · $18  
-  A special screening on the comedy genius of Sid Caesar, followed by a post-event conversation with Sid Caesar biographer David Margolick and Film Forum's Bruce Goldstein.
-- **4pm** — Zack Bullish: Solo Shamisen (4)  
-  Barbès · Park Slope  
-  Brooklyn-raised, Japan-trained musician Zack Bullish performs solo on the Tsugaru-shamisen, playing traditional Aomori folk music and his own compositions.
-- **6pm** — Hum, Hammer & Howl (3)  
-  Barbès · Park Slope  
-  Martín Olaso, Chris Stromquist, and Steve LaRosa perform electronics and free jazz for guitar, drums, and saxophone.
-- **6:30pm** — [Susan McKeown](https://dromnyc.com/event/susan-mckeown-2/) (3)  
-  DROM · East Village  
-  Grammy-winning Irish folk artist Susan McKeown performs live, bringing a powerful, soulful voice in a night of deep folk music.
-- **7:30pm** — [DYNAMIC PORTRAITS](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62307) (3.8)  
-  Anthology Film Archives · East Village  
-  A program in Anthology's avant-garde Portraits series, screening experimental films exploring movement and embodiment through portraiture.
-- **10pm** — Baklava Express (3)  
-  Barbès · Park Slope  
-  Oudist Josh Kaye leads a Middle Eastern-inspired fusion ensemble.
-- [New Openings Against Old Surfaces: On Gordon Matta-Clark's Walls Paper](https://www.printedmatter.org/programs/events/2276) (4)  
-  Printed Matter · Chelsea  
-  An exhibition examining Gordon Matta-Clark's Walls Paper work, on view September 9 through November 29; Matta-Clark's site-specific building interventions bridge art and architecture.
-- [Gordon Matta-Clark — Contemporary Commissions](https://www.printedmatter.org/programs/events/2280) (4)  
-  Printed Matter · Chelsea  
-  A new project from artist Jessica Vaughn responding to Gordon Matta-Clark's legacy, on view September 9 through November 29.
-- [Pipiris Nights | New York Venezuelan Joropo](https://www.terraza7.com/detalles-y-registro/pipiris-nights-new-york-venezuelan-joropo-one-set-only-3) (4)  
-  Terraza 7 · Elmhurst  
-  Pipiris Nights presents Venezuelan joropo music and dance at Terraza 7.
-- [TouchDesigner, ESP32s and Sensors!](https://www.eventbrite.com/e/touchdesigner-esp32s-and-sensors-tickets-2004801732951) (4)  
-  NYC Resistor · Downtown Brooklyn  
-  Wire a motion sensor to an ESP32 and stream the live data into TouchDesigner over OSC and MQTT. No Arduino experience needed!
-- [Mirrored Pool (Puppet Festival 2026)](https://www.lamama.org) (3)  
-  La MaMa · East Village  
-  Tom Lee, Matthew Duvall, and Lisa Kaplan's puppetry meditation on humanity's place in the universe, part of La MaMa's Puppet Festival 2026.
-
-## Monday, November 30
-
-- **11am** — [Seeds in a Dying Colony Screening](https://whitney.org/events/seeds-in-a-dying-colony-screening) (3)  
-  Whitney Museum of American Art · Meatpacking  
-  Extended all-day screening of Visual AIDS' Seeds in a Dying Colony at the Whitney.
-- **6:30pm** — [Saidiya Hartman: AICA-USA Kippy Stroud Distinguished Critic Lecture](https://veralistcenter.org) (3)  
-  Vera List Center for Art and Politics · Greenwich Village · free  
-  Scholar and writer Saidiya Hartman delivers the 20th annual Distinguished Critic Lecture on contemporary art criticism. Theresa Lang Center, The New School; in person and livestreamed.
-- **6:30pm** — [CINÉMATON, PROGRAM 2](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62304) (4)  
-  Anthology Film Archives · East Village  
-  Program 2 of Gérard Courant's experimental 'Cinématon' portrait-film project.
-- **6:30pm** — [Dan Pugach Nonet: New Jazz Works Launch Concert](https://dromnyc.com/event/dan-pugach-nonet-new-jazz-works-launch-concert/) (3)  
-  DROM · East Village  
-  Grammy-winning drummer/composer Dan Pugach leads his Nonet in a launch concert of new original jazz compositions.
-- **7pm** — [Day With(out) Art 2026: Seeds in a Dying Colony](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62184) (3)  
-  Anthology Film Archives · East Village · free  
-  Annual free Day With(out) Art program presenting activist video and film works responding to the HIV/AIDS crisis.
-- **7pm** — [Roger Consiglio, Máximo Valdés, Rafael Monteagudo & La Rumba de los Lunes](https://www.terraza7.com/detalles-y-registro/roger-consiglio-maximo-valdes-rafael-monteagudo-la-rumba-de-los-lunes) (4)  
-  Terraza 7 · Elmhurst  
-  Guest musicians join Terraza 7's recurring Monday Afro-Cuban rumba session.
-- **8:45pm** — Galaxie (4)  
-  Anthology Film Archives · East Village  
-  Gregory Markopoulos's 1966 16mm feature comprising thirty in-camera-edited portraits of 1960s New York cultural figures including Jonas Mekas, Jasper Johns, Susan Sontag, and W.H. Auden. Part of the Faces: Moving-Image…
-- Game Design Days (3)  
-  NYU Game Center · Downtown Brooklyn  
-  A week of playful pop-up events and programming highlighting local game design organizations, culminating in No Quarter, the NYU Game Center's premier community exhibition (runs through Dec. 4).
-- [Movement Research at the Judson Church | Nov 30, 2026](https://movementresearch.org/events/1473/) (3)  
-  Movement Research · East Village  
-  A shared-bill performance evening at Judson Church featuring Jungwoong Kim, Davalois Fearon, Rochelle Phillips, and evan ray suzuki.
-- Little Children (35mm) with Q&A with Patrick Wilson (3)  
-  Nitehawk Cinema · Williamsburg  
-  35mm screening of Todd Field's Little Children followed by a Q&A with star Patrick Wilson.
-
-## Tuesday, December 1
-
-- **1pm** — [The New Social Environment: Olivia Reavey — Distension](https://brooklynrail.org) (3)  
-  The Brooklyn Rail · Online/Various · free  
-  Zoom conversation between artist Olivia Reavey and Justine Kurland on Reavey's exhibition Distension at Thomas Erben Gallery.
-- **6:30pm** — [Current Work | Forms of Intelligence: Labor](https://cooper.edu/events-and-exhibitions/events/current-work-forms-intelligence-labor) (3)  
-  Cooper Union · East Village · free  
-  A talk in the Current Work series examining 'forms of intelligence' through the lens of labor, connecting AI/cognitive questions to work and economy.
-- **6:30pm** — Law and Climate Action (Climate Conversations) (3)  
-  Columbia Society of Fellows / Heyman Center · Morningside Heights · free  
-  Roundtable with lawyers and scholars of law and environmental humanities discussing how current law can both facilitate and impede climate action.
-- **6:45pm** — [Doppelganger (Presences + Doppelganger)](https://anthologyfilmarchives.org) (3)  
-  Anthology Film Archives · East Village  
-  Joe Gibbons's long-term portrait project PRESENCES paired with Peggy Ahwesh's DOPPELGANGER, a Super 8 portrait of trauma and memory in postwar Berlin.
-- **7pm** — [Internal / External Travelogues](https://film-makerscoop.com/screenings/internal-external-travelogues) (3)  
-  Film-Makers' Cooperative · Midtown  
-  Guest curator Carter Haskins presents a rare 16mm screening of Stan Brakhage's UNCONSCIOUS LONDON STRATA, CITY STREAMING, and THE LOST FILMS.
-- **8pm** — [Amelia Heintzelman: How Dogs Play (Night 1)](https://roulette.org/event/amelia-heintzelman-how-dogs-play/) (3)  
-  Roulette · Boerum Hill · $25  
-  Three performers collide, spin, fall, and intertwine in an athletic maze of child's play and menacing acts, for Heintzelman's Roulette Commission.
-- [Hannah Ishizaki, Chiori Miyagawa, and Mark Campbell: A Thousand Generations](https://www.nationalsawdust.org/event/hannah-ishizaki-chiori-miyagawa-and-mark-campbell-a-thousand-generations) (4)  
-  National Sawdust · Williamsburg  
-  A one-act chamber opera in 11 scenes for three vocalists, chamber ensemble, and electronics, based on the Japanese folk story 'Tsuru no Ongaeshi,' splitting the narrative between 15th-century Japan and the contemporary…
-- A Conversation with DeeDee Halleck and Miss Video 4 u (5)  
-  Light Industry · Brooklyn  
-  A conversation with media activist and video art pioneer DeeDee Halleck, co-founder of Paper Tiger TV and Deep Dish TV, exploring her decades of work in community video and media activism, at Light Industry.
-- [Current Work | Forms of Intelligence: Labor](https://archleague.org/event/current-work-forms-of-intelligence-labor/) (4)  
-  Architectural League of New York  
-  A talk examining how architects' work may change as AI is forecast to eliminate much routine labor, questioning what architectural practice should prioritize instead.
-- [Księżyc](https://www.eventbrite.com/e/ksiezyc-tickets-2004623641274) (4)  
-  Pioneer Works · Red Hook  
-  Experimental slavic folk music presented in collaboration with Unsound Festival.
-- [Counterfictional Futures: Speculations On Biological Intelligence](https://www.index-space.org/programming/counterfictional-futures-speculations-on-biological-intelligence-evt-PYpXNSziFSHMFd5?view=list) (5)  
-  Index Space · Chinatown  
-  A speculative talk exploring counterfictional futures and biological intelligence, hosted by Tony Wang at Index Chinatown.
-- Faces: Moving-Image Portraiture (3.8)  
-  Anthology Film Archives · East Village  
-  A series surveying the tradition of cinematic portraiture in avant-garde film and video, featuring Andy Warhol's Screen Tests, Yoko Ono, Gregory Markopoulos, Stan Brakhage, Gerard Courant's Cinematon, and dozens of…
-- [Open Performance](https://movementresearch.org/events/1458/) (3)  
-  Movement Research · East Village  
-  An informal open platform for dance/movement artists to share work-in-progress, presented by Movement Research.
-- Millennium Actress (25th Anniversary) (3)  
-  Nitehawk Cinema · Williamsburg  
-  Anime After Dark closes 2026 with a 25th anniversary screening of Satoshi Kon's Millennium Actress.
+- **Sat, Dec 5 · 12pm** — [What Happened to Video Art?: A Symposium on Artists' Moving Images](https://www.e-flux.com/events/6783406/what-happened-to-video-art-a-symposium-on-artists-rsquo-moving-images/) (5)  
+  e-flux · Clinton Hill  
+  e-flux hosts an international symposium examining the trajectory of video art as an artists' moving-image medium, with talks and screenings organized with e-flux's collaborators.
 
 ## Wednesday, December 2
 
+- **10:30am** — Café Rebay x Patrick Rosal (3.1)  
+  Guggenheim · Upper East Side · free with admission  
+  Public participatory project in which Poet-in-Residence Patrick Rosal poses questions on water, inviting visitor reflection and making.
 - **6pm** — [The Search for Randomness](https://www.simonsfoundation.org/events/the-search-for-randomness/) (3)  
   Simons Foundation · Flatiron · free  
   Presidential Lecture by mathematician Persi Diaconis on randomness, probability, and chance.
 - **6:30pm** — Museum Salon Series: Living National Treasure Ōsumi Yukie and the Way of Metal (3)  
   Asia Society · Upper East Side  
   A conversation with Ōsumi Yukie, the first female metalcraft artist designated a Japanese Living National Treasure, moderated by specialist Boxi Liu.
+- **8:15pm** — [REFLEX 72 x MILLENNIUM](https://www.millenniumfilm.org/) (4)  
+  Millennium Film Workshop · Bushwick  
+  An all-analog screening program shot on videotape, presented at Millennium Film Workshop in Bushwick. Doors at 7:30pm, films at 8:15pm.
 - **10pm** — [Mamady Kouyate's Mandingo Ambassadors](https://www.barbesbrooklyn.com) (3)  
   Barbès · Park Slope  
   Guinean 70s funk from a master of the legendary Syliphone label.
@@ -193,12 +82,21 @@
 - **6pm** — [Sounds of the Persian Gulf: Mohammad Khodadadi Live](https://dromnyc.com/event/sounds-of-the-persian-gulf-mohammad-khodadadi-live/) (4)  
   DROM · East Village  
   Mohammad Khodadadi performs the Afro-Iranian musical traditions of Bushehr, born from centuries of cultural exchange between the Persian Gulf, East Africa, and the Indian Ocean.
+- **6:30pm** — History on Trial: Saint Omer (3)  
+  Columbia Society of Fellows / Heyman Center · Morningside Heights  
+  Screening of Saint Omer, inspired by a real French trial, followed by discussion with Aubrey Gabel and Zoë L. Henry.
 - **7pm** — NYU Game Center Lecture Series: Patrick Trinh (4)  
   NYU Game Center · Downtown Brooklyn  
   Professor Patrick Trinh presents an experimental performance/talk exploring the overlap between games and NYC club/rave culture, drawing on McKenzie Wark's Gamer Theory and Raving, the Situationist International, and…
 - **7pm** — [Full Metal Jacket (35mm) with Vincent D'Onofrio and Matthew Modine in Person](https://www.movingimage.org) (3)  
   Museum of the Moving Image · Astoria  
   Special 35mm screening of Kubrick's Vietnam drama with stars Vincent D'Onofrio and Matthew Modine in person, part of the Kubrick retrospective.
+- **7pm** — NYU Game Center Lecture Series Presents Patrick Trinh (5)  
+  NYU Game Center · Downtown Brooklyn  
+  Experimental performance/talk exploring the similarities between games and music/rave spaces via McKenzie Wark's Gamer Theory and Raving, the Situationist International, and the origins of techno.
+- **7pm** — [Mono No Aware XX: East Facing West](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62430) (4)  
+  Anthology Film Archives · East Village  
+  A program from Mono No Aware's twentieth-anniversary series, presenting experimental analog and handmade film work.
 - **7:30pm** — time/life/beauty: DJ Spooky, Michael Sakamoto, and Barges (4)  
   Asia Society · Upper East Side  
   A suite of four interdisciplinary performance works fusing butoh dance theater, hip-hop mixology, and multimedia, by Michael Sakamoto and DJ Spooky with Palestinian dancer Barges, inspired by Ryuichi Sakamoto.
@@ -241,6 +139,9 @@
 - **6pm** — [Shades of Blue](https://www.simonsfoundation.org/events/shades-of-blue/) (4)  
   Simons Foundation · Flatiron · free  
   An interdisciplinary conversation on the color blue across vision science, art conservation, and archaeology, with speakers Eero P. Simoncelli, Marco Leona, Samir Patel and Sandhya Jain-Patel.
+- **6:30pm** — Dance as World Building (3)  
+  Asia Society · Upper East Side  
+  Conversation and movement exploring dance as cultural exchange and diplomacy, featuring Benjamin Akio Kimitch, NiNi Dongnier, and Chun Wai Chan across Peking Opera, Bugaku, and classical ballet traditions.
 - **7pm** — [Love Letter](https://www.japansociety.org) (3)  
   Japan Society · Midtown East  
   Yoichi Higashi's 1981 slice-of-life drama made for Roman Porno's 10th anniversary, part of the 'Nikkatsu's Golden Age of Eros' retrospective.
@@ -259,6 +160,9 @@
 - **8pm** — [Matthew Shipp & William Parker: A Whole System Of](https://roulette.org/event/matthew-shipp-william-parker-duo-a-whole-system-of/) (3)  
   Roulette · Boerum Hill · $25  
   Two jazz legends present a rare improvised duo concert, showcasing their deeply developed musical communion.
+- **8pm** — [Chihiro Ito's Reel to Reel: My Journey to Jonas Mekas](https://www.millenniumfilm.org/) (4)  
+  Millennium Film Workshop · Bushwick  
+  A screening and exhibition at Millennium Film Workshop tracing Chihiro Ito's journey exploring the legacy of avant-garde filmmaker Jonas Mekas. Screening doors at 7:30pm, film at 8:00pm; exhibition on view through…
 - **9pm** — [Angel Guts: Red Classroom](https://www.japansociety.org) (3)  
   Japan Society · Midtown East  
   Chusei Sone's 1979 self-reflexive Nikkatsu film, part of the 'Nikkatsu's Golden Age of Eros' retrospective.
@@ -319,6 +223,9 @@
 - **7:30pm** — Kou Records Presents: Eric Wubbels' Altarpiece H. af K. / Ben Greenberg (4)  
   Issue Project Room · Downtown Brooklyn  
   New York premiere of Eric Wubbels' bassoon-trio work Altarpiece H. af K., opened by a rare solo guitar set from Ben Greenberg (Uniform), with live visuals by Mark Dorf.
+- **7:30pm** — Art Bath (3)  
+  Lincoln Center (Summer for the City / Atrium) · Lincoln Center · free  
+  Performance series melding music, opera, theater, dance, and visual art into one immersive evening.
 - **8pm** — [Scent of a Spell](https://www.japansociety.org) (4)  
   Japan Society · Midtown East  
   Toshiharu Ikeda's 1985 psychological Nikkatsu film, screened in a new 2K restoration, part of the 'Nikkatsu's Golden Age of Eros' retrospective.
@@ -355,6 +262,9 @@
 - **3pm** — [Nuns vs the Vatican](https://www.maysles.org/calendar/nuns-vs-vatican-12-6-3pm) (3)  
   Maysles Documentary Center · Harlem  
   Documentary following a community of Catholic nuns in a standoff with Vatican authorities over their autonomy and mission.
+- **3pm** — [Cinexpérimentaux: A Meeting with Abigail Child](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62405) (4)  
+  Anthology Film Archives · East Village  
+  A screening and discussion with pioneering experimental filmmaker Abigail Child, surveying her work across structural film and feminist avant-garde cinema.
 - **3:30pm** — [Clube do Choro with Regional Samauma](https://www.barbesbrooklyn.com) (3)  
   Barbès · Park Slope  
   Weekly choro jam with a rotating cast of Brazilian musicians.
@@ -367,6 +277,9 @@
 - **6pm** — [Stephane Wrembel: Django L'Impressionniste](https://www.barbesbrooklyn.com) (3)  
   Barbès · Park Slope  
   Gypsy jazz master Stephane Wrembel performs the complete cycle of Django Reinhardt's solo-guitar improvisations, treated as classical preludes influenced by Ravel and Debussy.
+- **6pm** — [50+ Years of People Working at Experimental Intermedia](https://www.experimentalintermedia.org/concerts/29/December29/december29.shtml) (5)  
+  Experimental Intermedia · SoHo · $15-$30+ sliding scale  
+  A single long-night celebration of over half a century of Experimental Intermedia, featuring dance films by Elaine Summers, live music by Joseph Sledgianowski, Al Margolis, Ben Manley, and Dan Evans Farkas, live video…
 - **6:30pm** — Film Screening: Hanging by a Wire (3)  
   Asia Society · Upper East Side  
   Pakistan's official 2027 Oscar entry, a documentary about a daring cable car rescue, followed by a Q&A with director Mohammed Naqvi and producer Bilal Sami.
@@ -388,6 +301,57 @@
 - [Breaking Walled Gardens](https://www.index-space.org/programming/breaking-walled-gardens-evt-x2nKhq1Bp5aRsaP?view=list) (3)  
   Index Space · Chinatown  
   A discussion/program at Index Greenpoint about closed digital platforms and open alternatives.
+
+## Monday, December 7
+
+- Dead City Punx (w/ Q&A) (3)  
+  Nitehawk Cinema · Williamsburg  
+  New music documentary screening followed by Q&A with the director and band members.
+
+## Tuesday, December 8
+
+- **6pm** — [Heaven+Earth Catalog Release](https://www.eai.org) (4)  
+  Electronic Arts Intermix · Chelsea · free  
+  US launch of a catalog documenting John Sanborn and ionee Waterhouse's immersive multimedia installation blending baroque stucco scans, facial scans of local residents, and AI/digital tech discourse; Sanborn present…
+- **6:30pm** — Film Comment Live: Across the Movi-verse with J. Hoberman (3)  
+  Film at Lincoln Center · Upper West Side  
+  Film critic J. Hoberman marks the publication of his new essay collection with screenings of Gregory La Cava's Gabriel Over the White House and Dave Fleischer's Betty Boop for President, followed by a conversation and…
+- **6:30pm** — [Bōnenkai: Year-End Toast](https://www.japansociety.org) (3)  
+  Japan Society · Midtown East  
+  Japan Society's traditional year-end 'forget-the-year' party with izakaya food and drink and a visit to the Inokuma NYC Salon gallery exhibition.
+- **6:30pm** — A Ceremony for Water (3.1)  
+  Guggenheim · Upper East Side  
+  Closing ceremony for Poet-in-Residence Patrick Rosal's residency, bringing together spoken word, movement, and music in a communal poetic ritual on the theme of water.
+- **7pm** — [Urban Video Project](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62384) (4)  
+  Anthology Film Archives · East Village  
+  A screening program highlighting video art works, presented as part of Anthology's moving-image programming.
+- [IMAGES: A Revelation by Gideon Jacobs](https://www.amant.org/programs/3132-images-a-revelation-by-gideon-jacobs) (3)  
+  Amant · East Williamsburg  
+  Performance work by Gideon Jacobs at Amant, running December 8-10, 2026.
+- [Dan Neville Sextet | Jazz Inspired by Colombia's Pacific Coast (Second Set)](https://www.terraza7.com/detalles-y-registro/dan-neville-sextet-jazz-inspired-by-colombias-pacific-coast-second-set) (3)  
+  Terraza 7 · Elmhurst  
+  Second set: Dan Neville Sextet performs jazz inspired by the musical traditions of Colombia's Pacific coast.
+
+## Wednesday, December 9
+
+- **6pm** — [From the Body to the Brain: Understanding Sensory Differences in Autism](https://www.simonsfoundation.org/events/from-the-body-to-the-brain-understanding-sensory-differences-in-autism/) (3)  
+  Simons Foundation · Flatiron · free  
+  A Presidential Lecture by neuroscientist Lauren Orefice on the neural and sensory mechanisms underlying sensory processing differences in autism.
+- **7:30pm** — ((Local Waves)) at The Local: Play Time (3)  
+  Wave Farm · Upstate/Radio  
+  Free monthly experimental-music series curated by Chosen Family Presents and broadcast on WGXC; this edition features Play Time (Booker Stardrum, Will Epstein, Ben Vida).
+- **8pm** — [Dog Star Man](https://filmforum.org/film/dog-star-man) (5)  
+  Film Forum · West Village · $18 general / $12 member  
+  Screening of Stan Brakhage's landmark experimental/avant-garde film Dog Star Man.
+- [Scientific Publishing at the Edge: Trust and Authority in the Age of AI and Open Access](https://www.nyas.org/shaping-science/events/scientific-publishing-at-the-edge-trust-and-authority-in-the-age-of-ai-and-open-access) (3)  
+  New York Academy of Sciences · FiDi · free for members  
+  Discussion on evolving scholarly publishing standards in the AI era.
+- Once Upon a Time in Harlem (3)  
+  Nitehawk Cinema · Williamsburg  
+  Newly restored, 50-years-in-the-making documentary directed by William Greaves' son David, screening in the ADVENTURES IN BLACK CINEMA series.
+- [JUDAS and THE BLACK MESSIAH](https://www.maysles.org/calendar/judas-and-the-black-messiah) (3)  
+  Maysles Documentary Center · Harlem  
+  A film screening at Maysles Documentary Center in Harlem.
 
 ---
 [Full calendar](https://wfreudenheim.github.io/EventScout/)

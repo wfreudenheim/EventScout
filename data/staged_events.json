@@ -7364,27 +7364,6 @@
     "discovered_at": "2026-12-02T08:14:13.735Z"
   },
   {
-    "id": "columbia-heyman-2026-12-01-law-and-climate-action",
-    "title": "Law and Climate Action",
-    "venue_id": "columbia-heyman",
-    "venue_name": "Columbia Society of Fellows / Heyman Center",
-    "date": "2026-12-01",
-    "time_start": "18:30",
-    "description": "Climate Change Conversations roundtable with lawyers and environmental-humanities scholars on how current law facilitates and impedes climate action.",
-    "format": "talk",
-    "interest_score": 4,
-    "tags": [
-      "climate-change"
-    ],
-    "matched_categories": [
-      "Climate & Environment",
-      "Science & Technology Studies / History of Science"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:14:13.746Z"
-  },
-  {
     "id": "columbia-heyman-2026-12-03-history-on-trial-saint-omer",
     "title": "History on Trial: Saint Omer",
     "venue_id": "columbia-heyman",
@@ -7397,23 +7376,6 @@
     "tags": [],
     "matched_categories": [
       "Film & Cinema",
-      "Philosophy & Critical Theory"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:14:13.747Z"
-  },
-  {
-    "id": "columbia-heyman-2026-12-01-new-visions-of-globality",
-    "title": "New Visions of Globality",
-    "venue_id": "columbia-heyman",
-    "venue_name": "Columbia Society of Fellows / Heyman Center",
-    "date": "2026-12-01",
-    "description": "Committee on Global Thought panel, with the Open Society Foundations, exploring new ways of thinking about the global amid shifting international relationships.",
-    "format": "talk",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
       "Philosophy & Critical Theory"
     ],
     "source_agent": "aggregator:inbox",
@@ -7663,24 +7625,6 @@
     "discovered_at": "2026-12-02T08:14:13.813Z"
   },
   {
-    "id": "brooklyn-rail-2026-12-01-olivia-reavey-distension-artist-conversa",
-    "title": "Olivia Reavey: Distension — Artist Conversation",
-    "venue_id": "brooklyn-rail",
-    "venue_name": "The Brooklyn Rail",
-    "date": "2026-12-01",
-    "time_start": "13:00",
-    "description": "Zoom conversation between artist Olivia Reavey and Justine Kurland on Reavey's exhibition Distension at Thomas Erben Gallery.",
-    "format": "talk",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:14:13.830Z"
-  },
-  {
     "id": "brooklyn-rail-2026-12-03-brice-marden-i-am-plane-image-conversati",
     "title": "Brice Marden: I Am Plane Image — Conversation",
     "venue_id": "brooklyn-rail",
@@ -7715,25 +7659,6 @@
     ],
     "matched_categories": [
       "Language & Culture",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:14:13.840Z"
-  },
-  {
-    "id": "asia-society-2026-12-01-film-screening-possible-love",
-    "title": "Film Screening: Possible Love",
-    "venue_id": "asia-society",
-    "venue_name": "Asia Society",
-    "date": "2026-12-01",
-    "time_start": "20:00",
-    "time_end": "22:45",
-    "description": "Lee Chang-dong's first feature in eight years, with an extended introduction by the director and star Jeon Do-yeon.",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
       "Film & Cinema"
     ],
     "source_agent": "aggregator:inbox",
@@ -7928,26 +7853,6 @@
     "discovered_at": "2026-12-02T08:14:13.870Z"
   },
   {
-    "id": "nyu-game-center-2026-11-30-game-design-days-2026",
-    "title": "Game Design Days 2026",
-    "venue_id": "nyu-game-center",
-    "venue_name": "NYU Game Center",
-    "date": "2026-11-30",
-    "description": "Week-long citywide series highlighting NYC's underground independent game development community, running through December 5.",
-    "format": "festival",
-    "interest_score": 3,
-    "tags": [
-      "game-design",
-      "game-development"
-    ],
-    "matched_categories": [
-      "Games & Interactive"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:14:13.870Z"
-  },
-  {
     "id": "amant-2026-12-12-cfgny-kim-gordon-and-bill-nace-book-laun",
     "title": "CFGNY, Kim Gordon, and Bill Nace: Book Launch and Signing",
     "venue_id": "amant",
@@ -8002,24 +7907,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-02T08:14:13.938Z"
-  },
-  {
-    "id": "interference-archive-2026-10-15-call-and-response-songbooks-to-power-the",
-    "title": "Call and Response: Songbooks to Power the Movement",
-    "venue_id": "interference-archive",
-    "venue_name": "Interference Archive",
-    "date": "2026-10-15",
-    "description": "An exhibition showcasing songbooks from Interference Archive's collection drawn from the labor movement, civil rights movement, and socialist schools, exploring how collective singing has powered social movements. On view through January 31, 2027.",
-    "url": "https://interferencearchive.org/exhibition/call-and-response-songbooks-to-power-the-movement/",
-    "format": "gallery",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:18:53.470Z"
   },
   {
     "id": "interference-archive-2026-12-12-the-good-market",
@@ -8142,25 +8029,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-02T08:18:53.495Z"
-  },
-  {
-    "id": "japan-society-2026-10-06-gen-ichir-inokuma-s-nyc-salon",
-    "title": "Gen'ichirō Inokuma's NYC Salon",
-    "venue_id": "japan-society",
-    "venue_name": "Japan Society",
-    "date": "2026-10-06",
-    "description": "A gallery exhibition on Japanese-American artist Gen'ichirō Inokuma, exploring his New York circle which included Mark Rothko, Isamu Noguchi, and John Cage. On view through January 10, 2027.",
-    "url": "https://japansociety.org/gallery/genichiro-inokumas-nyc-salon/",
-    "price": "varies",
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:18:53.504Z"
   },
   {
     "id": "japan-society-2026-12-04-first-fridays-free-gallery-admission",
