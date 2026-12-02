@@ -1,46 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "amant",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:32:09.440Z",
-    "completed_at": "2026-11-08T08:32:09.440Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "la-mama",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:32:09.455Z",
-    "completed_at": "2026-11-08T08:32:09.455Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "index-space",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:32:09.471Z",
-    "completed_at": "2026-11-08T08:32:09.471Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "movement-research",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:32:09.485Z",
-    "completed_at": "2026-11-08T08:32:09.485Z",
-    "events_found": 3,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "danspace-project",
     "scrape_tier_used": 3,
     "started_at": "2026-11-08T08:32:13.611Z",
@@ -4998,6 +4958,46 @@
     "completed_at": "2026-12-02T08:21:08.018Z",
     "events_found": 2,
     "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "creative-time",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:25:02.012Z",
+    "completed_at": "2026-12-02T08:25:02.012Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "wonderville",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:25:02.030Z",
+    "completed_at": "2026-12-02T08:25:02.030Z",
+    "events_found": 11,
+    "events_new": 10,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "abrons-arts-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:25:02.036Z",
+    "completed_at": "2026-12-02T08:25:02.036Z",
+    "events_found": 4,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "celebrate-brooklyn",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:25:02.046Z",
+    "completed_at": "2026-12-02T08:25:02.046Z",
+    "events_found": 1,
+    "events_new": 1,
     "status": "completed"
   }
 ]

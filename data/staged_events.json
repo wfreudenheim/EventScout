@@ -8521,5 +8521,219 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-02T08:21:07.995Z"
+  },
+  {
+    "id": "wonderville-2026-12-05--rhythm-game-and-also-minions-and-nyan-n",
+    "title": "「RHYTHM GAME AND ALSO MINIONS AND NYAN NEKO SUGAR GIRLS RAVE」 by WEEB ADJACENT",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-05",
+    "time_start": "21:00",
+    "description": "A themed rave night combining rhythm games with internet-meme aesthetics, hosted by WEEB ADJACENT at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/rhythm-game-and-also-minions-and-nyan-neko-sugar-girls-rave-12-5-26",
+    "format": "music",
+    "interest_score": 2.8,
+    "tags": [
+      "aesthetics"
+    ],
+    "matched_categories": [
+      "Games & Interactive",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.017Z"
+  },
+  {
+    "id": "wonderville-2026-12-02-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-02",
+    "time_start": "20:00",
+    "description": "Open play night for Killer Queen, the 10-player arcade cabinet game, at Wonderville's Brooklyn arcade.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-12-2-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.015Z"
+  },
+  {
+    "id": "wonderville-2026-12-03-red-parry-nyc-vs-wonderville",
+    "title": "Red Parry NYC vs. Wonderville",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-03",
+    "time_start": "19:00",
+    "description": "A fighting-game crew battle event bringing the Red Parry NYC community to compete at Wonderville's Brooklyn arcade.",
+    "url": "https://www.wonderville.nyc/events/red-parry-12-3-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.015Z"
+  },
+  {
+    "id": "wonderville-2026-12-04-swamp-ratz-florida-x-new-york-takeover-",
+    "title": "SWAMP RATZ (Florida x New York Takeover)",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-04",
+    "time_start": "20:30",
+    "description": "A fighting-game crew showcase pitting Florida and New York players against each other at Wonderville's arcade.",
+    "url": "https://www.wonderville.nyc/events/swamp-ratz-florida-x-new-york-takeover-12-4-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.016Z"
+  },
+  {
+    "id": "wonderville-2026-12-05-kq-wonderville-monthly-byot-bring-your-o",
+    "title": "KQ Wonderville Monthly BYOT (Bring Your Own Team)!",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-05",
+    "time_start": "14:00",
+    "time_end": "18:00",
+    "description": "Monthly Killer Queen 'Bring Your Own Team' tournament night at Wonderville's Brooklyn arcade.",
+    "url": "https://www.wonderville.nyc/events/kq-monthly-byot-12-5-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.016Z"
+  },
+  {
+    "id": "wonderville-2026-12-06-no-wonder",
+    "title": "No Wonder",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-06",
+    "time_start": "20:00",
+    "time_end": "23:00",
+    "description": "An evening arcade event at Wonderville (further details not listed on the venue's main page).",
+    "url": "https://www.wonderville.nyc/events/no-wonder-12-6-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.017Z"
+  },
+  {
+    "id": "wonderville-2026-12-07-the-fort90-broadcast-system-presents-for",
+    "title": "the FORT90 BROADCAST SYSTEM presents: FORT90 TV",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-07",
+    "time_start": "20:00",
+    "description": "A live, public-access-style broadcast variety show staged at Wonderville's arcade by the FORT90 Broadcast System.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-7-26",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.017Z"
+  },
+  {
+    "id": "wonderville-2026-12-08-player-unlocked-presha",
+    "title": "PLAYER UNLOCKED: PRESHA",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-08",
+    "time_start": "21:30",
+    "description": "Player Unlocked music night featuring a DJ/performer set at Wonderville's Brooklyn arcade.",
+    "url": "https://www.wonderville.nyc/events/player-unlocked-presha-12-8-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.017Z"
+  },
+  {
+    "id": "wonderville-2026-12-09-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-09",
+    "time_start": "20:00",
+    "description": "Open play night for Killer Queen, the 10-player arcade cabinet game, at Wonderville's Brooklyn arcade.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-12-9-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.017Z"
+  },
+  {
+    "id": "wonderville-2026-12-10-nostalgic-inference",
+    "title": "Nostalgic Inference",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-10",
+    "time_start": "21:00",
+    "description": "An evening electronic/DJ event at Wonderville's Brooklyn arcade (further details not listed on the venue's main page).",
+    "url": "https://www.wonderville.nyc/events/nostalgic-inference-12-10-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.017Z"
+  },
+  {
+    "id": "celebrate-brooklyn-2027-07-27-benefit-show-the-teskey-brothers-and-dur",
+    "title": "Benefit Show: The Teskey Brothers and Durand Jones & The Indications with special guest Steph Strings",
+    "venue_id": "celebrate-brooklyn",
+    "venue_name": "BRIC Celebrate Brooklyn!",
+    "date": "2027-07-27",
+    "time_start": "18:00",
+    "description": "A benefit concert at the Lena Horne Bandshell in Prospect Park featuring soul/rock acts The Teskey Brothers and Durand Jones & The Indications, with special guest Steph Strings, supporting BRIC Celebrate Brooklyn!.",
+    "url": "https://bricartsmedia.org/event/teskeybrothers-durandjones/",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:25:02.037Z"
   }
 ]
