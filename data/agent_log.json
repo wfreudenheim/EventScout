@@ -1,96 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "wonderville",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:23.103Z",
-    "completed_at": "2026-11-08T08:27:23.103Z",
-    "events_found": 9,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "moma-ps1",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:23.114Z",
-    "completed_at": "2026-11-08T08:27:23.114Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "national-sawdust",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:26.664Z",
-    "completed_at": "2026-11-08T08:27:26.664Z",
-    "events_found": 10,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "roulette",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:26.684Z",
-    "completed_at": "2026-11-08T08:27:26.684Z",
-    "events_found": 10,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "center-for-architecture",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:26.699Z",
-    "completed_at": "2026-11-08T08:27:26.699Z",
-    "events_found": 6,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "cooper-union",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:26.707Z",
-    "completed_at": "2026-11-08T08:27:26.707Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "printed-matter",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:30.612Z",
-    "completed_at": "2026-11-08T08:27:30.612Z",
-    "events_found": 6,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "architectural-league",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:30.622Z",
-    "completed_at": "2026-11-08T08:27:30.622Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "nyas",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:30.630Z",
-    "completed_at": "2026-11-08T08:27:30.630Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "poetry-project",
     "scrape_tier_used": 3,
     "started_at": "2026-11-08T08:27:30.645Z",
@@ -4998,6 +4908,96 @@
     "completed_at": "2026-12-02T08:14:13.956Z",
     "events_found": 1,
     "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "blank-forms",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:48.768Z",
+    "completed_at": "2026-12-02T08:18:48.768Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "brooklyn-rail",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:48.775Z",
+    "completed_at": "2026-12-02T08:18:48.775Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "culturehub",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:48.781Z",
+    "completed_at": "2026-12-02T08:18:48.781Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "onassis-onx",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:48.786Z",
+    "completed_at": "2026-12-02T08:18:48.786Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "interference-archive",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:53.484Z",
+    "completed_at": "2026-12-02T08:18:53.484Z",
+    "events_found": 2,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "maysles-documentary-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:53.493Z",
+    "completed_at": "2026-12-02T08:18:53.493Z",
+    "events_found": 10,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "millennium-film-workshop",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:53.501Z",
+    "completed_at": "2026-12-02T08:18:53.502Z",
+    "events_found": 3,
+    "events_new": 3,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "japan-society",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:53.510Z",
+    "completed_at": "2026-12-02T08:18:53.510Z",
+    "events_found": 2,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "experimental-intermedia",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:18:53.517Z",
+    "completed_at": "2026-12-02T08:18:53.517Z",
+    "events_found": 1,
+    "events_new": 1,
     "status": "completed"
   }
 ]

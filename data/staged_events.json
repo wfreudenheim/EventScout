@@ -8002,5 +8002,206 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-02T08:14:13.938Z"
+  },
+  {
+    "id": "interference-archive-2026-10-15-call-and-response-songbooks-to-power-the",
+    "title": "Call and Response: Songbooks to Power the Movement",
+    "venue_id": "interference-archive",
+    "venue_name": "Interference Archive",
+    "date": "2026-10-15",
+    "description": "An exhibition showcasing songbooks from Interference Archive's collection drawn from the labor movement, civil rights movement, and socialist schools, exploring how collective singing has powered social movements. On view through January 31, 2027.",
+    "url": "https://interferencearchive.org/exhibition/call-and-response-songbooks-to-power-the-movement/",
+    "format": "gallery",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary art (general)"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.470Z"
+  },
+  {
+    "id": "interference-archive-2026-12-12-the-good-market",
+    "title": "The Good Market",
+    "venue_id": "interference-archive",
+    "venue_name": "Interference Archive",
+    "date": "2026-12-12",
+    "time_start": "12:00",
+    "description": "A cozy holiday market at Interference Archive featuring a cohort of makers, artists, and community organizations selling zines, books, art, and handmade goods.",
+    "url": "https://interferencearchive.org/event/the-good-market/",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary art (general)",
+      "Hackerspaces & creative tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.471Z"
+  },
+  {
+    "id": "maysles-documentary-center-2026-12-09-judas-and-the-black-messiah",
+    "title": "JUDAS and THE BLACK MESSIAH",
+    "venue_id": "maysles-documentary-center",
+    "venue_name": "Maysles Documentary Center",
+    "date": "2026-12-09",
+    "description": "A film screening at Maysles Documentary Center in Harlem.",
+    "url": "https://www.maysles.org/calendar/judas-and-the-black-messiah",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & cinema",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.487Z"
+  },
+  {
+    "id": "maysles-documentary-center-2026-12-10-the-murder-of-fred-hampton",
+    "title": "THE MURDER OF FRED HAMPTON",
+    "venue_id": "maysles-documentary-center",
+    "venue_name": "Maysles Documentary Center",
+    "date": "2026-12-10",
+    "description": "A documentary screening at Maysles Documentary Center in Harlem.",
+    "url": "https://www.maysles.org/calendar/the-murder-of-fred-hampton",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & cinema",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.487Z"
+  },
+  {
+    "id": "millennium-film-workshop-2026-12-02-reflex-72-x-millennium",
+    "title": "REFLEX 72 x MILLENNIUM",
+    "venue_id": "millennium-film-workshop",
+    "venue_name": "Millennium Film Workshop",
+    "date": "2026-12-02",
+    "time_start": "20:15",
+    "description": "An all-analog screening program shot on videotape, presented at Millennium Film Workshop in Bushwick. Doors at 7:30pm, films at 8:15pm.",
+    "url": "https://www.millenniumfilm.org/",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & cinema",
+      "Experimental animation/moving image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.494Z"
+  },
+  {
+    "id": "millennium-film-workshop-2026-12-04-chihiro-ito-s-reel-to-reel-my-journey-to",
+    "title": "Chihiro Ito's Reel to Reel: My Journey to Jonas Mekas",
+    "venue_id": "millennium-film-workshop",
+    "venue_name": "Millennium Film Workshop",
+    "date": "2026-12-04",
+    "time_start": "20:00",
+    "description": "A screening and exhibition at Millennium Film Workshop tracing Chihiro Ito's journey exploring the legacy of avant-garde filmmaker Jonas Mekas. Screening doors at 7:30pm, film at 8:00pm; exhibition on view through December 9.",
+    "url": "https://www.millenniumfilm.org/",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & cinema",
+      "Experimental animation/moving image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.495Z"
+  },
+  {
+    "id": "millennium-film-workshop-2026-12-13-vhs-holiday-market",
+    "title": "VHS Holiday Market",
+    "venue_id": "millennium-film-workshop",
+    "venue_name": "Millennium Film Workshop",
+    "date": "2026-12-13",
+    "time_start": "12:00",
+    "time_end": "19:00",
+    "description": "Independent videotape vendors table all day at Millennium Film Workshop for a VHS-focused holiday market.",
+    "url": "https://www.millenniumfilm.org/",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & creative tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.495Z"
+  },
+  {
+    "id": "japan-society-2026-10-06-gen-ichir-inokuma-s-nyc-salon",
+    "title": "Gen'ichirō Inokuma's NYC Salon",
+    "venue_id": "japan-society",
+    "venue_name": "Japan Society",
+    "date": "2026-10-06",
+    "description": "A gallery exhibition on Japanese-American artist Gen'ichirō Inokuma, exploring his New York circle which included Mark Rothko, Isamu Noguchi, and John Cage. On view through January 10, 2027.",
+    "url": "https://japansociety.org/gallery/genichiro-inokumas-nyc-salon/",
+    "price": "varies",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary art (general)"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.504Z"
+  },
+  {
+    "id": "japan-society-2026-12-04-first-fridays-free-gallery-admission",
+    "title": "First Fridays Free Gallery Admission",
+    "venue_id": "japan-society",
+    "venue_name": "Japan Society",
+    "date": "2026-12-04",
+    "time_start": "17:00",
+    "time_end": "19:00",
+    "description": "Free admission to the Japan Society gallery, including the current Gen'ichirō Inokuma's NYC Salon exhibition.",
+    "url": "https://japansociety.org/gallery/genichiro-inokumas-nyc-salon/",
+    "price": "free",
+    "format": "gallery",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary art (general)"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.504Z"
+  },
+  {
+    "id": "experimental-intermedia-2026-12-06-50-years-of-people-working-at-experiment",
+    "title": "50+ Years of People Working at Experimental Intermedia",
+    "venue_id": "experimental-intermedia",
+    "venue_name": "Experimental Intermedia",
+    "date": "2026-12-06",
+    "time_start": "18:00",
+    "description": "A single long-night celebration of over half a century of Experimental Intermedia, featuring dance films by Elaine Summers, live music by Joseph Sledgianowski, Al Margolis, Ben Manley, and Dan Evans Farkas, live video by Katherine Liberovskaya, live A/V by Davide Aiden, and music and film by the late Phill Niblock. Also streamed live on Wave Farm radio.",
+    "url": "https://www.experimentalintermedia.org/concerts/29/December29/december29.shtml",
+    "price": "$15-$30+ sliding scale",
+    "format": "performance",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Experimental music/sound art",
+      "Experimental animation/moving image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:18:53.512Z"
   }
 ]
