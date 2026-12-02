@@ -7287,5 +7287,720 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:24:30.206Z"
+  },
+  {
+    "id": "jalopy-theatre-2026-12-10-jalopy-s-20th-birthday-party",
+    "title": "Jalopy's 20th Birthday Party",
+    "venue_id": "jalopy-theatre",
+    "venue_name": "Jalopy Theatre",
+    "date": "2026-12-10",
+    "description": "Jalopy celebrates 20 years at Gottscheer Hall with performances by Mamie Minch, Jackson and the Janks, Feral Foster's new band (New World Blues release show), and guest Jerron Paxton.",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.666Z"
+  },
+  {
+    "id": "vera-list-center-2026-12-12-war-trash-a-symposium-reckoning-with-war",
+    "title": "War Trash: A Symposium Reckoning with War Waste",
+    "venue_id": "vera-list-center",
+    "venue_name": "Vera List Center for Art and Politics",
+    "date": "2026-12-12",
+    "time_start": "15:30",
+    "description": "Symposium with artist Aziz Hazara and scholars Adam HajYahia, Tom Keenan, Saad Khan, Madiha Tahir, Jasbir K. Puar, and Sophia Stamatopoulou-Robbins, tied to Hazara's SculptureCenter exhibition Coming Home.",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Philosophy & Critical Theory",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.675Z"
+  },
+  {
+    "id": "lincoln-center-summer-2026-12-05-art-bath",
+    "title": "Art Bath",
+    "venue_id": "lincoln-center-summer",
+    "venue_name": "Lincoln Center (Summer for the City / Atrium)",
+    "date": "2026-12-05",
+    "time_start": "19:30",
+    "description": "Performance series melding music, opera, theater, dance, and visual art into one immersive evening.",
+    "price": "free",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.726Z"
+  },
+  {
+    "id": "printed-matter-2026-12-08-our-gay-children-nyc-gay-liberation-marc",
+    "title": "Our Gay Children: NYC Gay Liberation Marches, 1979-80",
+    "venue_id": "printed-matter",
+    "venue_name": "Printed Matter",
+    "date": "2026-12-08",
+    "time_start": "18:00",
+    "description": "Presentation and signing on the history of NYC Gay Liberation Marches.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.735Z"
+  },
+  {
+    "id": "columbia-heyman-2026-12-01-law-and-climate-action",
+    "title": "Law and Climate Action",
+    "venue_id": "columbia-heyman",
+    "venue_name": "Columbia Society of Fellows / Heyman Center",
+    "date": "2026-12-01",
+    "time_start": "18:30",
+    "description": "Climate Change Conversations roundtable with lawyers and environmental-humanities scholars on how current law facilitates and impedes climate action.",
+    "format": "talk",
+    "interest_score": 4,
+    "tags": [
+      "climate-change"
+    ],
+    "matched_categories": [
+      "Climate & Environment",
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.746Z"
+  },
+  {
+    "id": "columbia-heyman-2026-12-03-history-on-trial-saint-omer",
+    "title": "History on Trial: Saint Omer",
+    "venue_id": "columbia-heyman",
+    "venue_name": "Columbia Society of Fellows / Heyman Center",
+    "date": "2026-12-03",
+    "time_start": "18:30",
+    "description": "Screening of Saint Omer, inspired by a real French trial, followed by discussion with Aubrey Gabel and Zoë L. Henry.",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.747Z"
+  },
+  {
+    "id": "columbia-heyman-2026-12-01-new-visions-of-globality",
+    "title": "New Visions of Globality",
+    "venue_id": "columbia-heyman",
+    "venue_name": "Columbia Society of Fellows / Heyman Center",
+    "date": "2026-12-01",
+    "description": "Committee on Global Thought panel, with the Open Society Foundations, exploring new ways of thinking about the global amid shifting international relationships.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.747Z"
+  },
+  {
+    "id": "columbia-heyman-2026-12-02-celebrating-recent-work-by-yana-skorobog",
+    "title": "Celebrating Recent Work by Yana Skorobogatov",
+    "venue_id": "columbia-heyman",
+    "venue_name": "Columbia Society of Fellows / Heyman Center",
+    "date": "2026-12-02",
+    "time_start": "18:15",
+    "description": "New Books Series event honoring Fate in My Hands: The Death Penalty in the Soviet Union.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.747Z"
+  },
+  {
+    "id": "columbia-heyman-2026-12-04-tell-me-about-a-complicated-epic-the-ody",
+    "title": "Tell Me About a Complicated Epic... The Odyssey in Celluloid",
+    "venue_id": "columbia-heyman",
+    "venue_name": "Columbia Society of Fellows / Heyman Center",
+    "date": "2026-12-04",
+    "time_start": "18:00",
+    "description": "Discussion unpacking Christopher Nolan's film adaptation of The Odyssey, with faculty remarks and open discussion.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.747Z"
+  },
+  {
+    "id": "nitehawk-2026-12-07-dead-city-punx-w-q-a-",
+    "title": "Dead City Punx (w/ Q&A)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2026-12-07",
+    "description": "New music documentary screening followed by Q&A with the director and band members.",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.755Z"
+  },
+  {
+    "id": "nitehawk-2026-12-04-female-trouble-35mm-",
+    "title": "Female Trouble (35mm)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2026-12-04",
+    "time_start": "23:59",
+    "description": "35mm midnight screening of John Waters' cult classic Female Trouble.",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.755Z"
+  },
+  {
+    "id": "nitehawk-2026-12-11-visitor-q-25th-anniversary-midnite-",
+    "title": "Visitor Q (25th Anniversary, Midnite)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2026-12-11",
+    "time_start": "23:59",
+    "description": "25th-anniversary midnight screening of Takashi Miike's psychotic black comedy Visitor Q.",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.755Z"
+  },
+  {
+    "id": "nitehawk-2026-12-14-black-christmas-2006-w-drag-pre-show-",
+    "title": "Black Christmas [2006] (w/ drag pre-show)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2026-12-14",
+    "description": "Screening of the 2006 Black Christmas remake with a killer drag pre-show and live commentary.",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.755Z"
+  },
+  {
+    "id": "nitehawk-2026-12-16-carol-w-drag-pre-show-",
+    "title": "Carol (w/ drag pre-show)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2026-12-16",
+    "description": "Miss Malice Presents a holiday drag show ahead of a screening of Todd Haynes' Carol.",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.755Z"
+  },
+  {
+    "id": "nitehawk-2026-12-31-the-shining",
+    "title": "The Shining",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2026-12-31",
+    "description": "New Year's Eve screening of Stanley Kubrick's The Shining.",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.755Z"
+  },
+  {
+    "id": "the-kitchen-2027-01-21-steffani-jemison-cant-flight-theater-per",
+    "title": "Steffani Jemison: Cant — Flight Theater Performances",
+    "venue_id": "the-kitchen",
+    "venue_name": "The Kitchen",
+    "date": "2027-01-21",
+    "time_start": "19:00",
+    "description": "First of three live performances (Jan 21, 28, Feb 4) extending Jemison's Flight Theater project, combining language and movement games with new and recomposed material.",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.804Z"
+  },
+  {
+    "id": "the-kitchen-2027-01-30-cant-birding-walk-with-ditmas-park-birdw",
+    "title": "Cant — Birding Walk with Ditmas Park Birdwatcher's Club",
+    "venue_id": "the-kitchen",
+    "venue_name": "The Kitchen",
+    "date": "2027-01-30",
+    "time_start": "11:00",
+    "time_end": "13:00",
+    "description": "Guided birding walk through Hudson River Park connected to Jemison's Cant exhibition, concluding with a gallery tour.",
+    "format": "walk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.804Z"
+  },
+  {
+    "id": "guggenheim-2026-12-02-caf-rebay-x-patrick-rosal",
+    "title": "Café Rebay x Patrick Rosal",
+    "venue_id": "guggenheim",
+    "venue_name": "Guggenheim",
+    "date": "2026-12-02",
+    "time_start": "10:30",
+    "time_end": "17:00",
+    "description": "Public participatory project in which Poet-in-Residence Patrick Rosal poses questions on water, inviting visitor reflection and making.",
+    "price": "free with admission",
+    "format": "workshop",
+    "interest_score": 3.1,
+    "tags": [
+      "water"
+    ],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.813Z"
+  },
+  {
+    "id": "guggenheim-2026-12-08-a-ceremony-for-water",
+    "title": "A Ceremony for Water",
+    "venue_id": "guggenheim",
+    "venue_name": "Guggenheim",
+    "date": "2026-12-08",
+    "time_start": "18:30",
+    "time_end": "20:30",
+    "description": "Closing ceremony for Poet-in-Residence Patrick Rosal's residency, bringing together spoken word, movement, and music in a communal poetic ritual on the theme of water.",
+    "format": "performance",
+    "interest_score": 3.1,
+    "tags": [
+      "water"
+    ],
+    "matched_categories": [
+      "Philosophy & Critical Theory",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.813Z"
+  },
+  {
+    "id": "guggenheim-2026-12-09-princess-lockerooo-s-the-nutwaacker-a-da",
+    "title": "Princess Lockerooo's The NutWAACKer: A Dance Concert",
+    "venue_id": "guggenheim",
+    "venue_name": "Guggenheim",
+    "date": "2026-12-09",
+    "time_start": "19:00",
+    "description": "Reimagined holiday dance classic merging Tchaikovsky's classical score with NYC underground dance culture.",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.813Z"
+  },
+  {
+    "id": "brooklyn-rail-2026-12-01-olivia-reavey-distension-artist-conversa",
+    "title": "Olivia Reavey: Distension — Artist Conversation",
+    "venue_id": "brooklyn-rail",
+    "venue_name": "The Brooklyn Rail",
+    "date": "2026-12-01",
+    "time_start": "13:00",
+    "description": "Zoom conversation between artist Olivia Reavey and Justine Kurland on Reavey's exhibition Distension at Thomas Erben Gallery.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.830Z"
+  },
+  {
+    "id": "brooklyn-rail-2026-12-03-brice-marden-i-am-plane-image-conversati",
+    "title": "Brice Marden: I Am Plane Image — Conversation",
+    "venue_id": "brooklyn-rail",
+    "venue_name": "The Brooklyn Rail",
+    "date": "2026-12-03",
+    "time_start": "13:00",
+    "description": "Zoom conversation on Brice Marden's exhibition at Gagosian with art historians Eileen Costello and Pepe Karmel and artist Eric N. Mack.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.831Z"
+  },
+  {
+    "id": "asia-society-2027-01-03-film-screening-satan-s-slaves-10th-anniv",
+    "title": "Film Screening: Satan's Slaves (10th Anniversary)",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-03",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "description": "Indonesian horror maestro Joko Anwar presents a 10th-anniversary screening of his film Satan's Slaves.",
+    "format": "screening",
+    "interest_score": 5,
+    "tags": [
+      "horror",
+      "indonesian"
+    ],
+    "matched_categories": [
+      "Language & Culture",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.840Z"
+  },
+  {
+    "id": "asia-society-2026-12-01-film-screening-possible-love",
+    "title": "Film Screening: Possible Love",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2026-12-01",
+    "time_start": "20:00",
+    "time_end": "22:45",
+    "description": "Lee Chang-dong's first feature in eight years, with an extended introduction by the director and star Jeon Do-yeon.",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.840Z"
+  },
+  {
+    "id": "asia-society-2026-12-04-dance-as-world-building",
+    "title": "Dance as World Building",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2026-12-04",
+    "time_start": "18:30",
+    "time_end": "19:30",
+    "description": "Conversation and movement exploring dance as cultural exchange and diplomacy, featuring Benjamin Akio Kimitch, NiNi Dongnier, and Chun Wai Chan across Peking Opera, Bugaku, and classical ballet traditions.",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [
+      "cultural-exchange"
+    ],
+    "matched_categories": [
+      "Language & Culture",
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.840Z"
+  },
+  {
+    "id": "wave-farm-2026-12-15-listening-glossary-conversation-2-enviro",
+    "title": "Listening Glossary Conversation 2: Environmental Listening",
+    "venue_id": "wave-farm",
+    "venue_name": "Wave Farm",
+    "date": "2026-12-15",
+    "time_start": "11:00",
+    "time_end": "12:00",
+    "description": "Conversation with Hildegard Westerkamp, Alice Eldridge, and Riya Raagini on environmental and more-than-human forms of listening.",
+    "format": "talk",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.853Z"
+  },
+  {
+    "id": "wave-farm-2026-12-12-christof-migone-s-fire-",
+    "title": "Christof Migone's \"-Fire-\"",
+    "venue_id": "wave-farm",
+    "venue_name": "Wave Farm",
+    "date": "2026-12-12",
+    "time_start": "12:00",
+    "description": "12-hour durational sound broadcast event, the seventh in a 12-year annual series spelling out \"You And I Are Water Earth Fire Air Of Life And Death.\"",
+    "format": "other",
+    "interest_score": 3.1,
+    "tags": [
+      "water"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.853Z"
+  },
+  {
+    "id": "wave-farm-2026-12-09--local-waves-at-the-local-play-time",
+    "title": "((Local Waves)) at The Local: Play Time",
+    "venue_id": "wave-farm",
+    "venue_name": "Wave Farm",
+    "date": "2026-12-09",
+    "time_start": "19:30",
+    "time_end": "22:00",
+    "description": "Free monthly experimental-music series curated by Chosen Family Presents and broadcast on WGXC; this edition features Play Time (Booker Stardrum, Will Epstein, Ben Vida).",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.852Z"
+  },
+  {
+    "id": "wave-farm-2026-12-11-sovereign-sound-systems-yvhiketv-ancestr",
+    "title": "Sovereign Sound Systems: Yvhiketv / Ancestral Transmissions",
+    "venue_id": "wave-farm",
+    "venue_name": "Wave Farm",
+    "date": "2026-12-11",
+    "time_start": "15:00",
+    "time_end": "16:00",
+    "description": "Archival sound assemblage by Cherokee/Muscogee radio art fellow Elisa Harkins exploring Indigenous singing, storytelling, and transmission.",
+    "format": "other",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.852Z"
+  },
+  {
+    "id": "wave-farm-2026-12-18-sovereign-sound-systems-embodied-practic",
+    "title": "Sovereign Sound Systems: Embodied Practices",
+    "venue_id": "wave-farm",
+    "venue_name": "Wave Farm",
+    "date": "2026-12-18",
+    "time_start": "15:00",
+    "time_end": "16:00",
+    "description": "Episode exploring Indigenous approaches to experimental sound, poetry, and field recording with works by January Rogers, Jeneen Frei Njootli, Edzi'u, RUTMEAT, Layli Long Soldier, and John Hill.",
+    "format": "other",
+    "interest_score": 3,
+    "tags": [
+      "field-recording"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.853Z"
+  },
+  {
+    "id": "wave-farm-2026-12-20-while-the-crash-of-collapsing-walls-soun",
+    "title": "while the crash of collapsing walls sounds in our ears",
+    "venue_id": "wave-farm",
+    "venue_name": "Wave Farm",
+    "date": "2026-12-20",
+    "time_start": "16:00",
+    "time_end": "16:30",
+    "description": "Interdisciplinary artist Pohan discusses her multi-channel surround sound installation retelling Euripides' Medea.",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [
+      "installation",
+      "sound-installation"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.853Z"
+  },
+  {
+    "id": "wave-farm-2026-12-18-wave-farm-holiday-party",
+    "title": "Wave Farm Holiday Party",
+    "venue_id": "wave-farm",
+    "venue_name": "Wave Farm",
+    "date": "2026-12-18",
+    "time_start": "19:00",
+    "time_end": "21:00",
+    "description": "Holiday party at the Wave Farm Catskill studio with a live DJ set from SVB, live broadcast, and the experimental radio community.",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.852Z"
+  },
+  {
+    "id": "nyu-game-center-2026-12-03-nyu-game-center-lecture-series-presents-",
+    "title": "NYU Game Center Lecture Series Presents Patrick Trinh",
+    "venue_id": "nyu-game-center",
+    "venue_name": "NYU Game Center",
+    "date": "2026-12-03",
+    "time_start": "19:00",
+    "time_end": "20:30",
+    "description": "Experimental performance/talk exploring the similarities between games and music/rave spaces via McKenzie Wark's Gamer Theory and Raving, the Situationist International, and the origins of techno.",
+    "format": "talk",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive",
+      "Sound & Music",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.870Z"
+  },
+  {
+    "id": "nyu-game-center-2026-11-30-game-design-days-2026",
+    "title": "Game Design Days 2026",
+    "venue_id": "nyu-game-center",
+    "venue_name": "NYU Game Center",
+    "date": "2026-11-30",
+    "description": "Week-long citywide series highlighting NYC's underground independent game development community, running through December 5.",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [
+      "game-design",
+      "game-development"
+    ],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.870Z"
+  },
+  {
+    "id": "amant-2026-12-12-cfgny-kim-gordon-and-bill-nace-book-laun",
+    "title": "CFGNY, Kim Gordon, and Bill Nace: Book Launch and Signing",
+    "venue_id": "amant",
+    "venue_name": "Amant",
+    "date": "2026-12-12",
+    "time_start": "16:00",
+    "description": "Signing celebrating new publications CFGNY: Collecting Finding Generating NY and Kim Gordon: Count Your Chickens, with Kim Gordon and Bill Nace.",
+    "price": "free",
+    "format": "reading",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.927Z"
+  },
+  {
+    "id": "amant-2027-01-22-ciccio-the-grid",
+    "title": "Ciccio: The Grid",
+    "venue_id": "amant",
+    "venue_name": "Amant",
+    "date": "2027-01-22",
+    "description": "New installation-based commission by NY collective Ciccio opening in Amant's AZ gallery.",
+    "price": "free",
+    "format": "opening",
+    "interest_score": 2.2,
+    "tags": [
+      "installation"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.927Z"
+  },
+  {
+    "id": "la-mama-2026-12-14-experiments-reading-elephant-memory-memo",
+    "title": "Experiments Reading: Elephant Memory (Memoria de Elefante)",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2026-12-14",
+    "format": "reading",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:14:13.938Z"
   }
 ]
