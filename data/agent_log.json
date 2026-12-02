@@ -1,66 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "fridman-gallery",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:34.284Z",
-    "completed_at": "2026-11-08T08:27:34.284Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "public-records",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:34.303Z",
-    "completed_at": "2026-11-08T08:27:34.303Z",
-    "events_found": 12,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "swiss-institute",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:34.313Z",
-    "completed_at": "2026-11-08T08:27:34.313Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "white-columns",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:32:09.395Z",
-    "completed_at": "2026-11-08T08:32:09.395Z",
-    "events_found": 6,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "participant-inc",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:32:09.406Z",
-    "completed_at": "2026-11-08T08:32:09.406Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "recess-art",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:32:09.421Z",
-    "completed_at": "2026-11-08T08:32:09.421Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "amant",
     "scrape_tier_used": 3,
     "started_at": "2026-11-08T08:32:09.440Z",
@@ -4997,6 +4937,66 @@
     "started_at": "2026-12-02T08:19:10.602Z",
     "completed_at": "2026-12-02T08:19:10.602Z",
     "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "world-music-institute",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:21:07.976Z",
+    "completed_at": "2026-12-02T08:21:07.976Z",
+    "events_found": 11,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "anthology-film-archives",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:21:07.987Z",
+    "completed_at": "2026-12-02T08:21:07.987Z",
+    "events_found": 12,
+    "events_new": 11,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "issue-project-room",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:21:07.993Z",
+    "completed_at": "2026-12-02T08:21:07.993Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "e-flux",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:21:08.002Z",
+    "completed_at": "2026-12-02T08:21:08.002Z",
+    "events_found": 4,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "simons-foundation",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:21:08.008Z",
+    "completed_at": "2026-12-02T08:21:08.008Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "bitforms",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:21:08.018Z",
+    "completed_at": "2026-12-02T08:21:08.018Z",
+    "events_found": 2,
     "events_new": 0,
     "status": "completed"
   }

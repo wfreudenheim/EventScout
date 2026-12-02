@@ -8203,5 +8203,323 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-02T08:18:53.512Z"
+  },
+  {
+    "id": "world-music-institute-2027-04-13-leenalchi",
+    "title": "Leenalchi",
+    "venue_id": "world-music-institute",
+    "venue_name": "World Music Institute",
+    "date": "2027-04-13",
+    "time_start": "20:00",
+    "description": "Korean sextet Leenalchi blends traditional pansori narrative singing with electronic dance rhythms, performing at Pioneer Works.",
+    "url": "https://www.worldmusicinstitute.org/leenalchi-at-pioneer-works/",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "pansori"
+    ],
+    "matched_categories": [
+      "Experimental music, electronic music, sound art, noise, modular synth",
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.961Z"
+  },
+  {
+    "id": "world-music-institute-2027-04-08-vieux-farka-tour-and-roberto-fonseca",
+    "title": "Vieux Farka Touré and Roberto Fonseca",
+    "venue_id": "world-music-institute",
+    "venue_name": "World Music Institute",
+    "date": "2027-04-08",
+    "time_start": "20:00",
+    "description": "Malian guitarist Vieux Farka Touré and Cuban pianist Roberto Fonseca share the stage at NYC Skirball Center, presented by World Music Institute.",
+    "url": "https://www.worldmusicinstitute.org/vieux-farka-toure-and-roberto-fonseca/",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [
+      "world-music"
+    ],
+    "matched_categories": [
+      "Experimental music, electronic music, sound art, noise, modular synth",
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.961Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-03-mono-no-aware-xx-east-facing-west",
+    "title": "Mono No Aware XX: East Facing West",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-03",
+    "time_start": "19:00",
+    "description": "A program from Mono No Aware's twentieth-anniversary series, presenting experimental analog and handmade film work.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62430",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Experimental animation, video art, moving image, game engine cinema",
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.978Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-06-cinexp-rimentaux-a-meeting-with-abigail-",
+    "title": "Cinexpérimentaux: A Meeting with Abigail Child",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-06",
+    "time_start": "15:00",
+    "description": "A screening and discussion with pioneering experimental filmmaker Abigail Child, surveying her work across structural film and feminist avant-garde cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62405",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "experimental-film"
+    ],
+    "matched_categories": [
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema",
+      "Experimental animation, video art, moving image, game engine cinema",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.978Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-08-urban-video-project",
+    "title": "Urban Video Project",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-08",
+    "time_start": "19:00",
+    "description": "A screening program highlighting video art works, presented as part of Anthology's moving-image programming.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62384",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "video-art"
+    ],
+    "matched_categories": [
+      "Experimental animation, video art, moving image, game engine cinema",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.978Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-13-eyeworks-short-film-pgm-1",
+    "title": "Eyeworks Short Film Pgm 1",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-13",
+    "time_start": "17:30",
+    "description": "The first of two programs from Eyeworks, a festival dedicated to experimental animation and handmade short film.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62437",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "animation",
+      "experimental-animation",
+      "short-film"
+    ],
+    "matched_categories": [
+      "Experimental animation, video art, moving image, game engine cinema",
+      "Experimental Animation & Moving Image",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.978Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-13-eyeworks-short-film-pgm-2",
+    "title": "Eyeworks Short Film Pgm 2",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-13",
+    "time_start": "20:00",
+    "description": "The second Eyeworks program of the evening, showcasing experimental animated short films.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62439",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "short-film"
+    ],
+    "matched_categories": [
+      "Experimental animation, video art, moving image, game engine cinema",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.978Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-15-ec-peter-kubelka-the-complete-works-new-",
+    "title": "EC: Peter Kubelka (The Complete Works): New 35mm Prints!",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-15",
+    "time_start": "18:45",
+    "description": "New 35mm prints of the complete works of Austrian structural filmmaker Peter Kubelka, screened as part of the Essential Cinema series.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62241",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema",
+      "Experimental animation, video art, moving image, game engine cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.979Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-15-ec-kuchar-lye",
+    "title": "EC: Kuchar / Lye",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-15",
+    "time_start": "20:45",
+    "description": "An Essential Cinema double bill pairing the underground films of George Kuchar with the pioneering hand-painted animation of Len Lye.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62243",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "animation"
+    ],
+    "matched_categories": [
+      "Experimental animation, video art, moving image, game engine cinema",
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.979Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-19-ec-george-landow-aka-owen-land",
+    "title": "EC: George Landow, aka Owen Land",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-19",
+    "time_start": "16:15",
+    "description": "An Essential Cinema program devoted to the structuralist and conceptually playful films of George Landow (Owen Land).",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62244",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema",
+      "Experimental animation, video art, moving image, game engine cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.979Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-19-ec-l-ger-murphy-picabia-clair-man-ray-du",
+    "title": "EC: Léger & Murphy / Picabia & Clair / Man Ray & Duchamp",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-19",
+    "time_start": "20:15",
+    "description": "An Essential Cinema program of early 20th-century avant-garde film collaborations between modernist painters and filmmakers, including Fernand Léger, Francis Picabia, and Man Ray.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62247",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema",
+      "Experimental animation, video art, moving image, game engine cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.979Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-20-mono-no-aware-xx-redux-program",
+    "title": "Mono No Aware XX: Redux Program",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-20",
+    "time_start": "18:00",
+    "description": "A redux program from the Mono No Aware twentieth-anniversary series of experimental and analog film work.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62432",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Experimental animation, video art, moving image, game engine cinema",
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.979Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-20-ec-christopher-maclaine",
+    "title": "EC: Christopher MacLaine",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-20",
+    "time_start": "16:00",
+    "description": "An Essential Cinema program of the visionary, poetic underground films of Christopher MacLaine.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62248",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema",
+      "Experimental animation, video art, moving image, game engine cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.979Z"
+  },
+  {
+    "id": "e-flux-2026-12-10-event-scores-by-alison-knowles",
+    "title": "Event Scores by Alison Knowles",
+    "venue_id": "e-flux",
+    "venue_name": "e-flux",
+    "date": "2026-12-10",
+    "time_start": "19:00",
+    "description": "A live performance of Fluxus artist Alison Knowles's participatory \"event scores,\" conceptual instructions realized as performance, at e-flux.",
+    "url": "https://www.e-flux.com/events/6783411/event-scores-by-alison-knowles/",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary art (general) — gallery openings, exhibitions, sculpture, photography",
+      "Philosophy, critical theory, media theory, cybernetics, posthumanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.995Z"
+  },
+  {
+    "id": "e-flux-2026-12-15-invocation-for-the-undefended-heart",
+    "title": "Invocation for the Undefended Heart",
+    "venue_id": "e-flux",
+    "venue_name": "e-flux",
+    "date": "2026-12-15",
+    "time_start": "19:00",
+    "description": "A screening and talk program at e-flux Screening Room presenting artists' moving-image work.",
+    "url": "https://www.e-flux.com/events/6783410/invocation-for-the-undefended-heart/",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-02T08:21:07.995Z"
   }
 ]
