@@ -188,31 +188,6 @@
     "discovered_at": "2026-07-27T15:32:29.545Z"
   },
   {
-    "id": "vera-list-center-2026-11-30-saidiya-hartman-aica-usa-kippy-stroud-di",
-    "title": "Saidiya Hartman: AICA-USA Kippy Stroud Distinguished Critic Lecture",
-    "venue_id": "vera-list-center",
-    "venue_name": "Vera List Center for Art and Politics",
-    "date": "2026-11-30",
-    "time_start": "18:30",
-    "time_end": "20:00",
-    "description": "Scholar and writer Saidiya Hartman delivers the 20th annual Distinguished Critic Lecture on contemporary art criticism. Theresa Lang Center, The New School; in person and livestreamed.",
-    "url": "https://veralistcenter.org",
-    "price": "free",
-    "format": "talk",
-    "interest_score": 3,
-    "tags": [
-      "contemporary-art",
-      "art-criticism"
-    ],
-    "matched_categories": [
-      "Philosophy & Critical Theory",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-09-15T14:55:26.169Z"
-  },
-  {
     "id": "japan-society-2026-12-11-white-stones-kaoru-watanabe-kite-world-p",
     "title": "White Stones — Kaoru Watanabe & Kite (World Premiere)",
     "venue_id": "japan-society",
@@ -365,28 +340,6 @@
     "discovered_at": "2026-09-23T07:18:14.624Z"
   },
   {
-    "id": "performance-space-ny-2026-12-01-open-room-open-decks",
-    "title": "OPEN ROOM: Open Decks",
-    "venue_id": "performance-space-ny",
-    "venue_name": "Performance Space New York",
-    "date": "2026-12-01",
-    "time_start": "18:00",
-    "description": "A limited-slot open-decks DJ session within Jesús Hilario-Reyes's 'Cavernous Shoal' installation in Performance Space New York's publicly accessible OPEN ROOM.",
-    "price": "free",
-    "format": "music",
-    "interest_score": 2.2,
-    "tags": [
-      "installation"
-    ],
-    "matched_categories": [
-      "Experimental music, electronic music, sound art, noise, modular synth",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-09-23T07:18:14.743Z"
-  },
-  {
     "id": "summerstage-2027-05-29-odd-mob",
     "title": "Odd Mob",
     "venue_id": "summerstage",
@@ -406,25 +359,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-09-23T07:19:10.802Z"
-  },
-  {
-    "id": "national-sawdust-2026-12-01-hannah-ishizaki-chiori-miyagawa-and-mark",
-    "title": "Hannah Ishizaki, Chiori Miyagawa, and Mark Campbell: A Thousand Generations",
-    "venue_id": "national-sawdust",
-    "venue_name": "National Sawdust",
-    "date": "2026-12-01",
-    "description": "A one-act chamber opera in 11 scenes for three vocalists, chamber ensemble, and electronics, based on the Japanese folk story 'Tsuru no Ongaeshi,' splitting the narrative between 15th-century Japan and the contemporary U.S. and Japan.",
-    "url": "https://www.nationalsawdust.org/event/hannah-ishizaki-chiori-miyagawa-and-mark-campbell-a-thousand-generations",
-    "format": "performance",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)",
-      "Art & technology, generative art, creative coding, new media, interactive installation"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-09-23T07:23:28.613Z"
   },
   {
     "id": "national-sawdust-2026-12-11-inti-figgis-vizueta-s-music-for-transiti",
@@ -734,25 +668,6 @@
     "discovered_at": "2026-09-27T07:31:28.404Z"
   },
   {
-    "id": "amant-2026-11-29-matthew-lutz-kinoy-the-mud-room-itineran",
-    "title": "Matthew Lutz Kinoy: The Mud Room — Itinerant Artists, Folk Spectacles, and Painted Walls (through Nov 29)",
-    "venue_id": "amant",
-    "venue_name": "Amant",
-    "date": "2026-11-29",
-    "description": "Exhibition by Matthew Lutz Kinoy at Amant centered on itinerant artists, folk spectacles, and painted walls; free.",
-    "url": "https://www.amant.org/exhibitions/393-the-mud-room-itinerant-artists-folk-spectacles-and-painted-walls",
-    "price": "free",
-    "format": "gallery",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-09-27T07:31:28.405Z"
-  },
-  {
     "id": "world-music-institute-2027-01-23-caama-o-ameixeiras",
     "title": "Caamaño&Ameixeiras",
     "venue_id": "world-music-institute",
@@ -880,44 +795,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-10-04T07:18:40.025Z"
-  },
-  {
-    "id": "printed-matter-2026-11-29-new-openings-against-old-surfaces-on-gor",
-    "title": "New Openings Against Old Surfaces: On Gordon Matta-Clark's Walls Paper",
-    "venue_id": "printed-matter",
-    "venue_name": "Printed Matter",
-    "date": "2026-11-29",
-    "description": "An exhibition examining Gordon Matta-Clark's Walls Paper work, on view September 9 through November 29; Matta-Clark's site-specific building interventions bridge art and architecture.",
-    "url": "https://www.printedmatter.org/programs/events/2276",
-    "format": "gallery",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)",
-      "Architecture & urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-04T07:25:09.101Z"
-  },
-  {
-    "id": "printed-matter-2026-11-29-gordon-matta-clark-contemporary-commissi",
-    "title": "Gordon Matta-Clark — Contemporary Commissions",
-    "venue_id": "printed-matter",
-    "venue_name": "Printed Matter",
-    "date": "2026-11-29",
-    "description": "A new project from artist Jessica Vaughn responding to Gordon Matta-Clark's legacy, on view September 9 through November 29.",
-    "url": "https://www.printedmatter.org/programs/events/2280",
-    "format": "gallery",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)",
-      "Architecture & urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-04T07:25:09.102Z"
   },
   {
     "id": "nyas-2027-05-05-trust-in-science-and-medicine",
@@ -1129,25 +1006,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-10-11T07:25:38.633Z"
-  },
-  {
-    "id": "nyu-game-center-2026-11-30-game-design-days",
-    "title": "Game Design Days",
-    "venue_id": "nyu-game-center",
-    "venue_name": "NYU Game Center",
-    "date": "2026-11-30",
-    "description": "A week of playful pop-up events and programming highlighting local game design organizations, culminating in No Quarter, the NYU Game Center's premier community exhibition (runs through Dec. 4).",
-    "format": "festival",
-    "interest_score": 3,
-    "tags": [
-      "game-design"
-    ],
-    "matched_categories": [
-      "Games & Interactive"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-10-11T07:25:38.684Z"
   },
   {
     "id": "bitforms-2027-01-03-shimmer-dreaming-the-posthuman",
@@ -1911,27 +1769,6 @@
     "discovered_at": "2026-10-28T07:19:24.432Z"
   },
   {
-    "id": "light-industry-2026-12-01-a-conversation-with-deedee-halleck-and-m",
-    "title": "A Conversation with DeeDee Halleck and Miss Video 4 u",
-    "venue_id": "light-industry",
-    "venue_name": "Light Industry",
-    "date": "2026-12-01",
-    "description": "A conversation with media activist and video art pioneer DeeDee Halleck, co-founder of Paper Tiger TV and Deep Dish TV, exploring her decades of work in community video and media activism, at Light Industry.",
-    "format": "talk",
-    "interest_score": 5,
-    "tags": [
-      "video-art"
-    ],
-    "matched_categories": [
-      "Art & Technology",
-      "Film & Cinema",
-      "Experimental Animation & Moving Image"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-28T07:25:24.280Z"
-  },
-  {
     "id": "national-sawdust-2026-12-16-national-sawdust-presents-silkroad-up-cl",
     "title": "National Sawdust Presents: Silkroad Up-Close Featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan",
     "venue_id": "national-sawdust",
@@ -2518,47 +2355,6 @@
     "discovered_at": "2026-11-04T07:17:15.466Z"
   },
   {
-    "id": "architectural-league-2026-12-01-current-work-forms-of-intelligence-labor",
-    "title": "Current Work | Forms of Intelligence: Labor",
-    "venue_id": "architectural-league",
-    "venue_name": "Architectural League of New York",
-    "date": "2026-12-01",
-    "description": "A talk examining how architects' work may change as AI is forecast to eliminate much routine labor, questioning what architectural practice should prioritize instead.",
-    "url": "https://archleague.org/event/current-work-forms-of-intelligence-labor/",
-    "format": "talk",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & urbanism",
-      "Neuroscience / AI / cognitive science",
-      "Philosophy / critical theory / media theory"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-04T07:26:13.503Z"
-  },
-  {
-    "id": "poetry-project-2026-12-01-friendly-criticism-5-session-writing-wor",
-    "title": "Friendly Criticism: 5-Session Writing Workshop with Rainer Diana Hamilton",
-    "venue_id": "poetry-project",
-    "venue_name": "The Poetry Project",
-    "date": "2026-12-01",
-    "time_start": "19:00",
-    "time_end": "21:00",
-    "description": "A five-session writing workshop led by poet and critic Rainer Diana Hamilton, running November 3 through December 1, 2026.",
-    "url": "https://www.poetryproject.org/events/friendly-criticism-5-session-writing-workshop-with-rainer-diana-hamilton",
-    "price": "$200",
-    "format": "workshop",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-04T07:33:55.789Z"
-  },
-  {
     "id": "printed-matter-2026-12-08-our-gay-children-new-york-city-gay-liber",
     "title": "Our Gay Children: New York City Gay Liberation Marches, 1979-80 (Book Presentation & Signing)",
     "venue_id": "printed-matter",
@@ -2704,26 +2500,6 @@
     "discovered_at": "2026-11-08T08:22:17.878Z"
   },
   {
-    "id": "roulette-2026-12-01-amelia-heintzelman-how-dogs-play-night-1",
-    "title": "Amelia Heintzelman: How Dogs Play (Night 1)",
-    "venue_id": "roulette",
-    "venue_name": "Roulette",
-    "date": "2026-12-01",
-    "time_start": "20:00",
-    "description": "Three performers collide, spin, fall, and intertwine in an athletic maze of child's play and menacing acts, for Heintzelman's Roulette Commission.",
-    "url": "https://roulette.org/event/amelia-heintzelman-how-dogs-play/",
-    "price": "$25",
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-08T08:27:26.670Z"
-  },
-  {
     "id": "white-columns-2026-12-19-marc-hundley-satellites-are-out-tonight",
     "title": "Marc Hundley: SATELLITES ARE OUT TONIGHT",
     "venue_id": "white-columns",
@@ -2859,26 +2635,6 @@
     "discovered_at": "2026-11-11T08:19:07.829Z"
   },
   {
-    "id": "asia-society-2026-12-01-film-screening-possible-love",
-    "title": "Film Screening: Possible Love",
-    "venue_id": "asia-society",
-    "venue_name": "Asia Society",
-    "date": "2026-12-01",
-    "time_start": "20:00",
-    "time_end": "22:45",
-    "description": "Lee Chang-dong's first feature in eight years, following two married couples facing hidden desires and shifting emotions; presented with an introduction by the director and star Jeon Do-yeon.",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-11T08:19:07.829Z"
-  },
-  {
     "id": "asia-society-2026-12-08-from-survival-to-renewal-morad-tahbaz-in",
     "title": "From Survival to Renewal: Morad Tahbaz in Conversation",
     "venue_id": "asia-society",
@@ -2897,25 +2653,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-11T08:19:07.829Z"
-  },
-  {
-    "id": "moma-2026-11-30-writing-club-with-zoe-imani-sharpe-on-fi",
-    "title": "Writing Club with Zoe Imani Sharpe: On Figure/Ground",
-    "venue_id": "moma",
-    "venue_name": "MoMA",
-    "date": "2026-11-30",
-    "time_start": "19:00",
-    "time_end": "20:30",
-    "description": "First session of a Wendy's Subway writing club co-hosted with MoMA, exploring connections between scale, bodily movement, and spatial regulation through artworks in Gallery 215: Refractions.",
-    "format": "workshop",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-11T08:19:07.894Z"
   },
   {
     "id": "mono-no-aware-2026-12-02-mono-no-aware-xx-expanded-cinema-arts-fe",
@@ -2997,27 +2734,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-11T08:22:00.186Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-30-day-with-out-art-2026-seeds-in-a-dying-c",
-    "title": "Day With(out) Art 2026: Seeds in a Dying Colony",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-30",
-    "time_start": "19:00",
-    "description": "Annual free Day With(out) Art program presenting activist video and film works responding to the HIV/AIDS crisis.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62184",
-    "price": "free",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art (general)",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-11T08:22:00.211Z"
   },
   {
     "id": "nyas-2027-05-06-trust-in-science-and-medicine",
@@ -3874,27 +3590,6 @@
     "discovered_at": "2026-11-15T08:27:46.466Z"
   },
   {
-    "id": "cooper-union-2026-12-01-current-work-forms-of-intelligence-labor",
-    "title": "Current Work | Forms of Intelligence: Labor",
-    "venue_id": "cooper-union",
-    "venue_name": "Cooper Union",
-    "date": "2026-12-01",
-    "time_start": "18:30",
-    "description": "A talk in the Current Work series examining 'forms of intelligence' through the lens of labor, connecting AI/cognitive questions to work and economy.",
-    "url": "https://cooper.edu/events-and-exhibitions/events/current-work-forms-intelligence-labor",
-    "price": "free",
-    "format": "talk",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Neuroscience, AI & Cognitive Science",
-      "Philosophy & Critical Theory"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:27:46.491Z"
-  },
-  {
     "id": "printed-matter-2027-01-21-risolab-talks-vol-6-jia-sung",
     "title": "RisoLAB Talks Vol. 6: Jia Sung",
     "venue_id": "printed-matter",
@@ -4250,26 +3945,6 @@
     "discovered_at": "2026-11-15T08:32:59.822Z"
   },
   {
-    "id": "film-forum-2026-11-29-when-caesar-was-king-the-comedy-genius-o",
-    "title": "When Caesar Was King: The Comedy Genius of Sid Caesar",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-11-29",
-    "time_start": "15:30",
-    "description": "Special screening celebrating the comedy genius of Sid Caesar.",
-    "url": "https://filmforum.org/film/when-caesar-was-king-2026",
-    "price": "$18",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:32:59.822Z"
-  },
-  {
     "id": "film-forum-2026-12-04-the-friend-s-house-is-here",
     "title": "The Friend's House Is Here",
     "venue_id": "film-forum",
@@ -4558,45 +4233,6 @@
     "discovered_at": "2026-11-18T08:17:15.266Z"
   },
   {
-    "id": "nyc-resistor-2026-11-29-still-life-painting-masks-on-",
-    "title": "Still Life Painting: < MASKS ON >",
-    "venue_id": "nyc-resistor",
-    "venue_name": "NYC Resistor",
-    "date": "2026-11-29",
-    "description": "Beginner friendly, guided Still Life Painting session: Masks Required",
-    "url": "https://www.eventbrite.com/e/still-life-painting-masks-on-tickets-2004868294037",
-    "format": "workshop",
-    "interest_score": 2.2,
-    "tags": [
-      "painting"
-    ],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:17:15.816Z"
-  },
-  {
-    "id": "pioneer-works-2026-12-01-ksi-yc",
-    "title": "Księżyc",
-    "venue_id": "pioneer-works",
-    "venue_name": "Pioneer Works",
-    "date": "2026-12-01",
-    "description": "Experimental slavic folk music presented in collaboration with Unsound Festival.",
-    "url": "https://www.eventbrite.com/e/ksiezyc-tickets-2004623641274",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions",
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:17:16.323Z"
-  },
-  {
     "id": "pioneer-works-2026-12-13-press-play-2026-sunday",
     "title": "Press Play 2026: Sunday",
     "venue_id": "pioneer-works",
@@ -4669,24 +4305,6 @@
     "discovered_at": "2026-11-18T08:17:16.322Z"
   },
   {
-    "id": "public-records-2026-12-01-offsite-ryan-schreiber-weird-era-w-amand",
-    "title": "Offsite: Ryan Schreiber: Weird Era w/ Amanda Petrusich",
-    "venue_id": "public-records",
-    "venue_name": "Public Records",
-    "date": "2026-12-01",
-    "description": "\"A fascinating exploration into Pitchfork, and as a tribute, I put it at number one in my list of top books of the year.\" -- Fred Armisen",
-    "url": "https://www.eventbrite.com/e/offsite-ryan-schreiber-weird-era-w-amanda-petrusich-tickets-2003089546756",
-    "format": "talk",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:17:16.847Z"
-  },
-  {
     "id": "wendys-subway-2026-12-05-after-hours-joyce-joumaa-disappearance-i",
     "title": "After Hours: Joyce Joumaa — Disappearance Is Not Death",
     "venue_id": "wendys-subway",
@@ -4705,26 +4323,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-18T08:22:09.861Z"
-  },
-  {
-    "id": "wonderville-2026-11-29-song-for-medusa-book-release-party",
-    "title": "Song for Medusa Book Release Party",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-11-29",
-    "time_start": "14:30",
-    "time_end": "17:30",
-    "description": "Book release party for \"Song for Medusa\" held at Wonderville's arcade space.",
-    "url": "https://www.wonderville.nyc/events/song-for-medusa-book-release-party-11-29-26",
-    "format": "reading",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Worldbuilding & Speculative Design"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:22:22.430Z"
   },
   {
     "id": "abrons-arts-center-2026-12-05-ofrendas-and-memory-making-la-parranda-a",
@@ -4865,62 +4463,6 @@
     "discovered_at": "2026-11-18T08:22:22.472Z"
   },
   {
-    "id": "anthology-film-archives-2026-11-30-cin-maton-program-2",
-    "title": "CINÉMATON, PROGRAM 2",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-30",
-    "time_start": "18:30",
-    "description": "Program 2 of Gérard Courant's experimental 'Cinématon' portrait-film project.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62304",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:23:00.959Z"
-  },
-  {
-    "id": "index-space-2026-12-01-counterfictional-futures-speculations-on",
-    "title": "Counterfictional Futures: Speculations On Biological Intelligence",
-    "venue_id": "index-space",
-    "venue_name": "Index Space",
-    "date": "2026-12-01",
-    "description": "A speculative talk exploring counterfictional futures and biological intelligence, hosted by Tony Wang at Index Chinatown.",
-    "url": "https://www.index-space.org/programming/counterfictional-futures-speculations-on-biological-intelligence-evt-PYpXNSziFSHMFd5?view=list",
-    "format": "talk",
-    "interest_score": 5,
-    "tags": [],
-    "matched_categories": [
-      "Neuroscience, AI & Cognitive Science",
-      "Worldbuilding & Speculative Design",
-      "Philosophy & Critical Theory"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:27:44.678Z"
-  },
-  {
-    "id": "movement-research-2026-11-30-movement-research-at-the-judson-church-n",
-    "title": "Movement Research at the Judson Church | Nov 30, 2026",
-    "venue_id": "movement-research",
-    "venue_name": "Movement Research",
-    "date": "2026-11-30",
-    "description": "A shared-bill performance evening at Judson Church featuring Jungwoong Kim, Davalois Fearon, Rochelle Phillips, and evan ray suzuki.",
-    "url": "https://movementresearch.org/events/1473/",
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:27:44.701Z"
-  },
-  {
     "id": "danspace-project-2027-01-08-off-season-rental-out-front-festival-202",
     "title": "Off-Season Rental: Out-Front! Festival 2027",
     "venue_id": "danspace-project",
@@ -5009,24 +4551,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-18T08:27:44.740Z"
-  },
-  {
-    "id": "terraza-7-2026-11-29-pipiris-nights-new-york-venezuelan-jorop",
-    "title": "Pipiris Nights | New York Venezuelan Joropo",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-11-29",
-    "description": "Pipiris Nights presents Venezuelan joropo music and dance at Terraza 7.",
-    "url": "https://www.terraza7.com/detalles-y-registro/pipiris-nights-new-york-venezuelan-joropo-one-set-only-3",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:27:44.756Z"
   },
   {
     "id": "terraza-7-2026-12-02-anarcoafeminado-by-chico-raro-political-",
@@ -5237,27 +4761,6 @@
     "discovered_at": "2026-11-22T08:13:48.576Z"
   },
   {
-    "id": "nyc-resistor-2026-11-29-touchdesigner-esp32s-and-sensors-",
-    "title": "TouchDesigner, ESP32s and Sensors!",
-    "venue_id": "nyc-resistor",
-    "venue_name": "NYC Resistor",
-    "date": "2026-11-29",
-    "description": "Wire a motion sensor to an ESP32 and stream the live data into TouchDesigner over OSC and MQTT. No Arduino experience needed!",
-    "url": "https://www.eventbrite.com/e/touchdesigner-esp32s-and-sensors-tickets-2004801732951",
-    "format": "other",
-    "interest_score": 4,
-    "tags": [
-      "arduino"
-    ],
-    "matched_categories": [
-      "Art & Technology",
-      "Hackerspaces & Creative Tech"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:13:48.968Z"
-  },
-  {
     "id": "nyc-resistor-2026-12-02-soldering-workshop-make-an-led-tile",
     "title": "Soldering Workshop: Make an LED Tile",
     "venue_id": "nyc-resistor",
@@ -5371,27 +4874,6 @@
     "discovered_at": "2026-11-22T08:19:02.524Z"
   },
   {
-    "id": "brooklyn-rail-2026-12-01-the-new-social-environment-1411-olivia-r",
-    "title": "The New Social Environment #1411: Olivia Reavey: Distension",
-    "venue_id": "brooklyn-rail",
-    "venue_name": "The Brooklyn Rail",
-    "date": "2026-12-01",
-    "time_start": "13:00",
-    "time_end": null,
-    "description": "A conversation/talk in The Brooklyn Rail's 'The New Social Environment' series centered on artist Olivia Reavey's work 'Distension.'",
-    "url": "https://brooklynrail.org/event/2026/12/01/olivia-reavey-distension/",
-    "price": null,
-    "format": "talk",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general) — gallery openings, exhibitions, sculpture, photography"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:02.536Z"
-  },
-  {
     "id": "data-society-2026-12-03-the-ai-factory-data-centers-power-and-re",
     "title": "The AI Factory: Data Centers, Power, and Resistance in Late Industrial Pennsylvania",
     "venue_id": "data-society",
@@ -5472,46 +4954,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-22T08:19:15.784Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-30-galaxie",
-    "title": "Galaxie",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-30",
-    "time_start": "20:45",
-    "description": "Gregory Markopoulos's 1966 16mm feature comprising thirty in-camera-edited portraits of 1960s New York cultural figures including Jonas Mekas, Jasper Johns, Susan Sontag, and W.H. Auden. Part of the Faces: Moving-Image Portraiture series.",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Experimental animation/video art/moving image",
-      "Film & cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.803Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-01-faces-moving-image-portraiture",
-    "title": "Faces: Moving-Image Portraiture",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-01",
-    "description": "A series surveying the tradition of cinematic portraiture in avant-garde film and video, featuring Andy Warhol's Screen Tests, Yoko Ono, Gregory Markopoulos, Stan Brakhage, Gerard Courant's Cinematon, and dozens of other experimental filmmakers. Runs through December 1.",
-    "format": "festival",
-    "interest_score": 3.8,
-    "tags": [
-      "experimental-film"
-    ],
-    "matched_categories": [
-      "Experimental animation/video art/moving image",
-      "Film & cinema",
-      "Experimental Animation & Moving Image"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.803Z"
   },
   {
     "id": "anthology-film-archives-2026-12-02-millennium-film-journal-no-84-launch-scr",
@@ -5611,60 +5053,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-22T08:19:15.894Z"
-  },
-  {
-    "id": "barbes-2026-11-29-zack-bullish-solo-shamisen",
-    "title": "Zack Bullish: Solo Shamisen",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-11-29",
-    "time_start": "16:00",
-    "description": "Brooklyn-raised, Japan-trained musician Zack Bullish performs solo on the Tsugaru-shamisen, playing traditional Aomori folk music and his own compositions.",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "World music & global traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.902Z"
-  },
-  {
-    "id": "barbes-2026-11-29-hum-hammer-howl",
-    "title": "Hum, Hammer & Howl",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-11-29",
-    "time_start": "18:00",
-    "description": "Martín Olaso, Chris Stromquist, and Steve LaRosa perform electronics and free jazz for guitar, drums, and saxophone.",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Experimental/electronic music & sound art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.902Z"
-  },
-  {
-    "id": "barbes-2026-11-29-baklava-express",
-    "title": "Baklava Express",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-11-29",
-    "time_start": "22:00",
-    "description": "Oudist Josh Kaye leads a Middle Eastern-inspired fusion ensemble.",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World music & global traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.902Z"
   },
   {
     "id": "data-society-2026-12-03-what-if-we-could-rebuild-the-internet-",
@@ -5887,45 +5275,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-22T08:20:55.556Z"
-  },
-  {
-    "id": "wonderville-2026-11-30-the-fort90-broadcast-system-presents-for",
-    "title": "the FORT90 BROADCAST SYSTEM presents: FORT90 TV",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-11-30",
-    "time_start": "20:00",
-    "description": "A live broadcast-style variety show night from the FORT90 collective, blending media and performance at Wonderville's arcade space.",
-    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-11-30-26",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Art & technology, generative art, creative coding, new media, interactive installation"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:24:27.232Z"
-  },
-  {
-    "id": "wonderville-2026-12-01-rhythm-dance-games-night",
-    "title": "Rhythm & Dance Games Night",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-01",
-    "time_start": "19:00",
-    "time_end": "23:00",
-    "description": "A night dedicated to rhythm and dance arcade games at Wonderville.",
-    "url": "https://www.wonderville.nyc/events/rhythm-dance-games-night-12-1-26",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Games & interactive art, game design, VR/AR"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:24:27.232Z"
   },
   {
     "id": "fridman-gallery-2026-12-13-a-world-of-her-own",
@@ -6332,25 +5681,6 @@
     "discovered_at": "2026-11-22T08:31:08.671Z"
   },
   {
-    "id": "terraza-7-2026-11-30-roger-consiglio-m-ximo-vald-s-rafael-mon",
-    "title": "Roger Consiglio, Máximo Valdés, Rafael Monteagudo & La Rumba de los Lunes",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-11-30",
-    "time_start": "19:00",
-    "description": "Guest musicians join Terraza 7's recurring Monday Afro-Cuban rumba session.",
-    "url": "https://www.terraza7.com/detalles-y-registro/roger-consiglio-maximo-valdes-rafael-monteagudo-la-rumba-de-los-lunes",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "World music & global traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:31:12.569Z"
-  },
-  {
     "id": "terraza-7-2026-12-04-manuel-valera-trio-modern-cuban-jazz",
     "title": "Manuel Valera Trio – Modern Cuban Jazz",
     "venue_id": "terraza-7",
@@ -6471,27 +5801,6 @@
     "discovered_at": "2026-11-22T08:31:24.338Z"
   },
   {
-    "id": "movement-research-2026-12-01-open-performance",
-    "title": "Open Performance",
-    "venue_id": "movement-research",
-    "venue_name": "Movement Research",
-    "date": "2026-12-01",
-    "time_start": null,
-    "time_end": null,
-    "description": "An informal open platform for dance/movement artists to share work-in-progress, presented by Movement Research.",
-    "url": "https://movementresearch.org/events/1458/",
-    "price": null,
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:31:24.353Z"
-  },
-  {
     "id": "movement-research-2026-12-02-feldenkrais-method-",
     "title": "Feldenkrais Method®",
     "venue_id": "movement-research",
@@ -6509,43 +5818,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-22T08:31:24.353Z"
-  },
-  {
-    "id": "nitehawk-2026-11-30-little-children-35mm-with-q-a-with-patri",
-    "title": "Little Children (35mm) with Q&A with Patrick Wilson",
-    "venue_id": "nitehawk",
-    "venue_name": "Nitehawk Cinema",
-    "date": "2026-11-30",
-    "description": "35mm screening of Todd Field's Little Children followed by a Q&A with star Patrick Wilson.",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:12:03.909Z"
-  },
-  {
-    "id": "nitehawk-2026-12-01-millennium-actress-25th-anniversary-",
-    "title": "Millennium Actress (25th Anniversary)",
-    "venue_id": "nitehawk",
-    "venue_name": "Nitehawk Cinema",
-    "date": "2026-12-01",
-    "description": "Anime After Dark closes 2026 with a 25th anniversary screening of Satoshi Kon's Millennium Actress.",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:12:03.909Z"
   },
   {
     "id": "nitehawk-2026-12-16-the-most-wonderful-time-holiday-shorts-p",
@@ -6611,25 +5883,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-25T08:12:03.940Z"
-  },
-  {
-    "id": "columbia-heyman-2026-12-01-law-and-climate-action-climate-conversat",
-    "title": "Law and Climate Action (Climate Conversations)",
-    "venue_id": "columbia-heyman",
-    "venue_name": "Columbia Society of Fellows / Heyman Center",
-    "date": "2026-12-01",
-    "time_start": "18:30",
-    "description": "Roundtable with lawyers and scholars of law and environmental humanities discussing how current law can both facilitate and impede climate action.",
-    "price": "free",
-    "format": "talk",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Climate & Environment"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:12:03.951Z"
   },
   {
     "id": "asia-society-2026-12-03-time-life-beauty-a-tribute-to-ryuichi-sa",
@@ -6733,25 +5986,6 @@
     "discovered_at": "2026-11-25T08:12:03.999Z"
   },
   {
-    "id": "brooklyn-rail-2026-12-01-olivia-reavey-distension-artist-conversa",
-    "title": "Olivia Reavey: Distension (Artist Conversation)",
-    "venue_id": "brooklyn-rail",
-    "venue_name": "The Brooklyn Rail",
-    "date": "2026-12-01",
-    "time_start": "13:00",
-    "description": "Artist Olivia Reavey joins Justine Kurland for a virtual conversation on the occasion of Distension at Thomas Erben Gallery.",
-    "price": "free",
-    "format": "talk",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:12:04.007Z"
-  },
-  {
     "id": "brooklyn-rail-2026-12-02-50-years-of-art-papers",
     "title": "50 Years of ART PAPERS",
     "venue_id": "brooklyn-rail",
@@ -6807,26 +6041,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-25T08:12:04.023Z"
-  },
-  {
-    "id": "filmmakers-coop-2026-12-01-internal-external-travelogues",
-    "title": "Internal / External Travelogues",
-    "venue_id": "filmmakers-coop",
-    "venue_name": "Film-Makers' Cooperative",
-    "date": "2026-12-01",
-    "time_start": "19:00",
-    "description": "Guest curator Carter Haskins presents a rare 16mm screening of Stan Brakhage's UNCONSCIOUS LONDON STRATA, CITY STREAMING, and THE LOST FILMS.",
-    "url": "https://film-makerscoop.com/screenings/internal-external-travelogues",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:16:05.382Z"
   },
   {
     "id": "maysles-documentary-center-2026-12-07-west-side-familia",
@@ -6890,28 +6104,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-25T08:17:48.705Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-11-29-dynamic-portraits",
-    "title": "DYNAMIC PORTRAITS",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-11-29",
-    "time_start": "19:30",
-    "description": "A program in Anthology's avant-garde Portraits series, screening experimental films exploring movement and embodiment through portraiture.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=11&year=2026#showing-62307",
-    "format": "screening",
-    "interest_score": 3.8,
-    "tags": [
-      "experimental-film"
-    ],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:17:48.718Z"
   },
   {
     "id": "wonderville-2026-12-06-creative-media-technology-student-showca",
@@ -7013,67 +6205,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-25T08:27:36.801Z"
-  },
-  {
-    "id": "drom-2026-11-29-susan-mckeown",
-    "title": "Susan McKeown",
-    "venue_id": "drom",
-    "venue_name": "DROM",
-    "date": "2026-11-29",
-    "time_start": "18:30",
-    "description": "Grammy-winning Irish folk artist Susan McKeown performs live, bringing a powerful, soulful voice in a night of deep folk music.",
-    "url": "https://dromnyc.com/event/susan-mckeown-2/",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:27:37.236Z"
-  },
-  {
-    "id": "film-forum-2026-11-29-when-caesar-was-king-post-event-conversa",
-    "title": "WHEN CAESAR WAS KING — Post-Event Conversation",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-11-29",
-    "time_start": "15:30",
-    "description": "A special screening on the comedy genius of Sid Caesar, followed by a post-event conversation with Sid Caesar biographer David Margolick and Film Forum's Bruce Goldstein.",
-    "url": "https://filmforum.org/film/when-caesar-was-king-2026",
-    "price": "$18",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:27:37.263Z"
-  },
-  {
-    "id": "la-mama-2026-11-29-mirrored-pool-puppet-festival-2026-",
-    "title": "Mirrored Pool (Puppet Festival 2026)",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-11-29",
-    "time_start": null,
-    "time_end": null,
-    "description": "Tom Lee, Matthew Duvall, and Lisa Kaplan's puppetry meditation on humanity's place in the universe, part of La MaMa's Puppet Festival 2026.",
-    "url": "https://www.lamama.org",
-    "price": "varies",
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art",
-      "Worldbuilding & Speculative Design"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:14:36.184Z"
   },
   {
     "id": "la-mama-2026-12-03-en-mer-avec-louise-bourgeois",
@@ -7274,28 +6405,6 @@
     ],
     "matched_categories": [
       "Architecture & Urbanism",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:14:36.206Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-01-doppelganger-presences-doppelganger-",
-    "title": "Doppelganger (Presences + Doppelganger)",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-01",
-    "time_start": "18:45",
-    "time_end": null,
-    "description": "Joe Gibbons's long-term portrait project PRESENCES paired with Peggy Ahwesh's DOPPELGANGER, a Super 8 portrait of trauma and memory in postwar Berlin.",
-    "url": "https://anthologyfilmarchives.org",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Experimental Animation & Moving Image",
       "Film & Cinema"
     ],
     "source_agent": "aggregator:inbox",
@@ -7605,27 +6714,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-11-29T08:14:36.249Z"
-  },
-  {
-    "id": "brooklyn-rail-2026-12-01-the-new-social-environment-olivia-reavey",
-    "title": "The New Social Environment: Olivia Reavey — Distension",
-    "venue_id": "brooklyn-rail",
-    "venue_name": "The Brooklyn Rail",
-    "date": "2026-12-01",
-    "time_start": "13:00",
-    "time_end": null,
-    "description": "Zoom conversation between artist Olivia Reavey and Justine Kurland on Reavey's exhibition Distension at Thomas Erben Gallery.",
-    "url": "https://brooklynrail.org",
-    "price": "free",
-    "format": "talk",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:14:36.257Z"
   },
   {
     "id": "brooklyn-rail-2026-12-03-the-new-social-environment-brice-marden-",
@@ -8097,25 +7185,6 @@
     "discovered_at": "2026-11-29T08:23:08.188Z"
   },
   {
-    "id": "participant-inc-2026-12-01-afeef-nessouli-in-god-s-shadow",
-    "title": "Afeef Nessouli, In God's Shadow",
-    "venue_id": "participant-inc",
-    "venue_name": "Participant Inc",
-    "date": "2026-12-01",
-    "time_start": "19:00",
-    "description": "Video screenings of Afeef Nessouli's \"In God's Shadow,\" introduced by the filmmaker, with screenings at 7pm and 8pm.",
-    "url": "https://participantinc.org/seasons/season-25/afeef-nessouli-in-gods-shadow",
-    "format": "screening",
-    "interest_score": 2.5,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:23:08.199Z"
-  },
-  {
     "id": "green-wood-2026-12-20-rest-in-pace-winter-solstice",
     "title": "Rest in Pace: Winter Solstice",
     "venue_id": "green-wood",
@@ -8156,25 +7225,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:24:30.169Z"
-  },
-  {
-    "id": "drom-2026-11-30-dan-pugach-nonet-new-jazz-works-launch-c",
-    "title": "Dan Pugach Nonet: New Jazz Works Launch Concert",
-    "venue_id": "drom",
-    "venue_name": "DROM",
-    "date": "2026-11-30",
-    "time_start": "18:30",
-    "description": "Grammy-winning drummer/composer Dan Pugach leads his Nonet in a launch concert of new original jazz compositions.",
-    "url": "https://dromnyc.com/event/dan-pugach-nonet-new-jazz-works-launch-concert/",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:24:30.168Z"
   },
   {
     "id": "terraza-7-2026-12-04-manuel-valera-trio-modern-cuban-jazz-sec",
@@ -8219,25 +7269,6 @@
     "discovered_at": "2026-11-29T08:24:30.180Z"
   },
   {
-    "id": "film-forum-2026-12-01-all-of-a-sudden-q-a-with-star-tao-okamot",
-    "title": "All of a Sudden: Q&A with Star Tao Okamoto",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-12-01",
-    "time_start": "18:30",
-    "description": "A post-screening Q&A with star Tao Okamoto following a screening of All of a Sudden.",
-    "url": "https://filmforum.org/events/event/all-of-a-sudden-december-1",
-    "format": "talk",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:24:30.194Z"
-  },
-  {
     "id": "sculpture-center-2027-01-27-berenice-olmedo-epithumia-and-in-practic",
     "title": "Berenice Olmedo: Epithumia and In Practice: Jianxin Tian Opening Reception",
     "venue_id": "sculpture-center",
@@ -8256,47 +7287,5 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:24:30.206Z"
-  },
-  {
-    "id": "whitney-2026-11-29-premiere-visual-aids-presents-seeds-in-a",
-    "title": "Premiere: Visual AIDS Presents Seeds in a Dying Colony",
-    "venue_id": "whitney",
-    "venue_name": "Whitney Museum of American Art",
-    "date": "2026-11-29",
-    "time_start": "14:30",
-    "time_end": "17:00",
-    "description": "Visual AIDS premieres the film program Seeds in a Dying Colony in the Whitney's Floor 3 theater.",
-    "url": "https://whitney.org/events/premiere-seeds-in-a-dying-colony",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:24:30.218Z"
-  },
-  {
-    "id": "whitney-2026-11-30-seeds-in-a-dying-colony-screening",
-    "title": "Seeds in a Dying Colony Screening",
-    "venue_id": "whitney",
-    "venue_name": "Whitney Museum of American Art",
-    "date": "2026-11-30",
-    "time_start": "11:00",
-    "time_end": "18:00",
-    "description": "Extended all-day screening of Visual AIDS' Seeds in a Dying Colony at the Whitney.",
-    "url": "https://whitney.org/events/seeds-in-a-dying-colony-screening",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:24:30.218Z"
   }
 ]
