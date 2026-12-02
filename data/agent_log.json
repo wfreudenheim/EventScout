@@ -1,36 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "poetry-project",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:30.645Z",
-    "completed_at": "2026-11-08T08:27:30.645Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "center-for-book-arts",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:30.657Z",
-    "completed_at": "2026-11-08T08:27:30.657Z",
-    "events_found": 6,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "franklin-furnace",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:27:30.665Z",
-    "completed_at": "2026-11-08T08:27:30.665Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "fridman-gallery",
     "scrape_tier_used": 3,
     "started_at": "2026-11-08T08:27:34.284Z",
@@ -4998,6 +4968,36 @@
     "completed_at": "2026-12-02T08:18:53.517Z",
     "events_found": 1,
     "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "nyu-itp",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:19:10.581Z",
+    "completed_at": "2026-12-02T08:19:10.581Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "sfpc",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:19:10.595Z",
+    "completed_at": "2026-12-02T08:19:10.596Z",
+    "events_found": 9,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "mono-no-aware",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-02T08:19:10.602Z",
+    "completed_at": "2026-12-02T08:19:10.602Z",
+    "events_found": 1,
+    "events_new": 0,
     "status": "completed"
   }
 ]
