@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "danspace-project",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-08T08:32:13.611Z",
-    "completed_at": "2026-11-08T08:32:13.611Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "jack-arts",
     "scrape_tier_used": 3,
     "started_at": "2026-11-08T08:32:13.620Z",
@@ -4998,6 +4988,16 @@
     "completed_at": "2026-12-02T08:25:02.046Z",
     "events_found": 1,
     "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "union-docs",
+    "scrape_tier_used": 2,
+    "started_at": "2026-12-06T06:40:21.218Z",
+    "completed_at": "2026-12-06T06:40:21.218Z",
+    "events_found": 0,
+    "events_new": 0,
     "status": "completed"
   }
 ]
