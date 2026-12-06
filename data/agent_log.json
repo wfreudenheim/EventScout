@@ -1,26 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "light-industry",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:22:00.251Z",
-    "completed_at": "2026-11-11T08:22:00.251Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "simons-foundation",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:22:00.260Z",
-    "completed_at": "2026-11-11T08:22:00.260Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "bitforms",
     "scrape_tier_used": 3,
     "started_at": "2026-11-11T08:22:00.269Z",
@@ -4996,6 +4976,26 @@
     "scrape_tier_used": 3,
     "started_at": "2026-12-06T08:19:00.774Z",
     "completed_at": "2026-12-06T08:19:00.774Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "maysles-documentary-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:20:15.000Z",
+    "completed_at": "2026-12-06T08:20:15.000Z",
+    "events_found": 6,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "experimental-intermedia",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:20:15.008Z",
+    "completed_at": "2026-12-06T08:20:15.008Z",
     "events_found": 1,
     "events_new": 0,
     "status": "completed"
