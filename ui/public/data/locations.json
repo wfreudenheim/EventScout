@@ -31,7 +31,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:14:13.722Z",
+    "last_checked": "2026-12-06T08:14:03.150Z",
     "scrape_tier": 1,
     "structured_source": "https://www.eventbrite.com/d/ny--new-york/pioneer-works/",
     "generated_scraper": null
@@ -209,7 +209,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-02T08:21:07.986Z"
+    "last_checked": "2026-12-06T08:14:03.051Z"
   },
   {
     "id": "spectacle-theater",
@@ -272,7 +272,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:20:16.613Z"
+    "last_checked": "2026-12-06T08:14:03.113Z"
   },
   {
     "id": "issue-project-room",
@@ -301,7 +301,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-02T08:21:07.992Z"
+    "last_checked": "2026-12-06T08:19:00.752Z"
   },
   {
     "id": "roulette",
@@ -390,7 +390,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-02T08:19:10.579Z"
+    "last_checked": "2026-12-06T08:16:56.173Z"
   },
   {
     "id": "the-new-school",
@@ -473,7 +473,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-02T08:21:08.001Z"
+    "last_checked": "2026-12-06T08:19:00.768Z"
   },
   {
     "id": "artists-space",
@@ -531,7 +531,7 @@
     "structured_source": null,
     "generated_scraper": null,
     "scrape_notes": "Correct URL is /events/ not /exhibitions. /exhibitions/ also has show listings.",
-    "last_checked": "2026-11-29T08:24:30.215Z"
+    "last_checked": "2026-12-06T08:14:03.005Z"
   },
   {
     "id": "the-kitchen",
@@ -645,7 +645,7 @@
     "scrape_tier": 2,
     "structured_source": null,
     "generated_scraper": "scrapers/union-docs.ts",
-    "last_checked": "2026-12-02T06:53:30.701Z"
+    "last_checked": "2026-12-06T08:14:03.177Z"
   },
   {
     "id": "whitney",
@@ -701,7 +701,7 @@
     "structured_source": null,
     "generated_scraper": null,
     "scrape_notes": "Website is fully JS-rendered (Nuxt). Cannot be scraped by WebFetch. Needs Eventbrite search or mailing list.",
-    "last_checked": "2026-11-25T08:26:52.484Z"
+    "last_checked": "2026-12-06T08:14:03.129Z"
   },
   {
     "id": "do-not-research",
@@ -874,7 +874,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-02T08:21:08.007Z"
+    "last_checked": "2026-12-06T08:19:00.773Z"
   },
   {
     "id": "center-for-architecture",
@@ -933,7 +933,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-02T08:21:08.017Z"
+    "last_checked": "2026-12-06T08:15:55.105Z"
   },
   {
     "id": "microscope-gallery",
@@ -967,7 +967,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-25T08:16:28.994Z"
+    "last_checked": "2026-12-06T08:16:56.182Z"
   },
   {
     "id": "caveat",
@@ -1028,7 +1028,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:14:36.240Z"
+    "last_checked": "2026-12-06T08:14:03.142Z"
   },
   {
     "id": "film-at-lincoln-center",
@@ -1056,7 +1056,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:14:36.219Z"
+    "last_checked": "2026-12-06T08:14:03.136Z"
   },
   {
     "id": "museum-of-moving-image",
@@ -1085,7 +1085,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:14:36.233Z"
+    "last_checked": "2026-12-06T08:14:03.061Z"
   },
   {
     "id": "moma",
@@ -1429,7 +1429,7 @@
     "added_by": "manual",
     "status": "active",
     "scrape_notes": "Sweep 2026-07: 403 (columbia.edu WAF). Newsletter candidate. | Audit 2026-07: blocks plain HTTP clients (403). Tier 3 WebFetch only.",
-    "last_checked": "2026-09-23T07:18:51.858Z"
+    "last_checked": "2026-12-06T08:14:03.042Z"
   },
   {
     "id": "genspace",
@@ -1605,7 +1605,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:14:13.681Z"
+    "last_checked": "2026-12-06T08:16:56.190Z"
   },
   {
     "id": "rockefeller-university",
@@ -1823,7 +1823,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:18:53.483Z"
+    "last_checked": "2026-12-06T08:16:00.061Z"
   },
   {
     "id": "montez-press-radio",
@@ -2037,7 +2037,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:19:10.601Z"
+    "last_checked": "2026-12-06T08:15:48.621Z"
   },
   {
     "id": "filmmakers-coop",
@@ -2084,7 +2084,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:18:53.492Z"
+    "last_checked": "2026-12-06T08:20:14.997Z"
   },
   {
     "id": "millennium-film-workshop",
@@ -2108,7 +2108,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:18:53.501Z"
+    "last_checked": "2026-12-06T08:16:00.094Z"
   },
   {
     "id": "rockaway-film-festival",
@@ -2273,7 +2273,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:14:13.849Z"
+    "last_checked": "2026-12-06T08:14:03.072Z"
   },
   {
     "id": "aaww",
@@ -2321,7 +2321,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:18:48.767Z"
+    "last_checked": "2026-12-06T08:17:52.692Z"
   },
   {
     "id": "experimental-intermedia",
@@ -2344,7 +2344,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:18:53.516Z"
+    "last_checked": "2026-12-06T08:20:15.007Z"
   },
   {
     "id": "ambient-church",
@@ -2415,7 +2415,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:18:40.693Z"
+    "last_checked": "2026-12-06T08:14:03.078Z"
   },
   {
     "id": "nowadays",
@@ -2578,7 +2578,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:18:48.774Z"
+    "last_checked": "2026-12-06T08:17:52.705Z"
   },
   {
     "id": "nypl-live",
@@ -2888,7 +2888,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:18:48.780Z"
+    "last_checked": "2026-12-06T08:17:52.719Z"
   },
   {
     "id": "la-mama",
@@ -3054,7 +3054,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:14:13.923Z"
+    "last_checked": "2026-12-06T08:14:03.155Z"
   },
   {
     "id": "abrons-arts-center",
@@ -3315,7 +3315,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:21:07.975Z"
+    "last_checked": "2026-12-06T08:15:55.078Z"
   },
   {
     "id": "barbes",
@@ -3339,7 +3339,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:14:36.269Z"
+    "last_checked": "2026-12-06T08:14:03.164Z"
   },
   {
     "id": "jalopy-theatre",
@@ -3393,7 +3393,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:24:30.175Z"
+    "last_checked": "2026-12-06T08:14:03.125Z"
   },
   {
     "id": "summerstage",
@@ -3630,7 +3630,7 @@
     "relevance_score": 2.5,
     "added_by": "aggregator",
     "status": "pending",
-    "last_checked": "2026-11-22T08:19:15.875Z"
+    "last_checked": "2026-12-06T08:14:03.119Z"
   },
   {
     "id": "joe-s-pub",
@@ -3644,7 +3644,7 @@
     "relevance_score": 2.5,
     "added_by": "aggregator",
     "status": "pending",
-    "last_checked": "2026-11-22T08:19:15.857Z"
+    "last_checked": "2026-12-06T08:14:03.095Z"
   },
   {
     "id": "nublu",
@@ -3672,7 +3672,7 @@
     "relevance_score": 2.5,
     "added_by": "aggregator",
     "status": "pending",
-    "last_checked": "2026-11-22T08:19:15.861Z"
+    "last_checked": "2026-12-06T08:14:03.101Z"
   },
   {
     "id": "webster-hall",
@@ -3686,7 +3686,7 @@
     "relevance_score": 2.5,
     "added_by": "aggregator",
     "status": "pending",
-    "last_checked": "2026-11-22T08:19:15.866Z"
+    "last_checked": "2026-12-06T08:14:03.108Z"
   },
   {
     "id": "bronx-park",

@@ -1,246 +1,27 @@
-# Event Scout · Week of Wed, Dec 2
+# Event Scout · Week of Sun, Dec 6
 
-102 events scoring 3+ from Wed, Dec 2 to Wed, Dec 9.
+104 events scoring 3+ from Sun, Dec 6 to Sun, Dec 13.
 
 ## Top picks
 
-- **Wed, Dec 2** — [Mono No Aware XX: Expanded Cinema Arts Festival](http://www.mononoawarefilm.com/mono-no-aware-xx-program) (5)  
-  Mono No Aware · Gowanus · free  
-  Mono No Aware's 20th anniversary Expanded Cinema Arts Festival, featuring over 100 artists of the moving image across multiple host venues. Free and open to the public, December 2-14, 2026; RSVP required due to limited…
-- **Thu, Dec 3 · 7pm** — NYU Game Center Lecture Series Presents Patrick Trinh (5)  
-  NYU Game Center · Downtown Brooklyn  
-  Experimental performance/talk exploring the similarities between games and music/rave spaces via McKenzie Wark's Gamer Theory and Raving, the Situationist International, and the origins of techno.
-- **Thu, Dec 3 · 7:30pm** — TIME/LIFE/BEAUTY: A Tribute to Ryuichi Sakamoto (5)  
-  Asia Society · Upper East Side  
-  Butoh dance theater, hip-hop mixology, new music, and multimedia performance works by Michael Sakamoto and Paul Miller (DJ Spooky) with Palestinian dancer Mohamed Smahneh, inspired by Ryuichi Sakamoto.
-- **Fri, Dec 4 · 4pm** — Steffani Jemison: Cant — Opening Reception (5)  
-  The Kitchen · Chelsea · free  
-  Opening reception for Steffani Jemison's first New York institutional solo exhibition, which combines sound, sculpture, and photography, including a sonic installation built from a repurposed bird-repelling device…
-- **Fri, Dec 4 · 7pm** — No Quarter 2026 (5)  
-  NYU Game Center · Downtown Brooklyn · free  
-  The 15th iteration of NYU Game Center's annual playable exhibition, debuting four newly commissioned works by artists working across games, performance, dance, and software, moving off-campus to Life World in Bushwick…
-- **Sat, Dec 5 · 12pm** — [What Happened to Video Art?: A Symposium on Artists' Moving Images](https://www.e-flux.com/events/6783406/what-happened-to-video-art-a-symposium-on-artists-rsquo-moving-images/) (5)  
-  e-flux · Clinton Hill  
-  e-flux hosts an international symposium examining the trajectory of video art as an artists' moving-image medium, with talks and screenings organized with e-flux's collaborators.
-
-## Wednesday, December 2
-
-- **10:30am** — Café Rebay x Patrick Rosal (3.1)  
-  Guggenheim · Upper East Side · free with admission  
-  Public participatory project in which Poet-in-Residence Patrick Rosal poses questions on water, inviting visitor reflection and making.
-- **6pm** — [The Search for Randomness](https://www.simonsfoundation.org/events/the-search-for-randomness/) (3)  
-  Simons Foundation · Flatiron · free  
-  Presidential Lecture by mathematician Persi Diaconis on randomness, probability, and chance.
-- **6:30pm** — Museum Salon Series: Living National Treasure Ōsumi Yukie and the Way of Metal (3)  
-  Asia Society · Upper East Side  
-  A conversation with Ōsumi Yukie, the first female metalcraft artist designated a Japanese Living National Treasure, moderated by specialist Boxi Liu.
-- **8:15pm** — [REFLEX 72 x MILLENNIUM](https://www.millenniumfilm.org/) (4)  
-  Millennium Film Workshop · Bushwick  
-  An all-analog screening program shot on videotape, presented at Millennium Film Workshop in Bushwick. Doors at 7:30pm, films at 8:15pm.
-- **10pm** — [Mamady Kouyate's Mandingo Ambassadors](https://www.barbesbrooklyn.com) (3)  
-  Barbès · Park Slope  
-  Guinean 70s funk from a master of the legendary Syliphone label.
-- [Next Wave 2026: 'HUMAN' — puppetry at the ocean's depths](https://www.bam.org/theater/2026/human) (4)  
-  Brooklyn Academy of Music · Fort Greene  
-  Kaleidoscopic puppetry-driven performance transporting audiences to the ocean's depths to ask what humanity means in a world where humans no longer exist.
-- [Mono No Aware XX: 20th Anniversary Expanded Cinema Arts Festival](http://www.mononoawarefilm.com/call-for-entries-mono-no-aware-xx-2026) (4)  
-  Mono No Aware · Gowanus  
-  Mono No Aware's 20th anniversary Expanded Cinema Arts Festival, running December 2-13, 2026, celebrating experimental and expanded film practice; call for entries currently open. The Learning Lab closes for the year…
-- [Mono No Aware XX 2026: Expanded Cinema Arts Festival](http://mononoawarefilm.com/call-for-entries-mono-no-aware-xx-2026) (4)  
-  Mono No Aware · Gowanus  
-  20th anniversary edition of Mono No Aware's Expanded Cinema Arts Festival, running Dec 2-13, 2026.
-- [Mono No Aware XX: Expanded Cinema Arts Festival](http://www.mononoawarefilm.com/mono-no-aware-xx-program) (5)  
-  Mono No Aware · Gowanus · free  
-  Mono No Aware's 20th anniversary Expanded Cinema Arts Festival, featuring over 100 artists of the moving image across multiple host venues. Free and open to the public, December 2-14, 2026; RSVP required due to limited…
-- [The Cool World](https://www.maysles.org/calendar/the-cool-world) (3)  
-  Maysles Documentary Center · Harlem · unknown  
-  Screening of Shirley Clarke's 1964 independent film THE COOL WORLD, a landmark of American independent cinema, at Maysles Documentary Center.
-- True Stories (35mm) (3)  
-  Nitehawk Cinema · Williamsburg  
-  David Byrne's cult 1986 film screens on 35mm in the VIDEO STORE GEMS series with Night Owl Video.
-- [Soldering Workshop: Make an LED Tile](https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2004867478598) (3)  
-  NYC Resistor · Downtown Brooklyn  
-  Soldering is one of the most important skills you'll need for working with electronics. Come join us for an introductory through-hole solder
-- Millennium Film Journal No. 84: Launch Screening (3.8)  
-  Anthology Film Archives · East Village  
-  A screening of films discussed in Millennium Film Journal No. 84: Circulation, programmed by Grahame Weinbren, Vince Warne, and MFJ editors, celebrating 60 years of the Millennium Film Workshop and surveying…
-- [GAN 間: Dissolved in What We Love](https://www.culturehub.org/events/gan-dissolved-in-what-we-love) (3)  
-  CultureHub · East Village  
-  Young artists from Seoul and New York present a performance/installation asking what shame is dissolved in the Korean beauty standards we take pride in, exploring identity and cultural critique through emerging media.
-
-## Thursday, December 3
-
-- **1pm** — [The New Social Environment: Brice Marden — I Am Plane Image](https://brooklynrail.org) (3)  
-  The Brooklyn Rail · Online/Various · free  
-  Zoom conversation on painter Brice Marden's exhibition at Gagosian with art historians and artists.
-- **2pm** — What If We Could Rebuild the Internet? (4)  
-  Data & Society · Online/NYC  
-  Rutgers professor Britt Paris discusses her book Radical Infrastructures: Imagining the Internet from the Ground Up, examining alternative internet infrastructure projects versus market-driven development, in…
-- **2pm** — Britt Paris: Radical Infrastructure (Book Talk) (3)  
-  Data & Society · Online/NYC · free  
-  Britt Paris discusses her book Radical Infrastructure: Imagining the Internet from the Ground Up, in conversation with Mizue Aizeki, moderated by Ana Carolina de Assis Nunes.
-- **6pm** — [Sounds of the Persian Gulf: Mohammad Khodadadi Live](https://dromnyc.com/event/sounds-of-the-persian-gulf-mohammad-khodadadi-live/) (4)  
-  DROM · East Village  
-  Mohammad Khodadadi performs the Afro-Iranian musical traditions of Bushehr, born from centuries of cultural exchange between the Persian Gulf, East Africa, and the Indian Ocean.
-- **6:30pm** — History on Trial: Saint Omer (3)  
-  Columbia Society of Fellows / Heyman Center · Morningside Heights  
-  Screening of Saint Omer, inspired by a real French trial, followed by discussion with Aubrey Gabel and Zoë L. Henry.
-- **7pm** — NYU Game Center Lecture Series: Patrick Trinh (4)  
-  NYU Game Center · Downtown Brooklyn  
-  Professor Patrick Trinh presents an experimental performance/talk exploring the overlap between games and NYC club/rave culture, drawing on McKenzie Wark's Gamer Theory and Raving, the Situationist International, and…
-- **7pm** — [Full Metal Jacket (35mm) with Vincent D'Onofrio and Matthew Modine in Person](https://www.movingimage.org) (3)  
-  Museum of the Moving Image · Astoria  
-  Special 35mm screening of Kubrick's Vietnam drama with stars Vincent D'Onofrio and Matthew Modine in person, part of the Kubrick retrospective.
-- **7pm** — NYU Game Center Lecture Series Presents Patrick Trinh (5)  
-  NYU Game Center · Downtown Brooklyn  
-  Experimental performance/talk exploring the similarities between games and music/rave spaces via McKenzie Wark's Gamer Theory and Raving, the Situationist International, and the origins of techno.
-- **7pm** — [Mono No Aware XX: East Facing West](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62430) (4)  
-  Anthology Film Archives · East Village  
-  A program from Mono No Aware's twentieth-anniversary series, presenting experimental analog and handmade film work.
-- **7:30pm** — time/life/beauty: DJ Spooky, Michael Sakamoto, and Barges (4)  
-  Asia Society · Upper East Side  
-  A suite of four interdisciplinary performance works fusing butoh dance theater, hip-hop mixology, and multimedia, by Michael Sakamoto and DJ Spooky with Palestinian dancer Barges, inspired by Ryuichi Sakamoto.
-- **7:30pm** — TIME/LIFE/BEAUTY: A Tribute to Ryuichi Sakamoto (5)  
-  Asia Society · Upper East Side  
-  Butoh dance theater, hip-hop mixology, new music, and multimedia performance works by Michael Sakamoto and Paul Miller (DJ Spooky) with Palestinian dancer Mohamed Smahneh, inspired by Ryuichi Sakamoto.
-- **8pm** — [Interpretations: Gerry Hemingway, Lina Andonovska, and Earl Howard // Kyle Motl, Eli Wallace, and Nick Neuburg](https://roulette.org/event/hemingway-andonovska-howard-motl-wallace-neuburg/) (3)  
-  Roulette · Boerum Hill · $20  
-  The Interpretations series returns with two improvising ensembles: a percussion/flute/sax/synth quartet and a piano/percussion/bass trio.
-- **10pm** — [Imal Gnawa](https://www.barbesbrooklyn.com) (4)  
-  Barbès · Park Slope  
-  A contemporary take on traditional Moroccan Gnawa music.
-- [Letters from Tyra](https://www.bricktheater.com/event/letters-from-tyra/2026-12-03/) (3)  
-  The Brick · Williamsburg  
-  Derek Smith's "revenge dream ballet" blending song, dance, and scene work: a shifting hour of alt-comedy theater performed solo after a collaborator's departure, running Dec 3-20.
-- [The AI Factory: Data Centers, Power, and Resistance in Late Industrial Pennsylvania](https://datasociety.net/research-library/the-ai-factory-data-centers-power-and-resistance-in-late-industrial-pennsylvania/) (3)  
-  Data & Society · Online/NYC  
-  A Data & Society event presenting research showing how data centers have become a flashpoint for diverse communities navigating competing desires for economic prosperity and political power.
-- [En Mer Avec Louise Bourgeois](https://www.lamama.org) (3)  
-  La MaMa · East Village  
-  A theatrical/puppetry work engaging with the art and legacy of sculptor Louise Bourgeois, running Dec 3-6 at La MaMa.
-- [Husks from Iran](https://www.lamama.org) (3)  
-  La MaMa · East Village  
-  A new performance work at La MaMa, running Dec 3-6, exploring Iranian diaspora themes.
-- [Historic Factory, Modern Makers: A Tour of Adaptive Reuse in Action](https://calendar.aiany.org/2026/12/03/historic-factory-modern-makers-a-tour-of-adaptive-reuse-in-action/) (3)  
-  Center for Architecture / AIA New York · Greenwich Village  
-  A tour exploring the adaptive reuse of a historic factory building, examining how industrial architecture is repurposed for contemporary use.
-
-## Friday, December 4
-
-- **9am** — [Reuse as Repair: Reframing the Cultural Legacy of Complex Spaces](https://calendar.aiany.org/2026/12/04/reuse-as-repair-reframing-the-cultural-legacy-of-complex-spaces/) (3)  
-  Center for Architecture / AIA New York · Greenwich Village  
-  A discussion on adaptive reuse as a form of repair, examining how communities reframe the cultural legacy of complex, contested built spaces.
-- **12:30pm** — [Finnish Cultural Institute in New York Lecture | Paulina Sawczuk: Design as an Encounter — Between Context, Culture and Place](https://cooper.edu/events-and-exhibitions/events/finnish-cultural-institute-new-york-lecture-paulina-sawczuk-design) (3)  
-  Cooper Union · East Village  
-  Lecture by designer Paulina Sawczuk on design as an encounter between context, culture, and place, presented by the Finnish Cultural Institute in New York at Cooper Union.
-- **4pm** — Steffani Jemison: Cant — Opening Reception (5)  
-  The Kitchen · Chelsea · free  
-  Opening reception for Steffani Jemison's first New York institutional solo exhibition, which combines sound, sculpture, and photography, including a sonic installation built from a repurposed bird-repelling device…
-- **6pm** — [Shades of Blue](https://www.simonsfoundation.org/events/shades-of-blue/) (4)  
-  Simons Foundation · Flatiron · free  
-  An interdisciplinary conversation on the color blue across vision science, art conservation, and archaeology, with speakers Eero P. Simoncelli, Marco Leona, Samir Patel and Sandhya Jain-Patel.
-- **6:30pm** — Dance as World Building (3)  
-  Asia Society · Upper East Side  
-  Conversation and movement exploring dance as cultural exchange and diplomacy, featuring Benjamin Akio Kimitch, NiNi Dongnier, and Chun Wai Chan across Peking Opera, Bugaku, and classical ballet traditions.
-- **7pm** — [Love Letter](https://www.japansociety.org) (3)  
-  Japan Society · Midtown East  
-  Yoichi Higashi's 1981 slice-of-life drama made for Roman Porno's 10th anniversary, part of the 'Nikkatsu's Golden Age of Eros' retrospective.
-- **7pm** — No Quarter 2026 (5)  
-  NYU Game Center · Downtown Brooklyn · free  
-  The 15th iteration of NYU Game Center's annual playable exhibition, debuting four newly commissioned works by artists working across games, performance, dance, and software, moving off-campus to Life World in Bushwick…
-- **7pm** — [Manuel Valera Trio – Modern Cuban Jazz](https://www.terraza7.com/detalles-y-registro/manuel-valera-trio-modern-cuban-jazz-first-set-6) (3)  
-  Terraza 7 · Elmhurst  
-  Manuel Valera Trio performs modern Cuban jazz across two sets at Terraza 7.
-- **7pm** — [Occasional Evening: Who Are You, Polly Maggoo? — a Screening and Discussion](https://thebrooklyninstitute.com/items/events/occasional-evening-who-are-you-polly-maggoo-a-screening-and-discussion/) (3)  
-  Brooklyn Institute for Social Research · Various  
-  A screening of William Klein's 1966 satirical fashion-world film followed by a discussion, part of BISR's Occasional Evenings series pairing film with critical commentary.
-- **7:30pm** — [In the Garden of Shadows: Animated Shorts from Iran](https://uniondocs.org) (4)  
-  UnionDocs · Ridgewood  
-  Program of animated shorts curated by Hoda Ramy and Naghmeh Farzaneh, co-presented with ArteEast and Emruz Film Festival, exploring memory, migration, and political repression through animation.
-- **8pm** — [Matthew Shipp & William Parker: A Whole System Of](https://roulette.org/event/matthew-shipp-william-parker-duo-a-whole-system-of/) (3)  
-  Roulette · Boerum Hill · $25  
-  Two jazz legends present a rare improvised duo concert, showcasing their deeply developed musical communion.
-- **8pm** — [Chihiro Ito's Reel to Reel: My Journey to Jonas Mekas](https://www.millenniumfilm.org/) (4)  
-  Millennium Film Workshop · Bushwick  
-  A screening and exhibition at Millennium Film Workshop tracing Chihiro Ito's journey exploring the legacy of avant-garde filmmaker Jonas Mekas. Screening doors at 7:30pm, film at 8:00pm; exhibition on view through…
-- **9pm** — [Angel Guts: Red Classroom](https://www.japansociety.org) (3)  
-  Japan Society · Midtown East  
-  Chusei Sone's 1979 self-reflexive Nikkatsu film, part of the 'Nikkatsu's Golden Age of Eros' retrospective.
-- [Next Wave 2026: Minor Music at the End of the World](https://www.bam.org/theater/2026/minor-music) (4)  
-  Brooklyn Academy of Music · Fort Greene  
-  Multidisciplinary three-movement work inspired by Saidiya Hartman essays and W.E.B. Du Bois fiction, exploring the possibility of Black life at the world's end.
-- Every Contact Leaves a Trace (3)  
-  Anthology Film Archives · East Village  
-  Director Lynne Sachs traces the imprint of strangers' business cards collected over decades, contacting and filming their owners in a meditation on memory and forgetting. Sachs will appear in person for select…
-- [What is the City but the People?](https://anthologyfilmarchives.org) (4)  
-  Anthology Film Archives · East Village  
-  Guest-programmed series by Lauren Lee White surveying NYC life, housing crisis, displacement, and surveillance through film, running Dec 4-14.
-- [Nikkatsu's Golden Age of Eros](https://www.japansociety.org) (3)  
-  Japan Society · Midtown East  
-  Film series surveying Nikkatsu studio's erotic film output, running Dec 4-6.
-- [Lee Krasner: The Long View (1978)](https://brooklynrail.org) (3)  
-  The Brooklyn Rail · Online/Various · free  
-  Virtual screening of Barbara Rose's 1978 documentary on painter Lee Krasner's life and work.
-- [Manuel Valera Trio – Modern Cuban Jazz | Second Set](https://www.terraza7.com/detalles-y-registro/manuel-valera-trio-modern-cuban-jazz-second-set-6) (3)  
-  Terraza 7 · Elmhurst  
-  Second set of the Manuel Valera Trio performing modern Cuban jazz, fusing Afro-Cuban rhythms with contemporary jazz improvisation.
-
-## Saturday, December 5
-
-- **12am** — [After Hours: Joyce Joumaa — Disappearance Is Not Death](https://wendyssubway.com/programs/workshops/) (3)  
-  Wendy's Subway · Bushwick  
-  A late-night After Hours workshop with artist Joyce Joumaa centered on her work Disappearance Is Not Death.
-- **10:30am** — [Walking Tour: How to Read the City](https://calendar.aiany.org/2026/12/05/walking-tour-how-to-read-the-city/) (3.5)  
-  Center for Architecture / AIA New York · Greenwich Village  
-  A guided walking tour teaching participants how to read the urban landscape, decoding the architectural and historical clues embedded in New York City's streets.
-- **12pm** — [Ofrendas and Memory Making: La Parranda Across the Diaspora](https://abronsartscenter.org/programs/LES-parranda2026) (3)  
-  Abrons Arts Center · Lower East Side  
-  A workshop exploring ofrendas and memory-making traditions through La Parranda across the Caribbean and Latin diaspora.
-- **12pm** — [What Happened to Video Art?: A Symposium on Artists' Moving Images](https://www.e-flux.com/events/6783406/what-happened-to-video-art-a-symposium-on-artists-rsquo-moving-images/) (5)  
-  e-flux · Clinton Hill  
-  e-flux hosts an international symposium examining the trajectory of video art as an artists' moving-image medium, with talks and screenings organized with e-flux's collaborators.
-- **4pm** — [Top Stripper](https://www.japansociety.org) (3)  
-  Japan Society · Midtown East  
-  Yoshimitsu Morita's 1982 irreverent take on the seishun eiga, part of the 'Nikkatsu's Golden Age of Eros' retrospective.
-- **7pm** — [Malibu, Kelly Moran](https://www.elsewhere.club/events/2000485821945) (3)  
-  Elsewhere · Bushwick  
-  A live bill at The Hall pairing dream-pop artist Malibu with Kelly Moran, the experimental/ambient composer known for prepared-piano work and collaborations with Oneohtrix Point Never.
-- **7pm** — [Kit Fitzgerald: Selected Video Work 1976–2026](https://roulette.org/event/kit-fitzgerald/) (4)  
-  Roulette · Boerum Hill · $25  
-  A celebration of the groundbreaking work of video artist Kit Fitzgerald, showcasing her lush visual style through two U.S. premieres.
-- **7pm** — [Kit Fitzgerald: Selected Video Work 1976-2026](https://roulette.org/event/kit-fitzgerald/) (4)  
-  Electronic Arts Intermix · Chelsea  
-  Screening of selected video works spanning 1976-2026 by pioneering video artist Kit Fitzgerald, presented at Roulette and promoted via Electronic Arts Intermix, which distributes and preserves her work.
-- **7pm** — [The New Bojaira | Flamenco Jazz](https://www.terraza7.com/detalles-y-registro/the-new-bojaira-flamenco-jazz-first-set-3) (3)  
-  Terraza 7 · Elmhurst  
-  The New Bojaira performs flamenco jazz in two sets at Terraza 7.
-- **7pm** — [Remembering Kit Fitzgerald: A Memorial Screening](https://www.eai.org) (4)  
-  Roulette · Boerum Hill  
-  Roulette, with EAI, celebrates pioneering video artist Kit Fitzgerald with two US premieres, including a live video performance with composer Peter Gordon; free livestream at 8pm.
-- **7:30pm** — [Handel + Hendrix with Dither, R.B. Schlather, and Ruckus](https://www.nationalsawdust.org/event/handel-hendrix-with-dither-r-b-schlather-and-ruckus-12-5-26) (4)  
+- **Sun, Dec 6 · 2pm** — [Conifers (2pm)](https://www.green-wood.com/event/conifers/) (5)  
+  Green-Wood Cemetery · Greenwood Heights  
+  New site-specific sound/performance work by Gelsey Bell (voice, daxophone) and Jess Tsang (percussion), meditating on growth, death, and renewal in the forest, staged at Green-Wood Cemetery.
+- **Sun, Dec 6 · 4pm** — [Conifers (4pm)](https://www.green-wood.com/event/conifers-2/) (5)  
+  Green-Wood Cemetery · Greenwood Heights  
+  Second performance of the same evening: a new site-specific sound/performance work by Gelsey Bell (voice, daxophone) and Jess Tsang (percussion), meditating on growth, death, and renewal in the forest, staged at…
+- **Sun, Dec 6 · 6pm** — [50+ Years of People Working at Experimental Intermedia](https://www.experimentalintermedia.org/concerts/29/December29/december29.shtml) (5)  
+  Experimental Intermedia · SoHo · $15-$30+ sliding scale  
+  A single long-night celebration of over half a century of Experimental Intermedia, featuring dance films by Elaine Summers, live music by Joseph Sledgianowski, Al Margolis, Ben Manley, and Dan Evans Farkas, live video…
+- **Wed, Dec 9 · 8pm** — [Dog Star Man](https://filmforum.org/film/dog-star-man) (5)  
+  Film Forum · West Village · $18 general / $12 member  
+  Screening of Stan Brakhage's landmark experimental/avant-garde film Dog Star Man.
+- **Thu, Dec 10 · 7:30pm** — [Hildegard Commission Concert 2026](https://nationalsawdust.org/event/hildegard-commission-concert-2026) (5)  
   National Sawdust · Williamsburg  
-  Marking the Handel Hendrix House museum's 25th anniversary, electric guitar quartet Dither opens with new commissions channeling Hendrix, followed by a chamber-scale staging of Handel's final opera Deidamia.
-- **7:30pm** — Kou Records Presents: Eric Wubbels' Altarpiece H. af K. / Ben Greenberg (4)  
-  Issue Project Room · Downtown Brooklyn  
-  New York premiere of Eric Wubbels' bassoon-trio work Altarpiece H. af K., opened by a rare solo guitar set from Ben Greenberg (Uniform), with live visuals by Mark Dorf.
-- **7:30pm** — Art Bath (3)  
-  Lincoln Center (Summer for the City / Atrium) · Lincoln Center · free  
-  Performance series melding music, opera, theater, dance, and visual art into one immersive evening.
-- **8pm** — [Scent of a Spell](https://www.japansociety.org) (4)  
-  Japan Society · Midtown East  
-  Toshiharu Ikeda's 1985 psychological Nikkatsu film, screened in a new 2K restoration, part of the 'Nikkatsu's Golden Age of Eros' retrospective.
-- Eric Wubbels: Altarpiece H. af K. & Artist Talk / Ben Greenberg (4)  
-  Blank Forms · Clinton Hill  
-  New York premiere of Eric Wubbels's bassoon trio Altarpiece H. af K., inspired by Hilma af Klint's Guggenheim altarpieces, preceded by an artist talk and a solo guitar set from Ben Greenberg (Uniform).
-- [2026 Native American Market & Social](https://www.flushingtownhall.org/show-details/2026-native-american-market-social) (3)  
-  Flushing Town Hall · Flushing · free  
-  Community-building afternoon centered on Native American traditions, featuring artwork, dancing, drumming, singing, and shared stories, with guest singer Josie Tourrant.
-- [Kevin Jerome Everson: Universal Blur](https://www.filmlinc.org) (3)  
-  Film at Lincoln Center · Upper West Side  
-  Workshop with filmmaker/photographer Kevin Jerome Everson creating an animated short from 16mm and Super 8 film, part of the MAKE WITH series at Little Valley School.
-- [The New Bojaira | Flamenco Jazz | Second Set](https://www.terraza7.com/detalles-y-registro/the-new-bojaira-flamenco-jazz-second-set-2) (3)  
-  Terraza 7 · Elmhurst  
-  Second set of The New Bojaira blending flamenco and jazz traditions.
+  Premieres from rising composers responding to Hildegard von Bingen illustrations, with dynamic animations and projections.
+- **Fri, Dec 11 · 8pm** — Peni Candra Rini w/ Andy McGraw and Shahzad Ismaily (5)  
+  Barbès · Park Slope  
+  Extraordinary Indonesian singer and Kronos Quartet collaborator Peni Candra Rini mixes traditional music with new experiments alongside gamelan scholar Andy McGraw and Shahzad Ismaily.
 
 ## Sunday, December 6
 
@@ -280,9 +61,15 @@
 - **6pm** — [50+ Years of People Working at Experimental Intermedia](https://www.experimentalintermedia.org/concerts/29/December29/december29.shtml) (5)  
   Experimental Intermedia · SoHo · $15-$30+ sliding scale  
   A single long-night celebration of over half a century of Experimental Intermedia, featuring dance films by Elaine Summers, live music by Joseph Sledgianowski, Al Margolis, Ben Manley, and Dan Evans Farkas, live video…
+- **6pm** — Stephane Wrembel: Django l'Impressioniste (3)  
+  Barbès · Park Slope  
+  Gypsy jazz guitarist Stephane Wrembel performs Django Reinhardt's solo improvisations as classical music, treating them in the spirit of French impressionist composers.
 - **6:30pm** — Film Screening: Hanging by a Wire (3)  
   Asia Society · Upper East Side  
   Pakistan's official 2027 Oscar entry, a documentary about a daring cable car rescue, followed by a Q&A with director Mohammed Naqvi and producer Bilal Sami.
+- **6:30pm** — Hanging By a Wire (screening and Q&A) (3)  
+  Asia Society · Upper East Side  
+  Screening of Pakistan's 2027 Oscar entry, a documentary about a daring cable car rescue, followed by a Q&A with director Mohammed Ali Naqvi and producer Bilal Sami.
 - **7pm** — [World Music Institute presents Laura Itandehui](https://link.dice.fm/Ve8754d59c86) (4)  
   Public Records · Gowanus  
   A concert presented by the World Music Institute featuring Laura Itandehui, in the Sound Room.
@@ -304,6 +91,15 @@
 
 ## Monday, December 7
 
+- **12pm** — Equal Opportunity Interpreter: Co-Designing Community-Centered AI for Environmental Science Communication (3)  
+  Columbia Center for Science and Society · Morningside Heights  
+  Talk on a three-year project building an AI-assisted framework to make environmental health data accessible and understandable.
+- **7pm** — MUSICS (3)  
+  Barbès · Park Slope  
+  Meditative musings with Georgian brothers Ilusha and Gocha Tsinadze on guitars, with Chris Tordini on bass and Jason Nazary on drums.
+- **9pm** — Tropical Vortex presents Elvira y La Trietnia (3)  
+  Barbès · Park Slope  
+  Modern Colombian folklore with resident DJs Adrian is Hungry and Sonido Chichadelico.
 - Dead City Punx (w/ Q&A) (3)  
   Nitehawk Cinema · Williamsburg  
   New music documentary screening followed by Q&A with the director and band members.
@@ -322,9 +118,15 @@
 - **6:30pm** — A Ceremony for Water (3.1)  
   Guggenheim · Upper East Side  
   Closing ceremony for Poet-in-Residence Patrick Rosal's residency, bringing together spoken word, movement, and music in a communal poetic ritual on the theme of water.
+- **6:30pm** — CINEXPÉRIMENTAUX: A Meeting with Abigail Child (3.4)  
+  Anthology Film Archives · East Village  
+  Documentary portrait of experimental filmmaker Abigail Child, part of a series on figures furthering experimental cinema.
 - **7pm** — [Urban Video Project](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62384) (4)  
   Anthology Film Archives · East Village  
   A screening program highlighting video art works, presented as part of Anthology's moving-image programming.
+- **8:45pm** — PRECIPICE (Abigail Child in person) (4)  
+  Anthology Film Archives · East Village  
+  Abigail Child's new documentary on a working-class Nova Scotia shore community confronting climate change and coastal development; filmmaker in person.
 - [IMAGES: A Revelation by Gideon Jacobs](https://www.amant.org/programs/3132-images-a-revelation-by-gideon-jacobs) (3)  
   Amant · East Williamsburg  
   Performance work by Gideon Jacobs at Amant, running December 8-10, 2026.
@@ -337,12 +139,21 @@
 - **6pm** — [From the Body to the Brain: Understanding Sensory Differences in Autism](https://www.simonsfoundation.org/events/from-the-body-to-the-brain-understanding-sensory-differences-in-autism/) (3)  
   Simons Foundation · Flatiron · free  
   A Presidential Lecture by neuroscientist Lauren Orefice on the neural and sensory mechanisms underlying sensory processing differences in autism.
+- **6:30pm** — EVERY CONTACT LEAVES A TRACE (Lynne Sachs in person) (4)  
+  Anthology Film Archives · East Village  
+  Lynne Sachs's feature documentary selects seven business cards from over 600 collected over the years and reconnects with the lives behind them; Sachs appears in person in conversation with guests.
+- **7pm** — Brooklyn Maqam presents: Kelepoúri (3)  
+  Barbès · Park Slope  
+  Andy Statman on clarinet and mandolin leads a trio exploring maqam and klezmer-adjacent traditional forms.
 - **7:30pm** — ((Local Waves)) at The Local: Play Time (3)  
   Wave Farm · Upstate/Radio  
   Free monthly experimental-music series curated by Chosen Family Presents and broadcast on WGXC; this edition features Play Time (Booker Stardrum, Will Epstein, Ben Vida).
 - **8pm** — [Dog Star Man](https://filmforum.org/film/dog-star-man) (5)  
   Film Forum · West Village · $18 general / $12 member  
   Screening of Stan Brakhage's landmark experimental/avant-garde film Dog Star Man.
+- **10pm** — Mamady Kouyate's Mandingo Ambassadors (3)  
+  Barbès · Park Slope  
+  Guinean guitarist and bandleader Mamady Kouyate plays Guinea's 70s funk sound from the legendary Syliphone label.
 - [Scientific Publishing at the Edge: Trust and Authority in the Age of AI and Open Access](https://www.nyas.org/shaping-science/events/scientific-publishing-at-the-edge-trust-and-authority-in-the-age-of-ai-and-open-access) (3)  
   New York Academy of Sciences · FiDi · free for members  
   Discussion on evolving scholarly publishing standards in the AI era.
@@ -352,6 +163,201 @@
 - [JUDAS and THE BLACK MESSIAH](https://www.maysles.org/calendar/judas-and-the-black-messiah) (3)  
   Maysles Documentary Center · Harlem  
   A film screening at Maysles Documentary Center in Harlem.
+- Chihiro Ito's Reel to Reel: My Journey to Jonas Mekas (3)  
+  Millennium Film Workshop · Bushwick  
+  An exhibition reflecting on filmmaker Chihiro Ito's relationship to legendary avant-garde filmmaker Jonas Mekas, on view at Millennium Film Workshop through December 9 following its opening screening and exhibition…
+
+## Thursday, December 10
+
+- **6pm** — [Omar Abreu: Polución Nocturna (Opening)](https://microscopegallery.com/omar-abreu-polucion-nocturna/) (4)  
+  Microscope Gallery · Bushwick  
+  Opening reception for Omar Abreu's solo exhibition Polución Nocturna, on view December 10, 2026 through January 16, 2027.
+- **6:30pm** — [Pat Oleszko: Fool Disclosure Book Launch](https://www.sculpture-center.org/events/15067/pat-0leszko-fool-disclosure-book-launch-nbsp) (3)  
+  SculptureCenter · LIC  
+  A book launch event for Pat Oleszko's Fool Disclosure, tied to the artist's costume/performance-based practice.
+- **6:30pm** — Pat Oleszko: Fool Disclosure — Publication Launch (3)  
+  SculptureCenter · LIC  
+  Launch of Pat Oleszko's survey publication, with the artist leading a conversation and signing copies, released on the occasion of her SculptureCenter exhibition.
+- **6:30pm** — [Pat 0leszko: Fool Disclosure Book Launch](https://www.sculpture-center.org/events/15067/pat-0leszko-fool-disclosure-book-launch-nbsp) (3)  
+  SculptureCenter · LIC  
+  Book launch for performance and costume artist Pat Oleszko's publication "Fool Disclosure."
+- **7pm** — [Event Scores by Alison Knowles](https://www.e-flux.com/events/6783411/event-scores-by-alison-knowles/) (4)  
+  e-flux · Clinton Hill  
+  A live performance of Fluxus artist Alison Knowles's participatory "event scores," conceptual instructions realized as performance, at e-flux.
+- **7:30pm** — [Hildegard Commission Concert 2026](https://nationalsawdust.org/event/hildegard-commission-concert-2026) (5)  
+  National Sawdust · Williamsburg  
+  Premieres from rising composers responding to Hildegard von Bingen illustrations, with dynamic animations and projections.
+- **7:30pm** — [First Things First: Audio & Performance Lab Showcase (Night 1)](https://uniondocs.org) (4)  
+  UnionDocs · Ridgewood · free  
+  Live audio-driven performances by the 8 artists of UnionDocs' Audio & Performance Lab, presented with Audio Flux in a Fluxus-inspired showcase of experimental sound storytelling. Free.
+- **8pm** — [Darmstadt at 80 Festival: Mivos Quartet Plays Rebecca Saunders and Herbert Brün // GBSR Duo // Yaron Deutsch](https://roulette.org/event/darmstadt-at-80-festival-mivos-quartet-rebecca-saunders-herbert-brun-yaron-deutsch-gbsr-duo/) (4)  
+  Roulette · Boerum Hill · $25  
+  Two evenings bring together artists representing the radical spirit that continues to shape the landscape of contemporary music, marking 80 years of the Darmstadt new-music tradition.
+- **10pm** — Red Baraat (4)  
+  Barbès · Park Slope  
+  The group merges hard-driving North Indian bhangra with hip-hop, jazz, and punk energy.
+- [After Hours: Arup](https://archleague.org/event/after-hours-arup/) (3)  
+  Architectural League of New York · members only  
+  League members tour the New York office of global built-environment consultancy Arup, the final studio visit of the season.
+- [Gallery Tour: Goddesses in the Machine: Fashion...](https://www.bgc.bard.edu/events/1653/10-dec-2026-gallery-tour) (4)  
+  Bard Graduate Center · Upper West Side  
+  A guided gallery tour of the exhibition Goddesses in the Machine: Fashion, exploring the intersection of fashion, mechanization, and the body.
+- Virgil Abloh: The Codes (3)  
+  The Shed · Hudson Yards  
+  Major survey of designer Virgil Abloh's multidisciplinary practice across fashion, art, architecture, graphic design and music, with nearly 1,000 objects from the Virgil Abloh Archive.
+- [Brandon Jones Mooney: An Exercise in Vulnerability](https://www.jackny.org/brandonjonesmooney-anexerciseinvulnerability) (3)  
+  JACK · Clinton Hill  
+  A new performance work by Brandon Jones Mooney exploring vulnerability, presented as part of JACK's fall 2026 season, running December 10-13.
+- [e-x-t-r-a-c-t.us](https://www.culturehub.org/events/e-x-t-r-a-c-tus) (4)  
+  CultureHub · East Village  
+  A new venture by CultureHub Resident Artist Esther Bouquet examining what ethically sourced personal data could look like in a market hungry for authenticity and attention.
+- [Allegra & the Cello, In Movements, A New Opera](https://www.lamama.org) (3)  
+  La MaMa · East Village  
+  New opera by Catherine Filloux (libretto) and Julia Schwartz (music) about the first female doctor to take the stage in opera, set amid a pretrial discovery; stage run Dec 10-20 at La MaMa.
+- [THE MURDER OF FRED HAMPTON](https://www.maysles.org/calendar/the-murder-of-fred-hampton) (3)  
+  Maysles Documentary Center · Harlem  
+  A documentary screening at Maysles Documentary Center in Harlem.
+- For Johanne, For Jojolo: Black Women, Cinema, and Self-Invention (3)  
+  Anthology Film Archives · East Village  
+  Two-evening series guest-programmed by Yasmina Price pairing the newly restored JOJOLO with features and shorts by or featuring Black women filmmakers, tracing a genealogy from Third Cinema to the L.A. Rebellion.
+- First Things First With the 2026 APL Cohort (3)  
+  UnionDocs · Ridgewood  
+  Free community event celebrating new live, audio-driven performances by artists in this year's Audio & Performance Lab.
+
+## Friday, December 11
+
+- **9:15am** — Nature, Race, and Indigeneity in the US (3)  
+  Columbia Center for Science and Society · Morningside Heights  
+  Daylong symposium exploring the connection between nature, race, and Indigeneity in American history from the colonial period to today.
+- **3pm** — Sovereign Sound Systems: Yvhiketv / Ancestral Transmissions (3)  
+  Wave Farm · Upstate/Radio  
+  Archival sound assemblage by Cherokee/Muscogee radio art fellow Elisa Harkins exploring Indigenous singing, storytelling, and transmission.
+- **7pm** — [Scenic Route Presents: Mark William Lewis, Slauson Malone 1, Operelly +more](https://www.elsewhere.club/events/2003988300954) (4)  
+  Elsewhere · Bushwick  
+  Scenic Route curates an experimental-leaning bill headlined by genre-bending artist Slauson Malone 1, with Mark William Lewis and Operelly.
+- **7:30pm** — [First Things First: Audio & Performance Lab Showcase (Night 2)](https://uniondocs.org) (4)  
+  UnionDocs · Ridgewood · free  
+  Second night of live audio-driven performances by the UnionDocs Audio & Performance Lab cohort. Free.
+- **8pm** — [Darmstadt at 80 Festival: International Contemporary Ensemble x Tri-Centric Plays Anthony Braxton's Thunder Music // GBSR Duo Plays Stockhausen's Kontakte](https://roulette.org/event/darmstadt-at-80-international-contemporary-ensemble-x-tri-centric-anthony-braxtons-thunder-music/) (4)  
+  Roulette · Boerum Hill · $25  
+  Two evenings bring together artists representing the radical spirit that continues to shape the landscape of contemporary music, featuring Anthony Braxton's systems-based composition and Stockhausen's landmark…
+- **8pm** — Peni Candra Rini w/ Andy McGraw and Shahzad Ismaily (5)  
+  Barbès · Park Slope  
+  Extraordinary Indonesian singer and Kronos Quartet collaborator Peni Candra Rini mixes traditional music with new experiments alongside gamelan scholar Andy McGraw and Shahzad Ismaily.
+- **9:30pm** — [Holiday Party 2026 with Signal Route & Louis Osmosis](https://canopycanopycanopy.com) (4)  
+  Triple Canopy · Chinatown · $10  
+  Triple Canopy's holiday party featuring a 'bootleg aurora borealis' installation by artist Louis Osmosis and DJ/live sets from Signal Route artists Arsene, Fabiola, and Sweater On Polo.
+- **10pm** — Michael Winograd & the Honorable Mentshn w/ Socalled (3)  
+  Barbès · Park Slope  
+  Clarinetist and klezmer composer Michael Winograd brings an all-star band with special guest Socalled.
+- [White Stones — Kaoru Watanabe & Kite (World Premiere)](https://japansociety.org) (4)  
+  Japan Society · Midtown East  
+  Japanese-American musician Kaoru Watanabe and Oglála Lakȟóta composer/performance artist Kite draw on Noh theater and Lakȟóta ceremonial practice, interweaving traditional instruments and electronics into a soundscape…
+- [inti figgis-vizueta's Music for Transitions with Andrew Yee and Rothko String Quartet](https://www.nationalsawdust.org/event/inti-figgis-vizuetas-music-for-transitions-with-andrew-yee-and-rothko-string-quartet) (4)  
+  National Sawdust · Williamsburg  
+  Composer inti figgis-vizueta presents Music for Transitions, exploring Indigenous heritage and trans identity through ecstatic soundscapes and group improvisation, with recurring themes of land, wind, rivers, and…
+- [Bria Bacon + Annie Minghao Wang](https://danspaceproject.org/calendar/fw2026-bacon-wang/) (3)  
+  Danspace Project · East Village  
+  A shared evening of new choreographic work by Bria Bacon and Annie Minghao Wang at Danspace Project, December 11-12.
+- [DIÁSPORA | Alex "Apolo" Ayala & The Bámbula Project | Afro-Puerto Rican Jazz | First Set](https://www.terraza7.com/detalles-y-registro/diaspora-alex-apolo-ayala-the-bambula-project-afro-puerto-rican-jazz-first-set-1) (3)  
+  Terraza 7 · Elmhurst  
+  Alex "Apolo" Ayala leads The Bámbula Project in Afro-Puerto Rican jazz rooted in Puerto Rican bomba and Afro-diasporic traditions.
+
+## Saturday, December 12
+
+- **12pm** — Book Launch: Nolan Oswald Dennis: Ecliptics (4)  
+  The Drawing Center · SoHo  
+  Launch of artist Nolan Oswald Dennis's first monograph, exploring a "black consciousness of space" across fiction, linguistics, metaphysics, astronomy, and anti-imperial intellectual traditions, with a conversation and…
+- **12pm** — Press Play 2026 Book Fair (3)  
+  Pioneer Works · Red Hook  
+  Seventh edition of Pioneer Works' weekend-long fair of books, records, art, ephemera, talks, and workshops from over 130 artists, musicians, poets, and writers.
+- **12pm** — [Press Play](https://www.pioneerworks.org) (3)  
+  Pioneer Works · Red Hook  
+  Pioneer Works' annual small-press and art-book fair, this year themed 'Crashout', with a full talks program including a discussion on Adderall culture; Saturday ticketed, Sunday free.
+- **12pm** — Christof Migone's "-Fire-" (3.1)  
+  Wave Farm · Upstate/Radio  
+  12-hour durational sound broadcast event, the seventh in a 12-year annual series spelling out "You And I Are Water Earth Fire Air Of Life And Death."
+- **2pm** — [Book Launch | Nolan Oswald Dennis: Ecliptics](https://swissinstitute.net/programs/book-launch-nolan-oswald-dennis-ecliptics) (4)  
+  Swiss Institute · East Village  
+  Book launch at Swiss Institute for Nolan Oswald Dennis's publication Ecliptics, accompanying the artist's ongoing practice and exhibition program.
+- **2pm** — Nolan Oswald Dennis: Ecliptics — Book Launch (4)  
+  The Drawing Center · SoHo  
+  Launch of the first monograph by artist Nolan Oswald Dennis, exploring a 'black consciousness of space' across fiction, astronomy, and anti-imperial thought; Dennis in conversation with Zoë Hopkins and editor KJ Abudu,…
+- **3pm** — [Off-Site Program: War Trash](https://www.sculpture-center.org/events/15062/off-site-program-war-trash) (3)  
+  SculptureCenter · LIC  
+  An off-site public program organized by SculptureCenter (listing gives only the title, date, and time; further detail is on the event page).
+- **3pm** — War Trash (3)  
+  The New School · Greenwich Village · free  
+  Symposium around Aziz Hazara: Coming Home, opening with an artist talk by Hazara and panels (with Tom Keenan, Jasbir K Puar and others) reckoning with the human, environmental and material effects of war; off-site…
+- **3:30pm** — War Trash Symposium (3)  
+  Vera List Center for Art and Politics · Greenwich Village  
+  Symposium reckoning with war waste for the exhibition Aziz Hazara: Coming Home, with an artist talk by Hazara and panels including Tom Keenan, Jasbir K. Puar, and Sophia Stamatopoulou-Robbins. Presented with…
+- **3:30pm** — War Trash: A Symposium Reckoning with War Waste (3)  
+  Vera List Center for Art and Politics · Greenwich Village  
+  Symposium with artist Aziz Hazara and scholars Adam HajYahia, Tom Keenan, Saad Khan, Madiha Tahir, Jasbir K. Puar, and Sophia Stamatopoulou-Robbins, tied to Hazara's SculptureCenter exhibition Coming Home.
+- **4pm** — CFGNY, Kim Gordon, and Bill Nace: Book Launch and Signing (3)  
+  Amant · East Williamsburg · free  
+  Signing celebrating new publications CFGNY: Collecting Finding Generating NY and Kim Gordon: Count Your Chickens, with Kim Gordon and Bill Nace.
+- **6pm** — [S.E. Rogie Listening Session: Palm Wine Music](https://www.recessart.org/events/615-s-e-rogie-listening-session-palm-wine-music) (4)  
+  Recess · Downtown Brooklyn  
+  Listening session devoted to palm wine music, the West African guitar genre associated with musician S.E. Rogie, at Recess.
+- **7pm** — [Lip Critic & The House of 1,000 Drums](https://www.elsewhere.club/events/2003473419931) (3)  
+  Elsewhere · Bushwick  
+  Noise-rap/industrial outfit Lip Critic plays Elsewhere's full venue with The House of 1,000 Drums.
+- **7pm** — [Shirtlifters](https://www.blankforms.org/events/shirtlifters) (3)  
+  Blank Forms · Clinton Hill  
+  A performance event at Blank Forms, doors at 7:00pm with the performance beginning at 8:00pm. No further program details were listed on the site.
+- **8pm** — Joel Watson: Valediction (3)  
+  Issue Project Room · Downtown Brooklyn  
+  2026 Suzanne Fiol Curatorial Fellow Isabella Thorpe-Woods presents her culminating commission with artist Joel Watson, examining repetition, revision, and reference in performance through the lens of loss.
+- **10pm** — Living Language (4)  
+  Barbès · Park Slope  
+  Nikhil P. Yerawadekar's soulful homage to Fela Kuti's Afrobeat.
+- [War Trash](https://veralistcenter.org/events/war-trash) (3)  
+  Vera List Center for Art and Politics · Greenwich Village · free  
+  Symposium presented by the Vera List Center for Art and Politics as part of its ongoing public programming on art, politics, and society. Free and live-streamed.
+- [Calpulli's Navidad](https://www.flushingtownhall.org/show-details/calpullis-navidad) (4)  
+  Flushing Town Hall · Flushing  
+  Theatrical dance work where mariachi trumpets meet Tchaikovsky's strings and Aztec-inspired dance shares the stage with ballet, following a young girl discovering what it means to belong to two cultures at once.
+- [Alter Egos Fall 2026 Audio Visual Showcase](https://tisch.nyu.edu/itp/events/fall-2026/alter-egos-fall-2026-audio-visual-showcase) (3)  
+  NYU ITP / IMA · Downtown Brooklyn · free  
+  ITP students embody new personas and experiment with abstract storytelling and audiovisual performance in this end-of-semester showcase.
+
+## Sunday, December 13
+
+- **12pm** — [Soil Microphones: Listening Through the Ground with Chloe Alexandra Thompson](https://wavefarm.org) (3)  
+  Wave Farm · Upstate/Radio  
+  Hands-on workshop building soil microphones and listening through the ground with sound artist Chloe Alexandra Thompson. WGXC Catskill Studio, Catskill, NY (upstate).
+- **1pm** — In-Camera Effects with Oscar Hudson (3)  
+  Museum of the Moving Image · Astoria · free  
+  Director Oscar Hudson and cinematographer Christopher Ripley discuss their in-camera practical-effects process ahead of Hudson's debut feature.
+- **5:30pm** — [Eyeworks Short Film Pgm 1](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62437) (4)  
+  Anthology Film Archives · East Village  
+  The first of two programs from Eyeworks, a festival dedicated to experimental animation and handmade short film.
+- **8pm** — [Eyeworks Short Film Pgm 2](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62439) (4)  
+  Anthology Film Archives · East Village  
+  The second Eyeworks program of the evening, showcasing experimental animated short films.
+- [Amor Muñoz, Claudia Hart & Maya Man: Dear Data](https://www.bitforms.art/exhibition/dear-data) (4)  
+  bitforms gallery · LES  
+  On view through December 13, 2026: a group exhibition of generative and data-driven art by Amor Muñoz, Claudia Hart, and Maya Man.
+- [Dear Data](https://www.bitforms.art/exhibition/dear-data) (3)  
+  bitforms gallery · LES  
+  Group exhibition by Amor Muñoz, Claudia Hart, and Maya Man, on view through Dec 13 at bitforms gallery.
+- [Dear Data (Amor Muñoz, Claudia Hart & Maya Man)](https://www.bitforms.art/exhibition/dear-data) (4)  
+  bitforms gallery · LES · free  
+  On view October 2 – December 13, 2026 at bitforms gallery. Group exhibition exploring data visualization and generative/digital practice with Amor Muñoz, Claudia Hart and Maya Man.
+- [Mirrored in Time](https://fridmangallery.com/2026/10/11/exhibitions-mirrored-in-time-11-11-12-13-2026/) (3)  
+  Fridman Gallery · SoHo · free  
+  A group exhibition featuring Alexa Kumiko Hatanaka, Naomi Lisiki, Will Maxen, and sound artist/curator Daniel Neumann; on view through December 13 (opened November 11).
+- [Press Play 2026: Sunday](https://www.eventbrite.com/e/press-play-2026-sunday-tickets-2003527753444) (3)  
+  Pioneer Works · Red Hook  
+  Our weekend-long fair of books, records, art, ephemera, talks, and workshops returns on December 12-13, 2026
+- [Make Along: Make a Pinhole Polaroid Camera from a Beer or Soda Can!](https://www.eventbrite.com/e/make-along-make-a-pinhole-polaroid-camera-from-a-beer-or-soda-can-tickets-2004867969065) (3)  
+  NYC Resistor · Downtown Brooklyn  
+  Learn how to make a pinhole polaroid camera with stuff you can find around the house, but don't worry, we'll provide all the materials.
+- Eyeworks Experimental Animation Screening Series (5)  
+  Anthology Film Archives · East Village  
+  Annual festival of experimental animation spotlighting individual artists working in avant-garde and underground animation traditions; 2026 NYC guest is Chris Sullivan.
 
 ---
 [Full calendar](https://wfreudenheim.github.io/EventScout/)
