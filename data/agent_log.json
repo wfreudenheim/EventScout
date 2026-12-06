@@ -1,36 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "anthology-film-archives",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:22:00.224Z",
-    "completed_at": "2026-11-11T08:22:00.224Z",
-    "events_found": 12,
-    "events_new": 5,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "issue-project-room",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:22:00.233Z",
-    "completed_at": "2026-11-11T08:22:00.233Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "e-flux",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:22:00.241Z",
-    "completed_at": "2026-11-11T08:22:00.241Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "light-industry",
     "scrape_tier_used": 3,
     "started_at": "2026-11-11T08:22:00.251Z",
@@ -4997,6 +4967,36 @@
     "started_at": "2026-12-06T08:17:52.720Z",
     "completed_at": "2026-12-06T08:17:52.720Z",
     "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "issue-project-room",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:19:00.754Z",
+    "completed_at": "2026-12-06T08:19:00.754Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "e-flux",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:19:00.769Z",
+    "completed_at": "2026-12-06T08:19:00.769Z",
+    "events_found": 4,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "simons-foundation",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:19:00.774Z",
+    "completed_at": "2026-12-06T08:19:00.774Z",
+    "events_found": 1,
     "events_new": 0,
     "status": "completed"
   }
