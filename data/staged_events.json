@@ -6973,5 +6973,23 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-06T08:16:00.087Z"
+  },
+  {
+    "id": "brooklyn-rail-2027-01-25-the-new-social-environment-1423-abigail-",
+    "title": "The New Social Environment #1423: Abigail Lucien — Blood of the Earth",
+    "venue_id": "brooklyn-rail",
+    "venue_name": "The Brooklyn Rail",
+    "date": "2027-01-25",
+    "description": "In-person program featuring artist Abigail Lucien, part of the Brooklyn Rail's New Social Environment series.",
+    "url": "https://brooklynrail.org/event/2027/01/25/in-person-abigail-lucien-blood-of-the-earth/",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:17:52.698Z"
   }
 ]
