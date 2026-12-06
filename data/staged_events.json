@@ -6752,5 +6752,226 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-06T08:14:03.167Z"
+  },
+  {
+    "id": "nyu-itp-2026-12-14-new-interfaces-for-musical-expression-ni",
+    "title": "New Interfaces for Musical Expression (NIME) Fall 2026 Show",
+    "venue_id": "nyu-itp",
+    "venue_name": "NYU ITP / IMA",
+    "date": "2026-12-14",
+    "description": "Performers play a series of newly invented instruments that reimagine the creation and performance of digital and analog music.",
+    "url": "https://tisch.nyu.edu/itp/events/fall-2026/new-interfaces-for-musical-expression--nime--fall-2026-show",
+    "price": "free",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:15:48.567Z"
+  },
+  {
+    "id": "nyu-itp-2026-12-12-alter-egos-fall-2026-audio-visual-showca",
+    "title": "Alter Egos Fall 2026 Audio Visual Showcase",
+    "venue_id": "nyu-itp",
+    "venue_name": "NYU ITP / IMA",
+    "date": "2026-12-12",
+    "description": "ITP students embody new personas and experiment with abstract storytelling and audiovisual performance in this end-of-semester showcase.",
+    "url": "https://tisch.nyu.edu/itp/events/fall-2026/alter-egos-fall-2026-audio-visual-showcase",
+    "price": "free",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:15:48.566Z"
+  },
+  {
+    "id": "microscope-gallery-2026-12-10-omar-abreu-poluci-n-nocturna-opening-",
+    "title": "Omar Abreu: Polución Nocturna (Opening)",
+    "venue_id": "microscope-gallery",
+    "venue_name": "Microscope Gallery",
+    "date": "2026-12-10",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "Opening reception for Omar Abreu's solo exhibition Polución Nocturna, on view December 10, 2026 through January 16, 2027.",
+    "url": "https://microscopegallery.com/omar-abreu-polucion-nocturna/",
+    "format": "opening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:15:48.590Z"
+  },
+  {
+    "id": "vera-list-center-2027-01-13-teju-cole-aica-usa-kippy-stroud-distingu",
+    "title": "Teju Cole: AICA-USA Kippy Stroud Distinguished Critic Lecture",
+    "venue_id": "vera-list-center",
+    "venue_name": "Vera List Center for Art and Politics",
+    "date": "2027-01-13",
+    "description": "Writer and critic Teju Cole delivers the AICA-USA Kippy Stroud Distinguished Critic Lecture, presented by the Vera List Center for Art and Politics.",
+    "url": "https://veralistcenter.org/events/teju-cole-aica-usa-kippy-stroud-distinguished-critic-lecture",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:15:48.602Z"
+  },
+  {
+    "id": "mono-no-aware-2026-12-02-mono-no-aware-xx-20th-anniversary-expand",
+    "title": "Mono No Aware XX: 20th Anniversary Expanded Cinema Arts Festival",
+    "venue_id": "mono-no-aware",
+    "venue_name": "Mono No Aware",
+    "date": "2026-12-02",
+    "description": "A free, public festival spotlighting over 100 artists of the moving image, hosted across seven venues; the 20th-anniversary edition runs December 2-14, 2026 and requires RSVP due to limited capacity at each host site.",
+    "url": "http://www.mononoawarefilm.com/mono-no-aware-xx-program",
+    "price": "free",
+    "format": "festival",
+    "interest_score": 5,
+    "tags": [
+      "moving-image"
+    ],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:15:48.613Z"
+  },
+  {
+    "id": "brooklyn-rail-2027-01-25-in-person-abigail-lucien-blood-of-the-ea",
+    "title": "IN PERSON / Abigail Lucien: Blood of the Earth",
+    "venue_id": "brooklyn-rail",
+    "venue_name": "The Brooklyn Rail",
+    "date": "2027-01-25",
+    "description": "An in-person installment of The Brooklyn Rail's 'The New Social Environment' talk series, featuring artist Abigail Lucien discussing her work Blood of the Earth.",
+    "url": "https://brooklynrail.org/event/2027/01/25/in-person-abigail-lucien-blood-of-the-earth/",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:15:51.827Z"
+  },
+  {
+    "id": "world-music-institute-2026-12-15-chaia-and-arshia-fatima-haq",
+    "title": "Chaia and Arshia Fatima Haq",
+    "venue_id": "world-music-institute",
+    "venue_name": "World Music Institute",
+    "date": "2026-12-15",
+    "time_start": "18:00",
+    "description": "A free virtual conversation and music session with Chaia and Arshia Fatima Haq (Discostan), part of the WMI Plus at Home series exploring diasporic sound and culture.",
+    "url": "https://ci.ovationtix.com/35721/production/1298477",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:15:55.057Z"
+  },
+  {
+    "id": "world-music-institute-2027-01-23-caama-ao-ameixeiras",
+    "title": "Caamañao&Ameixeiras",
+    "venue_id": "world-music-institute",
+    "venue_name": "World Music Institute",
+    "date": "2027-01-23",
+    "time_start": "19:00",
+    "description": "Galician folk duo Caamaño&Ameixeiras perform at Joe's Pub, presented by World Music Institute.",
+    "url": "https://www.worldmusicinstitute.org/caamanoameixeiras/",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "world-music"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:15:55.057Z"
+  },
+  {
+    "id": "maysles-documentary-center-2026-12-15-the-bengali",
+    "title": "The Bengali",
+    "venue_id": "maysles-documentary-center",
+    "venue_name": "Maysles Documentary Center",
+    "date": "2026-12-15",
+    "description": "Documentary screening at Maysles Documentary Center; the title points to a portrait of Bengali diaspora life, though a full synopsis was not available on the page.",
+    "url": "https://www.maysles.org/calendar/the-bengali",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary",
+      "diaspora"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:16:00.067Z"
+  },
+  {
+    "id": "maysles-documentary-center-2026-12-18-a-people-s-holiday-mill-in-i-love-booste",
+    "title": "A People's Holiday: Mill-In + I Love Boosters",
+    "venue_id": "maysles-documentary-center",
+    "venue_name": "Maysles Documentary Center",
+    "date": "2026-12-18",
+    "description": "A double bill of documentary shorts, Mill-In and I Love Boosters, pairing labor-organizing history with stories of consumer resistance and shoplifting, at Maysles Documentary Center.",
+    "url": "https://www.maysles.org/calendar/shoplifting-the-revolution-mill-in-boosters",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:16:00.067Z"
+  },
+  {
+    "id": "millennium-film-workshop-2026-12-09-chihiro-ito-s-reel-to-reel-my-journey-to",
+    "title": "Chihiro Ito's Reel to Reel: My Journey to Jonas Mekas",
+    "venue_id": "millennium-film-workshop",
+    "venue_name": "Millennium Film Workshop",
+    "date": "2026-12-09",
+    "description": "An exhibition reflecting on filmmaker Chihiro Ito's relationship to legendary avant-garde filmmaker Jonas Mekas, on view at Millennium Film Workshop through December 9 following its opening screening and exhibition night.",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:16:00.087Z"
   }
 ]

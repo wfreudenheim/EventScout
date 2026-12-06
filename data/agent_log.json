@@ -1,166 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "cuny-graduate-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:07.939Z",
-    "completed_at": "2026-11-11T08:19:07.939Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "swiss-institute",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:07.946Z",
-    "completed_at": "2026-11-11T08:19:07.946Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "printed-matter",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:07.960Z",
-    "completed_at": "2026-11-11T08:19:07.960Z",
-    "events_found": 4,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "anthology-film-archives",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:07.967Z",
-    "completed_at": "2026-11-11T08:19:07.967Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "creative-time",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:07.974Z",
-    "completed_at": "2026-11-11T08:19:07.974Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "la-mama",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:07.984Z",
-    "completed_at": "2026-11-11T08:19:07.984Z",
-    "events_found": 2,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "culturehub",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:07.990Z",
-    "completed_at": "2026-11-11T08:19:07.990Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "nyu-itp",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:26.148Z",
-    "completed_at": "2026-11-11T08:19:26.148Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "microscope-gallery",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:26.159Z",
-    "completed_at": "2026-11-11T08:19:26.159Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "vera-list-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:26.166Z",
-    "completed_at": "2026-11-11T08:19:26.166Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "mono-no-aware",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:26.185Z",
-    "completed_at": "2026-11-11T08:19:26.185Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "aaww",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:30.185Z",
-    "completed_at": "2026-11-11T08:19:30.185Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "blank-forms",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:30.204Z",
-    "completed_at": "2026-11-11T08:19:30.204Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "bisr",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:30.214Z",
-    "completed_at": "2026-11-11T08:19:30.214Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "culturehub",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:30.228Z",
-    "completed_at": "2026-11-11T08:19:30.228Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "harvestworks",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:19:30.237Z",
-    "completed_at": "2026-11-11T08:19:30.237Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "interference-archive",
     "scrape_tier_used": 3,
     "started_at": "2026-11-11T08:20:27.799Z",
@@ -4998,6 +4838,166 @@
     "completed_at": "2026-12-06T08:14:03.178Z",
     "events_found": 3,
     "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "nyu-itp",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:48.585Z",
+    "completed_at": "2026-12-06T08:15:48.585Z",
+    "events_found": 3,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "microscope-gallery",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:48.600Z",
+    "completed_at": "2026-12-06T08:15:48.600Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "vera-list-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:48.610Z",
+    "completed_at": "2026-12-06T08:15:48.610Z",
+    "events_found": 3,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "mono-no-aware",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:48.622Z",
+    "completed_at": "2026-12-06T08:15:48.622Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "blank-forms",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:51.822Z",
+    "completed_at": "2026-12-06T08:15:51.822Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "brooklyn-rail",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:51.838Z",
+    "completed_at": "2026-12-06T08:15:51.838Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "culturehub",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:51.845Z",
+    "completed_at": "2026-12-06T08:15:51.845Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "world-music-institute",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:55.079Z",
+    "completed_at": "2026-12-06T08:15:55.079Z",
+    "events_found": 12,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "issue-project-room",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:55.087Z",
+    "completed_at": "2026-12-06T08:15:55.087Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "e-flux",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:55.094Z",
+    "completed_at": "2026-12-06T08:15:55.094Z",
+    "events_found": 4,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "simons-foundation",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:55.099Z",
+    "completed_at": "2026-12-06T08:15:55.099Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "bitforms",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:15:55.106Z",
+    "completed_at": "2026-12-06T08:15:55.106Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "interference-archive",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:16:00.063Z",
+    "completed_at": "2026-12-06T08:16:00.063Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "maysles-documentary-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:16:00.084Z",
+    "completed_at": "2026-12-06T08:16:00.084Z",
+    "events_found": 7,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "millennium-film-workshop",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:16:00.095Z",
+    "completed_at": "2026-12-06T08:16:00.095Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "experimental-intermedia",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:16:00.100Z",
+    "completed_at": "2026-12-06T08:16:00.100Z",
+    "events_found": 1,
+    "events_new": 0,
     "status": "completed"
   }
 ]
