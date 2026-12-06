@@ -6991,5 +6991,598 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-06T08:17:52.698Z"
+  },
+  {
+    "id": "wonderville-2026-12-12-monthly-2-hr-gamejam-club-mario-builder",
+    "title": "Monthly 2 Hr GameJam Club: Mario Builder",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-12",
+    "time_start": "13:00",
+    "time_end": "17:00",
+    "description": "Wonderville's monthly two-hour game jam club, this edition themed around Mario Builder/level-building.",
+    "url": "https://www.wonderville.nyc/events/monthly-2-hr-gamejam-club-12-12-26",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [
+      "game-jam"
+    ],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.400Z"
+  },
+  {
+    "id": "wonderville-2026-12-12-smash-bash-vol-29",
+    "title": "Smash Bash Vol. 29",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-12",
+    "time_start": "21:00",
+    "description": "A Super Smash Bros. themed gaming tournament/party at Wonderville, 29th edition.",
+    "url": "https://www.wonderville.nyc/events/smash-bash-12-12-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.400Z"
+  },
+  {
+    "id": "wonderville-2026-12-14-unknown-sound-collective-show",
+    "title": "unknown sound collective show",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-14",
+    "time_start": "20:00",
+    "time_end": "23:00",
+    "description": "A live show presented by unknown sound collective at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/unknown-sound-collective-show-12-14-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.401Z"
+  },
+  {
+    "id": "national-sawdust-2026-12-16-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2026-12-16",
+    "time_start": "19:30",
+    "description": "An intimate Silkroad Ensemble showcase pairing Malian griot kora player Yacouba Sissoko with cellist Mike Block, and Celtic harpist Maeve Gilchrist with Irish flutist Seamus Egan, tracing global musical lineages.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilchrist-and-seamus-egan",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [
+      "global-music",
+      "griot",
+      "kora"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.920Z"
+  },
+  {
+    "id": "national-sawdust-2027-01-13-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Kaoru Watanabe and Layale Chaker",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-01-13",
+    "time_start": "19:30",
+    "description": "A Silkroad Ensemble showcase featuring Japanese taiko/shakuhachi artist Kaoru Watanabe and Lebanese violinist-composer Layale Chaker in an intimate setting tracing their musical traditions.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-kaoru-watanabe-and-layale-chaker",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.922Z"
+  },
+  {
+    "id": "national-sawdust-2027-02-10-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Shawn Conley and Kinan Azmeh Trio",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-02-10",
+    "time_start": "19:30",
+    "description": "A Silkroad Ensemble showcase featuring bassist Shawn Conley and Syrian clarinetist Kinan Azmeh's trio in an intimate exploration of their musical lineages.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shawn-conley-and-kinan-azmeh-trio",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.923Z"
+  },
+  {
+    "id": "national-sawdust-2027-03-17-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Shaw Pong Liu and Sandeep Das",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-03-17",
+    "time_start": "19:30",
+    "description": "A Silkroad Ensemble showcase featuring violinist Shaw Pong Liu and Indian tabla virtuoso Sandeep Das in an intimate exploration of their musical traditions.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shaw-pong-liu-and-sandeep-das",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [
+      "tabla"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.924Z"
+  },
+  {
+    "id": "national-sawdust-2027-04-28-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Shane Shanahan Quartet and Edward Pérez Trio with Guest Mahya Hamedi",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-04-28",
+    "time_start": "19:30",
+    "description": "A Silkroad Ensemble showcase pairing percussionist Shane Shanahan's quartet with bassist Edward Pérez's trio and guest Mahya Hamedi, tracing global rhythmic and melodic traditions.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shane-shanahan-quartet-and-edward-perez-trio-with-guest-mahya-hamedi",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.924Z"
+  },
+  {
+    "id": "national-sawdust-2026-12-12-caleb-wheeler-curtis-jason-moran-incanta",
+    "title": "Caleb Wheeler Curtis & Jason Moran: \"Incantation\" Album Release Celebration",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2026-12-12",
+    "time_start": "19:30",
+    "description": "Saxophonist Caleb Wheeler Curtis and MacArthur fellow pianist Jason Moran celebrate the release of their album Incantation, exploring musical ancestry through improvisation.",
+    "url": "https://www.nationalsawdust.org/event/caleb-wheeler-curtis-jason-moran-incantation-album-release-celebration",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "improvisation"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.919Z"
+  },
+  {
+    "id": "roulette-2026-12-21-phill-niblock-winter-solstice-2026-6-hou",
+    "title": "Phill Niblock Winter Solstice 2026: 6 Hours of Music and Film",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2026-12-21",
+    "time_start": "18:00",
+    "description": "The 16th annual installment of Phill Niblock's meditative winter solstice installation, pairing numerous video projections with his iconic, permeating drone compositions over six hours.",
+    "url": "https://roulette.org/event/phill-niblock-winter-solstice-2026/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [
+      "installation",
+      "drone"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Experimental Animation & Moving Image",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.948Z"
+  },
+  {
+    "id": "roulette-2026-12-11-darmstadt-at-80-festival-international-c",
+    "title": "Darmstadt at 80 Festival: International Contemporary Ensemble x Tri-Centric Ensemble Plays Anthony Braxton's Thunder Music // GBSR Duo Plays Stockhausen's Kontakte",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2026-12-11",
+    "time_start": "20:00",
+    "description": "International Contemporary Ensemble joins Tri-Centric Ensemble for Anthony Braxton's Thunder Music, with GBSR Duo performing Stockhausen's electroacoustic landmark Kontakte, as part of the Darmstadt at 80 festival.",
+    "url": "https://roulette.org/event/darmstadt-at-80-international-contemporary-ensemble-x-tri-centric-anthony-braxtons-thunder-music/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "electroacoustic"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.948Z"
+  },
+  {
+    "id": "roulette-2027-01-15-mary-prescott-ancestral-table-night-1-",
+    "title": "Mary Prescott: Ancestral Table (Night 1)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-15",
+    "time_start": "20:00",
+    "description": "Interdisciplinary artist Mary Prescott presents Ancestral Table, a five-course communal meal interwoven with live performance examining relationships to lineage and heritage.",
+    "url": "https://roulette.org/event/mary-prescott-ancestral-table/",
+    "price": "$85",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.949Z"
+  },
+  {
+    "id": "roulette-2027-01-16-mary-prescott-ancestral-table-night-2-",
+    "title": "Mary Prescott: Ancestral Table (Night 2)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-16",
+    "time_start": "20:00",
+    "description": "Interdisciplinary artist Mary Prescott presents Ancestral Table, a five-course communal meal interwoven with live performance examining relationships to lineage and heritage.",
+    "url": "https://roulette.org/event/mary-prescott-ancestral-table-2/",
+    "price": "$85",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.949Z"
+  },
+  {
+    "id": "roulette-2027-01-13-william-parker-s-75th-birthday-celebrati",
+    "title": "William Parker's 75th Birthday Celebration: William Parker, Hamid Drake, Shabaka / Wadada Leo Smith & Sylvie Courvoisier / Black Cherry & Shamanic Principle (Winter Jazzfest)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-13",
+    "time_start": "20:00",
+    "description": "Free-jazz bassist William Parker kicks off his Winter Jazzfest 75th-birthday celebration in trio with drummer Hamid Drake and saxophonist Shabaka, alongside sets from Wadada Leo Smith & Sylvie Courvoisier.",
+    "url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
+    "price": "$55",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.949Z"
+  },
+  {
+    "id": "roulette-2027-01-12-collective-radiance-damon-locks-black-mo",
+    "title": "Collective Radiance: Damon Locks Black Monument Ensemble / Jimetta Rose Presents MettaSun / Victor Campbell / Aja Monet (Winter Jazzfest)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-12",
+    "time_start": "18:30",
+    "description": "A Winter Jazzfest showcase built around the theme of collective radiance, bringing together Damon Locks' Black Monument Ensemble, Jimetta Rose's MettaSun project, Victor Campbell, and poet Aja Monet.",
+    "url": "https://roulette.org/event/collective-radiance-damon-locks-black-monument-ensemble-jimetta-rose-presents-mettasun-victor-campell-aja-monet/",
+    "price": "$45-50",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.949Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-11-cocktails-conversation-justin-garrett-mo",
+    "title": "Cocktails & Conversation: Justin Garrett Moore and Keri Butler",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-11",
+    "time_start": "18:30",
+    "time_end": "20:00",
+    "description": "Cocktails & Conversation pairs an architect with a critic or journalist for a public dialogue about design; this installment features urbanist Justin Garrett Moore and Keri Butler.",
+    "url": "https://calendar.aiany.org/2026/12/11/cocktails-conversation-justin-garrett-moore-and-keri-butler/",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.466Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-08-retail-design-institute-s-55th-internati",
+    "title": "Retail Design Institute's 55th International Design Competition",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-08",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "AIANY Interiors Committee and the Retail Design Institute NY Chapter present New York retail design projects and the Store of the Year award.",
+    "url": "https://calendar.aiany.org/2026/12/08/retail-design-institutes-55th-international-design-competition/",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.464Z"
+  },
+  {
+    "id": "nyas-2027-02-08-from-lab-to-market-the-deep-tech-landsca",
+    "title": "From Lab to Market: The Deep Tech Landscape Today",
+    "venue_id": "nyas",
+    "venue_name": "New York Academy of Sciences",
+    "date": "2027-02-08",
+    "description": "A virtual talk on the current deep tech investment and commercialization landscape.",
+    "url": "https://www.nyas.org/shaping-science/events/from-lab-to-market-the-deep-tech-landscape-today",
+    "price": "free (members)",
+    "format": "talk",
+    "interest_score": 3.1,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.508Z"
+  },
+  {
+    "id": "nyas-2027-04-08-expanding-the-endocrine-landscape-peptid",
+    "title": "Expanding the Endocrine Landscape: Peptide Hormones, Receptors, and the Microbiome",
+    "venue_id": "nyas",
+    "venue_name": "New York Academy of Sciences",
+    "date": "2027-04-08",
+    "description": "A hybrid science talk on peptide hormone signaling, receptors, and the microbiome's role in endocrinology.",
+    "url": "https://www.nyas.org/shaping-science/events/expanding-the-endocrine-landscape-peptide-hormones-receptors-and-the-microbiome",
+    "price": "free (members)",
+    "format": "talk",
+    "interest_score": 3.1,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.511Z"
+  },
+  {
+    "id": "nyas-2027-04-01-neuroimmunology-and-autoimmunity-from-me",
+    "title": "Neuroimmunology and Autoimmunity: From Mechanisms to Novel Therapeutics",
+    "venue_id": "nyas",
+    "venue_name": "New York Academy of Sciences",
+    "date": "2027-04-01",
+    "description": "A hybrid science talk on the intersection of neuroimmunology and autoimmune disease mechanisms and treatments.",
+    "url": "https://www.nyas.org/shaping-science/events/autoimmunity-meets-innovation-drugs-and-devices",
+    "price": "free (members)",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Neuroscience, AI & Cognitive Science"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.510Z"
+  },
+  {
+    "id": "poetry-project-2026-12-21-poetry-meets-performance-five-session-wo",
+    "title": "Poetry Meets Performance; Five-Session Workshop with Maya Martinez",
+    "venue_id": "poetry-project",
+    "venue_name": "The Poetry Project",
+    "date": "2026-12-21",
+    "time_start": "19:00",
+    "time_end": "21:00",
+    "description": "Five-session workshop (Nov 23-Dec 21, 2026) pairing poetry and performance practice, led by Maya Martinez; final session Dec 21.",
+    "url": "https://www.poetryproject.org/events/poetry-meets-performance-five-session-workshop-with-maya-martinez",
+    "price": "$200",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.530Z"
+  },
+  {
+    "id": "poetry-project-2027-01-01-the-53rd-annual-new-year-s-day-marathon",
+    "title": "The 53rd Annual New Year's Day Marathon",
+    "venue_id": "poetry-project",
+    "venue_name": "The Poetry Project",
+    "date": "2027-01-01",
+    "time_start": "13:00",
+    "description": "The Poetry Project's annual New Year's Day Marathon reading, running from afternoon into midnight and featuring a wide range of poets and performers.",
+    "url": "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon",
+    "price": "$30",
+    "format": "festival",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.530Z"
+  },
+  {
+    "id": "center-for-book-arts-2026-12-12-letterpress-collage",
+    "title": "Letterpress Collage",
+    "venue_id": "center-for-book-arts",
+    "venue_name": "Center for Book Arts",
+    "date": "2026-12-12",
+    "time_start": "10:00",
+    "time_end": "16:00",
+    "description": "Two-day letterpress collage workshop with Roni Gross, Dec 12-13, 2026.",
+    "url": "https://shop.centerforbookarts.org/products/26flp000i",
+    "price": "$420 + $25 materials fee",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.539Z"
+  },
+  {
+    "id": "center-for-book-arts-2027-01-26-from-handmade-to-commercial-production-p",
+    "title": "From Handmade to Commercial Production: Pop-Up Books and Cards in Volume",
+    "venue_id": "center-for-book-arts",
+    "venue_name": "Center for Book Arts",
+    "date": "2027-01-26",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "Virtual paper engineering workshop on producing pop-up books and cards at volume, led by Marianne R. Petit.",
+    "url": "https://shop.centerforbookarts.org/products/27spe108v",
+    "price": "pay-what-you-can (suggested $40)",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.539Z"
+  },
+  {
+    "id": "public-records-2026-12-09-advance-base",
+    "title": "Advance Base",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2026-12-09",
+    "time_start": "19:00",
+    "description": "Lo-fi indie/ambient songwriter Advance Base (Owen Ashworth) performs in the Sound Room.",
+    "url": "https://link.dice.fm/tf6411700a54",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "ambient"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.069Z"
+  },
+  {
+    "id": "public-records-2027-02-06-storefront-church",
+    "title": "Storefront Church",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-02-06",
+    "time_start": "19:00",
+    "description": "Ambient/indie musician Storefront Church performs live.",
+    "url": "https://link.dice.fm/n686ccc62d79",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "ambient"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.077Z"
+  },
+  {
+    "id": "public-records-2027-03-12-john-beltran-live-",
+    "title": "John Beltran [Live]",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-03-12",
+    "time_start": "19:00",
+    "description": "Detroit ambient/techno pioneer John Beltran performs live.",
+    "url": "https://link.dice.fm/le8dd5c3406f",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "ambient"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.078Z"
+  },
+  {
+    "id": "public-records-2027-01-02-dream-room-sound-meditation-with-samer-g",
+    "title": "DREAM ROOM: Sound Meditation with Samer Ghadry",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-02",
+    "time_start": "19:00",
+    "description": "Guided sound meditation session led by Samer Ghadry in the Sound Room.",
+    "url": "https://link.dice.fm/m7baf70b6bfa",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.075Z"
+  },
+  {
+    "id": "public-records-2027-01-16-gili-yalo",
+    "title": "Gili Yalo",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-16",
+    "time_start": "19:00",
+    "description": "Ethiopian-Israeli singer Gili Yalo blends traditional Ethiopian music with soul and funk.",
+    "url": "https://link.dice.fm/Uc8560ff250d",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.075Z"
   }
 ]
