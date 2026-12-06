@@ -1,27 +1,27 @@
 # Event Scout · Week of Sun, Dec 6
 
-104 events scoring 3+ from Sun, Dec 6 to Sun, Dec 13.
+118 events scoring 3+ from Sun, Dec 6 to Sun, Dec 13.
 
 ## Top picks
 
 - **Sun, Dec 6 · 2pm** — [Conifers (2pm)](https://www.green-wood.com/event/conifers/) (5)  
   Green-Wood Cemetery · Greenwood Heights  
   New site-specific sound/performance work by Gelsey Bell (voice, daxophone) and Jess Tsang (percussion), meditating on growth, death, and renewal in the forest, staged at Green-Wood Cemetery.
+- **Sun, Dec 6 · 3pm** — [Radical History Walking Tour](https://morusnyc.org/join-our-tours/) (5)  
+  Museum of Reclaimed Urban Space · East Village  
+  MoRUS's weekly Radical History Walking Tour through historic sites of squats, community gardens, and tenements where residents faced off against gentrification and financial power.
 - **Sun, Dec 6 · 4pm** — [Conifers (4pm)](https://www.green-wood.com/event/conifers-2/) (5)  
   Green-Wood Cemetery · Greenwood Heights  
   Second performance of the same evening: a new site-specific sound/performance work by Gelsey Bell (voice, daxophone) and Jess Tsang (percussion), meditating on growth, death, and renewal in the forest, staged at…
 - **Sun, Dec 6 · 6pm** — [50+ Years of People Working at Experimental Intermedia](https://www.experimentalintermedia.org/concerts/29/December29/december29.shtml) (5)  
   Experimental Intermedia · SoHo · $15-$30+ sliding scale  
   A single long-night celebration of over half a century of Experimental Intermedia, featuring dance films by Elaine Summers, live music by Joseph Sledgianowski, Al Margolis, Ben Manley, and Dan Evans Farkas, live video…
+- **Mon, Dec 7** — [Counterfictional Futures: Speculations On Machine Intelligence](https://www.index-space.org/programming/counterfictional-futures-speculations-on-machine-intelligence-evt-gZD2TSC0bBpmZZD?view=list) (5)  
+  Index Space · Chinatown  
+  A talk exploring counterfictional futures and speculative scenarios of machine intelligence, hosted by Tony Wang at Index Greenpoint.
 - **Wed, Dec 9 · 8pm** — [Dog Star Man](https://filmforum.org/film/dog-star-man) (5)  
   Film Forum · West Village · $18 general / $12 member  
   Screening of Stan Brakhage's landmark experimental/avant-garde film Dog Star Man.
-- **Thu, Dec 10 · 7:30pm** — [Hildegard Commission Concert 2026](https://nationalsawdust.org/event/hildegard-commission-concert-2026) (5)  
-  National Sawdust · Williamsburg  
-  Premieres from rising composers responding to Hildegard von Bingen illustrations, with dynamic animations and projections.
-- **Fri, Dec 11 · 8pm** — Peni Candra Rini w/ Andy McGraw and Shahzad Ismaily (5)  
-  Barbès · Park Slope  
-  Extraordinary Indonesian singer and Kronos Quartet collaborator Peni Candra Rini mixes traditional music with new experiments alongside gamelan scholar Andy McGraw and Shahzad Ismaily.
 
 ## Sunday, December 6
 
@@ -37,6 +37,9 @@
 - **2pm** — [The Question of the Real: Finding Form in Practice with Sameera Jain](https://uniondocs.org) (3)  
   UnionDocs · Ridgewood  
   Filmmaker Sameera Jain discusses experimental nonfiction cinema and the pedagogy of documentary form, drawing on her Fulbright-Nehru research.
+- **2pm** — [Exhibition Tour: Artport](https://whitney.org/events/64871) (4)  
+  Whitney Museum of American Art · Meatpacking · free  
+  Free guided tour of Artport, the Whitney's net art and digital/internet art program.
 - **2:30pm** — [Creative Media & Technology Student Showcase](https://www.wonderville.nyc/events/creative-media-technology-student-showcase-12-6-26) (3.1)  
   Wonderville · Bushwick  
   A student showcase of creative media and technology projects at Wonderville, spanning interactive art, game design, and new media work.
@@ -46,9 +49,15 @@
 - **3pm** — [Cinexpérimentaux: A Meeting with Abigail Child](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62405) (4)  
   Anthology Film Archives · East Village  
   A screening and discussion with pioneering experimental filmmaker Abigail Child, surveying her work across structural film and feminist avant-garde cinema.
+- **3pm** — [Radical History Walking Tour](https://morusnyc.org/join-our-tours/) (5)  
+  Museum of Reclaimed Urban Space · East Village  
+  MoRUS's weekly Radical History Walking Tour through historic sites of squats, community gardens, and tenements where residents faced off against gentrification and financial power.
 - **3:30pm** — [Clube do Choro with Regional Samauma](https://www.barbesbrooklyn.com) (3)  
   Barbès · Park Slope  
   Weekly choro jam with a rotating cast of Brazilian musicians.
+- **3:45pm** — [The Friend's House Is Here](https://filmforum.org/events/event/the-friends-house-is-here-december-6) (3)  
+  Film Forum · West Village  
+  Screening of the documentary introduced by filmmakers Maryam Ataei and Hossein Keshavarz.
 - **4pm** — [Conifers (4pm)](https://www.green-wood.com/event/conifers-2/) (5)  
   Green-Wood Cemetery · Greenwood Heights  
   Second performance of the same evening: a new site-specific sound/performance work by Gelsey Bell (voice, daxophone) and Jess Tsang (percussion), meditating on growth, death, and renewal in the forest, staged at…
@@ -88,12 +97,18 @@
 - [Breaking Walled Gardens](https://www.index-space.org/programming/breaking-walled-gardens-evt-x2nKhq1Bp5aRsaP?view=list) (3)  
   Index Space · Chinatown  
   A discussion/program at Index Greenpoint about closed digital platforms and open alternatives.
+- [Letters from Tyra](https://www.bricktheater.com/event/letters-from-tyra/2026-12-06/) (3)  
+  The Brick · Williamsburg  
+  A revenge dream ballet blending song, dance, and scene work, billed as a spectacular spiral propelled by a performer abandoned by his collaborator at the last minute. Written by Derek Smith, directed by Matthew Antoci;…
 
 ## Monday, December 7
 
 - **12pm** — Equal Opportunity Interpreter: Co-Designing Community-Centered AI for Environmental Science Communication (3)  
   Columbia Center for Science and Society · Morningside Heights  
   Talk on a three-year project building an AI-assisted framework to make environmental health data accessible and understandable.
+- **6:20pm** — [I Don't Want to Be a Man](https://filmforum.org/film/i-dont-want-to-be-a-man-silent-lubitsch) (3)  
+  Film Forum · West Village  
+  Silent-era Ernst Lubitsch comedy screening as part of the Silent Lubitsch repertory series.
 - **7pm** — MUSICS (3)  
   Barbès · Park Slope  
   Meditative musings with Georgian brothers Ilusha and Gocha Tsinadze on guitars, with Chris Tordini on bass and Jason Nazary on drums.
@@ -103,9 +118,15 @@
 - Dead City Punx (w/ Q&A) (3)  
   Nitehawk Cinema · Williamsburg  
   New music documentary screening followed by Q&A with the director and band members.
+- [Counterfictional Futures: Speculations On Machine Intelligence](https://www.index-space.org/programming/counterfictional-futures-speculations-on-machine-intelligence-evt-gZD2TSC0bBpmZZD?view=list) (5)  
+  Index Space · Chinatown  
+  A talk exploring counterfictional futures and speculative scenarios of machine intelligence, hosted by Tony Wang at Index Greenpoint.
 
 ## Tuesday, December 8
 
+- **1:30pm** — [The Lecture in Planning Series (LiPS) Panel](https://www.arch.columbia.edu/events/4380-the-lecture-in-planning-series-li-ps-panel) (3)  
+  Columbia GSAPP · Morningside Heights  
+  A panel discussion in Columbia GSAPP's Lecture in Planning Series, addressing current issues in urban planning.
 - **6pm** — [Heaven+Earth Catalog Release](https://www.eai.org) (4)  
   Electronic Arts Intermix · Chelsea · free  
   US launch of a catalog documenting John Sanborn and ionee Waterhouse's immersive multimedia installation blending baroque stucco scans, facial scans of local residents, and AI/digital tech discourse; Sanborn present…
@@ -142,6 +163,9 @@
 - **6:30pm** — EVERY CONTACT LEAVES A TRACE (Lynne Sachs in person) (4)  
   Anthology Film Archives · East Village  
   Lynne Sachs's feature documentary selects seven business cards from over 600 collected over the years and reconnects with the lives behind them; Sachs appears in person in conversation with guests.
+- **6:30pm** — [New Perspectives on Latinx Art](https://whitney.org/events/new-perspectives-latinx-art) (3)  
+  Whitney Museum of American Art · Meatpacking  
+  A talk/discussion program exploring new curatorial and artistic perspectives on Latinx art.
 - **7pm** — Brooklyn Maqam presents: Kelepoúri (3)  
   Barbès · Park Slope  
   Andy Statman on clarinet and mandolin leads a trio exploring maqam and klezmer-adjacent traditional forms.
@@ -166,6 +190,9 @@
 - Chihiro Ito's Reel to Reel: My Journey to Jonas Mekas (3)  
   Millennium Film Workshop · Bushwick  
   An exhibition reflecting on filmmaker Chihiro Ito's relationship to legendary avant-garde filmmaker Jonas Mekas, on view at Millennium Film Workshop through December 9 following its opening screening and exhibition…
+- [Xiomara Torres & Yuri Juárez | Boleros & Afro-Latin Traditions | First Set](https://www.terraza7.com/detalles-y-registro/xiomara-torres-yuri-juarez-boleros-afro-latin-traditions-first-set) (4)  
+  Terraza 7 · Elmhurst  
+  Xiomara Torres and Yuri Juárez perform boleros and Afro-Latin traditional repertoire at Terraza 7.
 
 ## Thursday, December 10
 
@@ -190,6 +217,9 @@
 - **7:30pm** — [First Things First: Audio & Performance Lab Showcase (Night 1)](https://uniondocs.org) (4)  
   UnionDocs · Ridgewood · free  
   Live audio-driven performances by the 8 artists of UnionDocs' Audio & Performance Lab, presented with Audio Flux in a Fluxus-inspired showcase of experimental sound storytelling. Free.
+- **7:45pm** — [The Friend's House Is Here (co-presented by ArteEast)](https://filmforum.org/events/event/the-friends-house-is-here-december-10) (3)  
+  Film Forum · West Village  
+  Second screening of the documentary, this one co-presented by ArteEast.
 - **8pm** — [Darmstadt at 80 Festival: Mivos Quartet Plays Rebecca Saunders and Herbert Brün // GBSR Duo // Yaron Deutsch](https://roulette.org/event/darmstadt-at-80-festival-mivos-quartet-rebecca-saunders-herbert-brun-yaron-deutsch-gbsr-duo/) (4)  
   Roulette · Boerum Hill · $25  
   Two evenings bring together artists representing the radical spirit that continues to shape the landscape of contemporary music, marking 80 years of the Darmstadt new-music tradition.
@@ -223,6 +253,9 @@
 - First Things First With the 2026 APL Cohort (3)  
   UnionDocs · Ridgewood  
   Free community event celebrating new live, audio-driven performances by artists in this year's Audio & Performance Lab.
+- [The Infinite Wager: Risk, Uncertainty, and the Philosophy of Predictive Tech](https://www.index-space.org/programming/the-infinite-wager-risk-uncertainty-and-the-philosophy-of-predic-evt-Hj2F0nEHBrDrCOk?view=list) (5)  
+  Index Space · Chinatown  
+  A talk on risk, uncertainty, and the philosophy of predictive technology, hosted by Emma Stamm at Index Greenpoint.
 
 ## Friday, December 11
 
@@ -232,6 +265,12 @@
 - **3pm** — Sovereign Sound Systems: Yvhiketv / Ancestral Transmissions (3)  
   Wave Farm · Upstate/Radio  
   Archival sound assemblage by Cherokee/Muscogee radio art fellow Elisa Harkins exploring Indigenous singing, storytelling, and transmission.
+- **6pm** — [Sertab Erener](https://dromnyc.com/event/sertab-erener/) (3)  
+  DROM · East Village  
+  Turkish pop legend Sertab Erener brings her powerful voice and genre-blending hits to DROM for a single NYC date.
+- **6:30pm** — [Cocktails & Conversation: Justin Garrett Moore and Keri Butler](https://calendar.aiany.org/2026/12/11/cocktails-conversation-justin-garrett-moore-and-keri-butler/) (3)  
+  Center for Architecture / AIA New York · Greenwich Village  
+  Cocktails & Conversation pairs an architect with a critic or journalist for a public dialogue about design; this installment features urbanist Justin Garrett Moore and Keri Butler.
 - **7pm** — [Scenic Route Presents: Mark William Lewis, Slauson Malone 1, Operelly +more](https://www.elsewhere.club/events/2003988300954) (4)  
   Elsewhere · Bushwick  
   Scenic Route curates an experimental-leaning bill headlined by genre-bending artist Slauson Malone 1, with Mark William Lewis and Operelly.
@@ -277,6 +316,9 @@
 - **12pm** — Christof Migone's "-Fire-" (3.1)  
   Wave Farm · Upstate/Radio  
   12-hour durational sound broadcast event, the seventh in a 12-year annual series spelling out "You And I Are Water Earth Fire Air Of Life And Death."
+- **1pm** — [Monthly 2 Hr GameJam Club: Mario Builder](https://www.wonderville.nyc/events/monthly-2-hr-gamejam-club-12-12-26) (3)  
+  Wonderville · Bushwick  
+  Wonderville's monthly two-hour game jam club, this edition themed around Mario Builder/level-building.
 - **2pm** — [Book Launch | Nolan Oswald Dennis: Ecliptics](https://swissinstitute.net/programs/book-launch-nolan-oswald-dennis-ecliptics) (4)  
   Swiss Institute · East Village  
   Book launch at Swiss Institute for Nolan Oswald Dennis's publication Ecliptics, accompanying the artist's ongoing practice and exhibition program.

@@ -176,7 +176,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:24:30.202Z"
+    "last_checked": "2026-12-06T08:28:43.335Z"
   },
   {
     "id": "anthology-film-archives",
@@ -272,7 +272,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-06T08:14:03.113Z"
+    "last_checked": "2026-12-06T08:21:20.943Z"
   },
   {
     "id": "issue-project-room",
@@ -330,7 +330,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:20:16.599Z"
+    "last_checked": "2026-12-06T08:21:20.957Z"
   },
   {
     "id": "knockdown-center",
@@ -448,7 +448,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:14:36.255Z"
+    "last_checked": "2026-12-06T08:28:43.345Z"
   },
   {
     "id": "e-flux",
@@ -591,7 +591,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-25T08:22:59.412Z"
+    "last_checked": "2026-12-06T08:21:20.963Z"
   },
   {
     "id": "light-industry",
@@ -672,7 +672,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:24:30.225Z"
+    "last_checked": "2026-12-06T08:28:43.357Z"
   },
   {
     "id": "the-drawing-center",
@@ -904,7 +904,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-11-29T08:20:16.624Z"
+    "last_checked": "2026-12-06T08:21:21.475Z"
   },
   {
     "id": "bitforms",
@@ -1157,7 +1157,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:19:51.012Z"
+    "last_checked": "2026-12-06T08:21:21.482Z"
   },
   {
     "id": "printed-matter",
@@ -1182,7 +1182,7 @@
     "added_by": "manual",
     "status": "active",
     "scrape_notes": "Audit 2026-07: direct node fetch fails (TLS/DNS). Try WebFetch; if that fails too, find alternate source.",
-    "last_checked": "2026-12-02T08:14:13.742Z"
+    "last_checked": "2026-12-06T08:21:21.496Z"
   },
   {
     "id": "the-shed",
@@ -1310,7 +1310,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:19:51.021Z"
+    "last_checked": "2026-12-06T08:21:21.504Z"
   },
   {
     "id": "mcnally-jackson",
@@ -1478,7 +1478,7 @@
     "relevance_score": 3,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:23:21.478Z",
+    "last_checked": "2026-12-06T08:28:43.381Z",
     "scrape_notes": "Site moved to elsewhere.club (redirect found in sweep 2026-07). Mostly club/indie — cherry-pick electronic/experimental."
   },
   {
@@ -1653,7 +1653,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:19:51.027Z"
+    "last_checked": "2026-12-06T08:21:21.519Z"
   },
   {
     "id": "bard-graduate-center",
@@ -1678,7 +1678,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:14:36.196Z"
+    "last_checked": "2026-12-06T08:21:21.526Z"
   },
   {
     "id": "the-stone",
@@ -1871,7 +1871,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:19:51.035Z"
+    "last_checked": "2026-12-06T08:21:21.536Z"
   },
   {
     "id": "center-for-book-arts",
@@ -1895,7 +1895,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:19:51.041Z"
+    "last_checked": "2026-12-06T08:21:21.546Z"
   },
   {
     "id": "franklin-furnace",
@@ -1919,7 +1919,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:19:51.046Z"
+    "last_checked": "2026-12-06T08:21:22.038Z"
   },
   {
     "id": "emily-harvey-foundation",
@@ -2012,7 +2012,7 @@
     "relevance_score": 3,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-22T08:31:08.689Z"
+    "last_checked": "2026-12-06T08:28:43.367Z"
   },
   {
     "id": "mono-no-aware",
@@ -2391,7 +2391,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-25T08:22:26.727Z"
+    "last_checked": "2026-12-06T08:21:22.062Z"
   },
   {
     "id": "public-records",
@@ -2415,7 +2415,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-06T08:14:03.078Z"
+    "last_checked": "2026-12-06T08:21:22.088Z"
   },
   {
     "id": "nowadays",
@@ -2722,7 +2722,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:25:02.011Z"
+    "last_checked": "2026-12-06T08:21:20.393Z"
   },
   {
     "id": "canal-projects",
@@ -2792,7 +2792,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:23:08.195Z"
+    "last_checked": "2026-12-06T08:28:42.307Z"
   },
   {
     "id": "participant-inc",
@@ -2816,7 +2816,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:23:08.204Z"
+    "last_checked": "2026-12-06T08:28:42.320Z"
   },
   {
     "id": "recess-art",
@@ -2840,7 +2840,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:23:08.209Z"
+    "last_checked": "2026-12-06T08:28:42.335Z"
   },
   {
     "id": "amant",
@@ -2864,7 +2864,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:14:13.934Z"
+    "last_checked": "2026-12-06T08:28:42.343Z"
   },
   {
     "id": "culturehub",
@@ -2911,7 +2911,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:14:13.950Z"
+    "last_checked": "2026-12-06T08:28:42.349Z"
   },
   {
     "id": "harvestworks",
@@ -2982,7 +2982,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:23:08.218Z"
+    "last_checked": "2026-12-06T08:28:42.362Z"
   },
   {
     "id": "babycastles",
@@ -3030,7 +3030,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:25:02.029Z"
+    "last_checked": "2026-12-06T08:21:20.418Z"
   },
   {
     "id": "nyu-game-center",
@@ -3078,7 +3078,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:25:02.035Z"
+    "last_checked": "2026-12-06T08:21:20.424Z"
   },
   {
     "id": "movement-research",
@@ -3101,7 +3101,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:23:08.222Z"
+    "last_checked": "2026-12-06T08:28:42.816Z"
   },
   {
     "id": "danspace-project",
@@ -3124,7 +3124,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:23:08.233Z"
+    "last_checked": "2026-12-06T08:28:42.826Z"
   },
   {
     "id": "chocolate-factory",
@@ -3171,7 +3171,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-25T08:27:37.287Z"
+    "last_checked": "2026-12-06T08:28:42.839Z"
   },
   {
     "id": "the-brick",
@@ -3194,7 +3194,7 @@
     "relevance_score": 3,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:23:21.485Z"
+    "last_checked": "2026-12-06T08:28:43.828Z"
   },
   {
     "id": "morbid-anatomy",
@@ -3243,7 +3243,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:24:30.164Z"
+    "last_checked": "2026-12-06T08:28:42.844Z"
   },
   {
     "id": "canyon",
@@ -3393,7 +3393,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-06T08:14:03.125Z"
+    "last_checked": "2026-12-06T08:28:42.859Z"
   },
   {
     "id": "summerstage",
@@ -3422,7 +3422,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-22T08:24:27.260Z"
+    "last_checked": "2026-12-06T08:21:20.431Z"
   },
   {
     "id": "celebrate-brooklyn",
@@ -3451,7 +3451,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:25:02.045Z"
+    "last_checked": "2026-12-06T08:21:20.437Z"
   },
   {
     "id": "flushing-town-hall",
@@ -3524,7 +3524,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-29T08:24:30.188Z"
+    "last_checked": "2026-12-06T08:28:42.873Z"
   },
   {
     "id": "lincoln-center-summer",

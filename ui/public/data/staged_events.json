@@ -6991,5 +6991,1292 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-06T08:17:52.698Z"
+  },
+  {
+    "id": "wonderville-2026-12-12-monthly-2-hr-gamejam-club-mario-builder",
+    "title": "Monthly 2 Hr GameJam Club: Mario Builder",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-12",
+    "time_start": "13:00",
+    "time_end": "17:00",
+    "description": "Wonderville's monthly two-hour game jam club, this edition themed around Mario Builder/level-building.",
+    "url": "https://www.wonderville.nyc/events/monthly-2-hr-gamejam-club-12-12-26",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [
+      "game-jam"
+    ],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.400Z"
+  },
+  {
+    "id": "wonderville-2026-12-12-smash-bash-vol-29",
+    "title": "Smash Bash Vol. 29",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-12",
+    "time_start": "21:00",
+    "description": "A Super Smash Bros. themed gaming tournament/party at Wonderville, 29th edition.",
+    "url": "https://www.wonderville.nyc/events/smash-bash-12-12-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.400Z"
+  },
+  {
+    "id": "wonderville-2026-12-14-unknown-sound-collective-show",
+    "title": "unknown sound collective show",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-14",
+    "time_start": "20:00",
+    "time_end": "23:00",
+    "description": "A live show presented by unknown sound collective at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/unknown-sound-collective-show-12-14-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.401Z"
+  },
+  {
+    "id": "national-sawdust-2026-12-16-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2026-12-16",
+    "time_start": "19:30",
+    "description": "An intimate Silkroad Ensemble showcase pairing Malian griot kora player Yacouba Sissoko with cellist Mike Block, and Celtic harpist Maeve Gilchrist with Irish flutist Seamus Egan, tracing global musical lineages.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilchrist-and-seamus-egan",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [
+      "global-music",
+      "griot",
+      "kora"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.920Z"
+  },
+  {
+    "id": "national-sawdust-2027-01-13-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Kaoru Watanabe and Layale Chaker",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-01-13",
+    "time_start": "19:30",
+    "description": "A Silkroad Ensemble showcase featuring Japanese taiko/shakuhachi artist Kaoru Watanabe and Lebanese violinist-composer Layale Chaker in an intimate setting tracing their musical traditions.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-kaoru-watanabe-and-layale-chaker",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.922Z"
+  },
+  {
+    "id": "national-sawdust-2027-02-10-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Shawn Conley and Kinan Azmeh Trio",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-02-10",
+    "time_start": "19:30",
+    "description": "A Silkroad Ensemble showcase featuring bassist Shawn Conley and Syrian clarinetist Kinan Azmeh's trio in an intimate exploration of their musical lineages.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shawn-conley-and-kinan-azmeh-trio",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.923Z"
+  },
+  {
+    "id": "national-sawdust-2027-03-17-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Shaw Pong Liu and Sandeep Das",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-03-17",
+    "time_start": "19:30",
+    "description": "A Silkroad Ensemble showcase featuring violinist Shaw Pong Liu and Indian tabla virtuoso Sandeep Das in an intimate exploration of their musical traditions.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shaw-pong-liu-and-sandeep-das",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [
+      "tabla"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.924Z"
+  },
+  {
+    "id": "national-sawdust-2027-04-28-national-sawdust-and-new-sounds-live-pre",
+    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Shane Shanahan Quartet and Edward Pérez Trio with Guest Mahya Hamedi",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-04-28",
+    "time_start": "19:30",
+    "description": "A Silkroad Ensemble showcase pairing percussionist Shane Shanahan's quartet with bassist Edward Pérez's trio and guest Mahya Hamedi, tracing global rhythmic and melodic traditions.",
+    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shane-shanahan-quartet-and-edward-perez-trio-with-guest-mahya-hamedi",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.924Z"
+  },
+  {
+    "id": "national-sawdust-2026-12-12-caleb-wheeler-curtis-jason-moran-incanta",
+    "title": "Caleb Wheeler Curtis & Jason Moran: \"Incantation\" Album Release Celebration",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2026-12-12",
+    "time_start": "19:30",
+    "description": "Saxophonist Caleb Wheeler Curtis and MacArthur fellow pianist Jason Moran celebrate the release of their album Incantation, exploring musical ancestry through improvisation.",
+    "url": "https://www.nationalsawdust.org/event/caleb-wheeler-curtis-jason-moran-incantation-album-release-celebration",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "improvisation"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.919Z"
+  },
+  {
+    "id": "roulette-2026-12-21-phill-niblock-winter-solstice-2026-6-hou",
+    "title": "Phill Niblock Winter Solstice 2026: 6 Hours of Music and Film",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2026-12-21",
+    "time_start": "18:00",
+    "description": "The 16th annual installment of Phill Niblock's meditative winter solstice installation, pairing numerous video projections with his iconic, permeating drone compositions over six hours.",
+    "url": "https://roulette.org/event/phill-niblock-winter-solstice-2026/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [
+      "installation",
+      "drone"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Experimental Animation & Moving Image",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.948Z"
+  },
+  {
+    "id": "roulette-2026-12-11-darmstadt-at-80-festival-international-c",
+    "title": "Darmstadt at 80 Festival: International Contemporary Ensemble x Tri-Centric Ensemble Plays Anthony Braxton's Thunder Music // GBSR Duo Plays Stockhausen's Kontakte",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2026-12-11",
+    "time_start": "20:00",
+    "description": "International Contemporary Ensemble joins Tri-Centric Ensemble for Anthony Braxton's Thunder Music, with GBSR Duo performing Stockhausen's electroacoustic landmark Kontakte, as part of the Darmstadt at 80 festival.",
+    "url": "https://roulette.org/event/darmstadt-at-80-international-contemporary-ensemble-x-tri-centric-anthony-braxtons-thunder-music/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "electroacoustic"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.948Z"
+  },
+  {
+    "id": "roulette-2027-01-15-mary-prescott-ancestral-table-night-1-",
+    "title": "Mary Prescott: Ancestral Table (Night 1)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-15",
+    "time_start": "20:00",
+    "description": "Interdisciplinary artist Mary Prescott presents Ancestral Table, a five-course communal meal interwoven with live performance examining relationships to lineage and heritage.",
+    "url": "https://roulette.org/event/mary-prescott-ancestral-table/",
+    "price": "$85",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.949Z"
+  },
+  {
+    "id": "roulette-2027-01-16-mary-prescott-ancestral-table-night-2-",
+    "title": "Mary Prescott: Ancestral Table (Night 2)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-16",
+    "time_start": "20:00",
+    "description": "Interdisciplinary artist Mary Prescott presents Ancestral Table, a five-course communal meal interwoven with live performance examining relationships to lineage and heritage.",
+    "url": "https://roulette.org/event/mary-prescott-ancestral-table-2/",
+    "price": "$85",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.949Z"
+  },
+  {
+    "id": "roulette-2027-01-13-william-parker-s-75th-birthday-celebrati",
+    "title": "William Parker's 75th Birthday Celebration: William Parker, Hamid Drake, Shabaka / Wadada Leo Smith & Sylvie Courvoisier / Black Cherry & Shamanic Principle (Winter Jazzfest)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-13",
+    "time_start": "20:00",
+    "description": "Free-jazz bassist William Parker kicks off his Winter Jazzfest 75th-birthday celebration in trio with drummer Hamid Drake and saxophonist Shabaka, alongside sets from Wadada Leo Smith & Sylvie Courvoisier.",
+    "url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
+    "price": "$55",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.949Z"
+  },
+  {
+    "id": "roulette-2027-01-12-collective-radiance-damon-locks-black-mo",
+    "title": "Collective Radiance: Damon Locks Black Monument Ensemble / Jimetta Rose Presents MettaSun / Victor Campbell / Aja Monet (Winter Jazzfest)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-12",
+    "time_start": "18:30",
+    "description": "A Winter Jazzfest showcase built around the theme of collective radiance, bringing together Damon Locks' Black Monument Ensemble, Jimetta Rose's MettaSun project, Victor Campbell, and poet Aja Monet.",
+    "url": "https://roulette.org/event/collective-radiance-damon-locks-black-monument-ensemble-jimetta-rose-presents-mettasun-victor-campell-aja-monet/",
+    "price": "$45-50",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:20.949Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-11-cocktails-conversation-justin-garrett-mo",
+    "title": "Cocktails & Conversation: Justin Garrett Moore and Keri Butler",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-11",
+    "time_start": "18:30",
+    "time_end": "20:00",
+    "description": "Cocktails & Conversation pairs an architect with a critic or journalist for a public dialogue about design; this installment features urbanist Justin Garrett Moore and Keri Butler.",
+    "url": "https://calendar.aiany.org/2026/12/11/cocktails-conversation-justin-garrett-moore-and-keri-butler/",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.466Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-08-retail-design-institute-s-55th-internati",
+    "title": "Retail Design Institute's 55th International Design Competition",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-08",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "AIANY Interiors Committee and the Retail Design Institute NY Chapter present New York retail design projects and the Store of the Year award.",
+    "url": "https://calendar.aiany.org/2026/12/08/retail-design-institutes-55th-international-design-competition/",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.464Z"
+  },
+  {
+    "id": "nyas-2027-02-08-from-lab-to-market-the-deep-tech-landsca",
+    "title": "From Lab to Market: The Deep Tech Landscape Today",
+    "venue_id": "nyas",
+    "venue_name": "New York Academy of Sciences",
+    "date": "2027-02-08",
+    "description": "A virtual talk on the current deep tech investment and commercialization landscape.",
+    "url": "https://www.nyas.org/shaping-science/events/from-lab-to-market-the-deep-tech-landscape-today",
+    "price": "free (members)",
+    "format": "talk",
+    "interest_score": 3.1,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.508Z"
+  },
+  {
+    "id": "nyas-2027-04-08-expanding-the-endocrine-landscape-peptid",
+    "title": "Expanding the Endocrine Landscape: Peptide Hormones, Receptors, and the Microbiome",
+    "venue_id": "nyas",
+    "venue_name": "New York Academy of Sciences",
+    "date": "2027-04-08",
+    "description": "A hybrid science talk on peptide hormone signaling, receptors, and the microbiome's role in endocrinology.",
+    "url": "https://www.nyas.org/shaping-science/events/expanding-the-endocrine-landscape-peptide-hormones-receptors-and-the-microbiome",
+    "price": "free (members)",
+    "format": "talk",
+    "interest_score": 3.1,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.511Z"
+  },
+  {
+    "id": "nyas-2027-04-01-neuroimmunology-and-autoimmunity-from-me",
+    "title": "Neuroimmunology and Autoimmunity: From Mechanisms to Novel Therapeutics",
+    "venue_id": "nyas",
+    "venue_name": "New York Academy of Sciences",
+    "date": "2027-04-01",
+    "description": "A hybrid science talk on the intersection of neuroimmunology and autoimmune disease mechanisms and treatments.",
+    "url": "https://www.nyas.org/shaping-science/events/autoimmunity-meets-innovation-drugs-and-devices",
+    "price": "free (members)",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Neuroscience, AI & Cognitive Science"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.510Z"
+  },
+  {
+    "id": "poetry-project-2026-12-21-poetry-meets-performance-five-session-wo",
+    "title": "Poetry Meets Performance; Five-Session Workshop with Maya Martinez",
+    "venue_id": "poetry-project",
+    "venue_name": "The Poetry Project",
+    "date": "2026-12-21",
+    "time_start": "19:00",
+    "time_end": "21:00",
+    "description": "Five-session workshop (Nov 23-Dec 21, 2026) pairing poetry and performance practice, led by Maya Martinez; final session Dec 21.",
+    "url": "https://www.poetryproject.org/events/poetry-meets-performance-five-session-workshop-with-maya-martinez",
+    "price": "$200",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.530Z"
+  },
+  {
+    "id": "poetry-project-2027-01-01-the-53rd-annual-new-year-s-day-marathon",
+    "title": "The 53rd Annual New Year's Day Marathon",
+    "venue_id": "poetry-project",
+    "venue_name": "The Poetry Project",
+    "date": "2027-01-01",
+    "time_start": "13:00",
+    "description": "The Poetry Project's annual New Year's Day Marathon reading, running from afternoon into midnight and featuring a wide range of poets and performers.",
+    "url": "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon",
+    "price": "$30",
+    "format": "festival",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.530Z"
+  },
+  {
+    "id": "center-for-book-arts-2026-12-12-letterpress-collage",
+    "title": "Letterpress Collage",
+    "venue_id": "center-for-book-arts",
+    "venue_name": "Center for Book Arts",
+    "date": "2026-12-12",
+    "time_start": "10:00",
+    "time_end": "16:00",
+    "description": "Two-day letterpress collage workshop with Roni Gross, Dec 12-13, 2026.",
+    "url": "https://shop.centerforbookarts.org/products/26flp000i",
+    "price": "$420 + $25 materials fee",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.539Z"
+  },
+  {
+    "id": "center-for-book-arts-2027-01-26-from-handmade-to-commercial-production-p",
+    "title": "From Handmade to Commercial Production: Pop-Up Books and Cards in Volume",
+    "venue_id": "center-for-book-arts",
+    "venue_name": "Center for Book Arts",
+    "date": "2027-01-26",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "Virtual paper engineering workshop on producing pop-up books and cards at volume, led by Marianne R. Petit.",
+    "url": "https://shop.centerforbookarts.org/products/27spe108v",
+    "price": "pay-what-you-can (suggested $40)",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:21.539Z"
+  },
+  {
+    "id": "public-records-2026-12-09-advance-base",
+    "title": "Advance Base",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2026-12-09",
+    "time_start": "19:00",
+    "description": "Lo-fi indie/ambient songwriter Advance Base (Owen Ashworth) performs in the Sound Room.",
+    "url": "https://link.dice.fm/tf6411700a54",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "ambient"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.069Z"
+  },
+  {
+    "id": "public-records-2027-02-06-storefront-church",
+    "title": "Storefront Church",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-02-06",
+    "time_start": "19:00",
+    "description": "Ambient/indie musician Storefront Church performs live.",
+    "url": "https://link.dice.fm/n686ccc62d79",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "ambient"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.077Z"
+  },
+  {
+    "id": "public-records-2027-03-12-john-beltran-live-",
+    "title": "John Beltran [Live]",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-03-12",
+    "time_start": "19:00",
+    "description": "Detroit ambient/techno pioneer John Beltran performs live.",
+    "url": "https://link.dice.fm/le8dd5c3406f",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "ambient"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.078Z"
+  },
+  {
+    "id": "public-records-2027-01-02-dream-room-sound-meditation-with-samer-g",
+    "title": "DREAM ROOM: Sound Meditation with Samer Ghadry",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-02",
+    "time_start": "19:00",
+    "description": "Guided sound meditation session led by Samer Ghadry in the Sound Room.",
+    "url": "https://link.dice.fm/m7baf70b6bfa",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.075Z"
+  },
+  {
+    "id": "public-records-2027-01-16-gili-yalo",
+    "title": "Gili Yalo",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-16",
+    "time_start": "19:00",
+    "description": "Ethiopian-Israeli singer Gili Yalo blends traditional Ethiopian music with soul and funk.",
+    "url": "https://link.dice.fm/Uc8560ff250d",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:21:22.075Z"
+  },
+  {
+    "id": "participant-inc-2026-12-19-the-janiken-dansen-show-starring-claywor",
+    "title": "The Janiken Dansen Show, Starring Clayworman, Erin Markey, and More",
+    "venue_id": "participant-inc",
+    "venue_name": "Participant Inc",
+    "date": "2026-12-19",
+    "time_start": "19:00",
+    "description": "A night of performance hosted by Janiken Dansen featuring Clayworman (Claywoman), Erin Markey, and additional guests.",
+    "url": "https://participantinc.org/seasons/season-25/the-janiken-dansen-show-with-special-guestclaywoman",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.312Z"
+  },
+  {
+    "id": "participant-inc-2026-12-20-the-janiken-dansen-show-starring-claywor",
+    "title": "The Janiken Dansen Show, Starring Clayworman, Erin Markey, and More",
+    "venue_id": "participant-inc",
+    "venue_name": "Participant Inc",
+    "date": "2026-12-20",
+    "time_start": "19:00",
+    "description": "A night of performance hosted by Janiken Dansen featuring Clayworman (Claywoman), Erin Markey, and additional guests.",
+    "url": "https://participantinc.org/seasons/season-25/the-janiken-dansen-show-with-special-guestclaywoman",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.312Z"
+  },
+  {
+    "id": "recess-art-2026-12-18-yatta-iron-palm-wine-koneh-pelawoe",
+    "title": "YATTA: Iron + Palm Wine: Koneh Pelawoe",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2026-12-18",
+    "description": "Exhibition by artist YATTA exploring Liberian iron and palm-wine traditions, on view at Recess through December 18.",
+    "url": "https://www.recessart.org/projects/613-iron-palm-wine-koneh-pelawoe",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.325Z"
+  },
+  {
+    "id": "recess-art-2026-12-18-black-wander-a-reading-with-camille-t-du",
+    "title": "Black Wander: A Reading with Camille T. Dungy, Marilyn Nelson, & Patricia Spears Jones",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2026-12-18",
+    "time_start": "18:00",
+    "time_end": "21:00",
+    "description": "A poetry reading at Recess featuring Camille T. Dungy, Marilyn Nelson, and Patricia Spears Jones.",
+    "url": "https://www.recessart.org/events/649-black-wander-a-reading-with-camille-t-dungy-marilyn-nelson-patricia-spears-jones",
+    "format": "reading",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.324Z"
+  },
+  {
+    "id": "index-space-2026-12-07-counterfictional-futures-speculations-on",
+    "title": "Counterfictional Futures: Speculations On Machine Intelligence",
+    "venue_id": "index-space",
+    "venue_name": "Index Space",
+    "date": "2026-12-07",
+    "description": "A talk exploring counterfictional futures and speculative scenarios of machine intelligence, hosted by Tony Wang at Index Greenpoint.",
+    "url": "https://www.index-space.org/programming/counterfictional-futures-speculations-on-machine-intelligence-evt-gZD2TSC0bBpmZZD?view=list",
+    "format": "talk",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Neuroscience, AI & Cognitive Science",
+      "Worldbuilding & Speculative Design"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.354Z"
+  },
+  {
+    "id": "index-space-2026-12-10-the-infinite-wager-risk-uncertainty-and-",
+    "title": "The Infinite Wager: Risk, Uncertainty, and the Philosophy of Predictive Tech",
+    "venue_id": "index-space",
+    "venue_name": "Index Space",
+    "date": "2026-12-10",
+    "description": "A talk on risk, uncertainty, and the philosophy of predictive technology, hosted by Emma Stamm at Index Greenpoint.",
+    "url": "https://www.index-space.org/programming/the-infinite-wager-risk-uncertainty-and-the-philosophy-of-predic-evt-Hj2F0nEHBrDrCOk?view=list",
+    "format": "talk",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Philosophy & Critical Theory",
+      "Neuroscience, AI & Cognitive Science"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.354Z"
+  },
+  {
+    "id": "index-space-2026-12-13-building-interactive-apps",
+    "title": "Building Interactive Apps",
+    "venue_id": "index-space",
+    "venue_name": "Index Space",
+    "date": "2026-12-13",
+    "description": "A hands-on workshop on building interactive apps, hosted by Jillian Leedy at Index Greenpoint.",
+    "url": "https://www.index-space.org/programming/building-interactive-apps-evt-giVMagQYTaNj7Ct?view=list",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.354Z"
+  },
+  {
+    "id": "movement-research-2026-12-07-movement-research-at-the-judson-church-a",
+    "title": "Movement Research at the Judson Church – AoCC Night",
+    "venue_id": "movement-research",
+    "venue_name": "Movement Research",
+    "date": "2026-12-07",
+    "description": "An evening of work from Artists of Color Council members Maria Bauman, Anh Vo, and Maddie Hopfield, presented as part of Movement Research's ongoing performance series at Judson Church.",
+    "url": "https://movementresearch.org/events/1474/",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.790Z"
+  },
+  {
+    "id": "movement-research-2026-12-10-sounding-body-series",
+    "title": "Sounding Body Series",
+    "venue_id": "movement-research",
+    "venue_name": "Movement Research",
+    "date": "2026-12-10",
+    "description": "A multi-day workshop led by Peter Sciscioli exploring voice, sound, and somatic practice as integrated with movement technique.",
+    "url": "https://movementresearch.org/workshops/3060/",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.792Z"
+  },
+  {
+    "id": "jack-arts-2027-01-14-sarah-k-finn-the-right-thing-to-be-doing",
+    "title": "Sarah K Finn: The Right Thing to Be Doing",
+    "venue_id": "jack-arts",
+    "venue_name": "JACK",
+    "date": "2027-01-14",
+    "description": "A performance by Sarah K Finn running January 14-17 at JACK, an interdisciplinary experimental performance venue in Brooklyn. Title reconstructed from the venue's homepage slideshow link slug.",
+    "url": "https://www.jackny.org/sarahkfinn-therightthingtobedoing",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.832Z"
+  },
+  {
+    "id": "drom-2026-12-11-sertab-erener",
+    "title": "Sertab Erener",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2026-12-11",
+    "time_start": "18:00",
+    "description": "Turkish pop legend Sertab Erener brings her powerful voice and genre-blending hits to DROM for a single NYC date.",
+    "url": "https://dromnyc.com/event/sertab-erener/",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.853Z"
+  },
+  {
+    "id": "drom-2026-12-12-consider-the-source",
+    "title": "Consider the Source",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2026-12-12",
+    "time_start": "19:00",
+    "description": "Consider the Source brings their self-described 'sci-fi fusion' sound to DROM, blending progressive rock, heavy metal, and electrifying improvisation.",
+    "url": "https://dromnyc.com/event/consider-the-source-2/",
+    "format": "music",
+    "interest_score": 2.1,
+    "tags": [
+      "improvisation"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.853Z"
+  },
+  {
+    "id": "drom-2026-12-06-vocal-gumbo",
+    "title": "Vocal Gumbo",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2026-12-06",
+    "time_start": "18:30",
+    "description": "A vocal jazz performance featuring Janis Siegel and Lauren Kinhan with guest Ekep Nkwelle, blending genres through their voices.",
+    "url": "https://dromnyc.com/event/vocal-gumbo-3/",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.853Z"
+  },
+  {
+    "id": "terraza-7-2026-12-09-xiomara-torres-yuri-ju-rez-boleros-afro-",
+    "title": "Xiomara Torres & Yuri Juárez | Boleros & Afro-Latin Traditions | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-09",
+    "description": "Xiomara Torres and Yuri Juárez perform boleros and Afro-Latin traditional repertoire at Terraza 7.",
+    "url": "https://www.terraza7.com/detalles-y-registro/xiomara-torres-yuri-juarez-boleros-afro-latin-traditions-first-set",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.862Z"
+  },
+  {
+    "id": "terraza-7-2026-12-09-xiomara-torres-yuri-ju-rez-boleros-afro-",
+    "title": "Xiomara Torres & Yuri Juárez | Boleros & Afro-Latin Traditions | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-09",
+    "description": "Second set of Xiomara Torres and Yuri Juárez's program of boleros and Afro-Latin traditional repertoire.",
+    "url": "https://www.terraza7.com/detalles-y-registro/xiomara-torres-yuri-juarez-boleros-afro-latin-traditions-second-set",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.862Z"
+  },
+  {
+    "id": "terraza-7-2026-12-14-maestro-rom-n-d-az-la-rumba-de-los-lunes",
+    "title": "Maestro Román Díaz & La Rumba de los Lunes",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-14",
+    "description": "Maestro Román Díaz leads La Rumba de los Lunes, a weekly gathering centered on traditional Afro-Cuban rumba.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-2",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.863Z"
+  },
+  {
+    "id": "terraza-7-2026-12-17-the-pedro-giraudo-quartet-contemporary-t",
+    "title": "The Pedro Giraudo Quartet — Contemporary Tango | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-17",
+    "description": "The Pedro Giraudo Quartet performs contemporary tango compositions rooted in the Argentine tradition.",
+    "url": "https://www.terraza7.com/detalles-y-registro/the-pedro-giraudo-quartet-contemporary-tango-first-set-10",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.864Z"
+  },
+  {
+    "id": "terraza-7-2026-12-17-the-pedro-giraudo-quartet-contemporary-t",
+    "title": "The Pedro Giraudo Quartet — Contemporary Tango | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-17",
+    "description": "Second set of The Pedro Giraudo Quartet's contemporary tango program rooted in the Argentine tradition.",
+    "url": "https://www.terraza7.com/detalles-y-registro/the-pedro-giraudo-quartet-contemporary-tango-second-set-10",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:42.865Z"
+  },
+  {
+    "id": "film-forum-2026-12-06-the-friend-s-house-is-here",
+    "title": "The Friend's House Is Here",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-06",
+    "time_start": "15:45",
+    "description": "Screening of the documentary introduced by filmmakers Maryam Ataei and Hossein Keshavarz.",
+    "url": "https://filmforum.org/events/event/the-friends-house-is-here-december-6",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.315Z"
+  },
+  {
+    "id": "film-forum-2026-12-07-i-don-t-want-to-be-a-man",
+    "title": "I Don't Want to Be a Man",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-07",
+    "time_start": "18:20",
+    "description": "Silent-era Ernst Lubitsch comedy screening as part of the Silent Lubitsch repertory series.",
+    "url": "https://filmforum.org/film/i-dont-want-to-be-a-man-silent-lubitsch",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.317Z"
+  },
+  {
+    "id": "film-forum-2026-12-10-the-friend-s-house-is-here-co-presented-",
+    "title": "The Friend's House Is Here (co-presented by ArteEast)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-10",
+    "time_start": "19:45",
+    "description": "Second screening of the documentary, this one co-presented by ArteEast.",
+    "url": "https://filmforum.org/events/event/the-friends-house-is-here-december-10",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.317Z"
+  },
+  {
+    "id": "film-forum-2026-12-15-toni-erdmann-young-film-forum-archive-di",
+    "title": "Toni Erdmann (Young Film Forum Archive Dive)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-15",
+    "time_start": "18:00",
+    "description": "Young Film Forum's Archive Dive series presents a screening of Maren Ade's Toni Erdmann.",
+    "url": "https://filmforum.org/film/toni-erdmann-yff-archive-dive",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.318Z"
+  },
+  {
+    "id": "film-forum-2026-12-18-accident",
+    "title": "Accident",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-18",
+    "description": "Theatrical run opens for Joseph Losey's Accident.",
+    "url": "https://filmforum.org/film/accident-2026",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.318Z"
+  },
+  {
+    "id": "film-forum-2026-12-25-trouble-in-paradise-35mm-",
+    "title": "Trouble in Paradise (35mm)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-25",
+    "description": "Theatrical run opens for Ernst Lubitsch's Trouble in Paradise, presented in 35mm.",
+    "url": "https://filmforum.org/film/trouble-in-paradise",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.318Z"
+  },
+  {
+    "id": "film-forum-2027-01-01-un-flic",
+    "title": "Un Flic",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-01",
+    "description": "Theatrical run opens for Jean-Pierre Melville's Un Flic.",
+    "url": "https://filmforum.org/film/un-flic",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.318Z"
+  },
+  {
+    "id": "columbia-gsapp-2026-12-08-the-lecture-in-planning-series-lips-pane",
+    "title": "The Lecture in Planning Series (LiPS) Panel",
+    "venue_id": "columbia-gsapp",
+    "venue_name": "Columbia GSAPP",
+    "date": "2026-12-08",
+    "time_start": "13:30",
+    "description": "A panel discussion in Columbia GSAPP's Lecture in Planning Series, addressing current issues in urban planning.",
+    "url": "https://www.arch.columbia.edu/events/4380-the-lecture-in-planning-series-li-ps-panel",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [
+      "urban-planning"
+    ],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.339Z"
+  },
+  {
+    "id": "whitney-2026-12-06-exhibition-tour-artport",
+    "title": "Exhibition Tour: Artport",
+    "venue_id": "whitney",
+    "venue_name": "Whitney Museum of American Art",
+    "date": "2026-12-06",
+    "time_start": "14:00",
+    "description": "Free guided tour of Artport, the Whitney's net art and digital/internet art program.",
+    "url": "https://whitney.org/events/64871",
+    "price": "free",
+    "format": "tour",
+    "interest_score": 4,
+    "tags": [
+      "net-art"
+    ],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.350Z"
+  },
+  {
+    "id": "whitney-2026-12-09-new-perspectives-on-latinx-art",
+    "title": "New Perspectives on Latinx Art",
+    "venue_id": "whitney",
+    "venue_name": "Whitney Museum of American Art",
+    "date": "2026-12-09",
+    "time_start": "18:30",
+    "time_end": "20:30",
+    "description": "A talk/discussion program exploring new curatorial and artistic perspectives on Latinx art.",
+    "url": "https://whitney.org/events/new-perspectives-latinx-art",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [
+      "curatorial"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.350Z"
+  },
+  {
+    "id": "whitney-2026-12-06-a-closer-look-guided-close-looking-throu",
+    "title": "A Closer Look: Guided Close-Looking Through Dialogue",
+    "venue_id": "whitney",
+    "venue_name": "Whitney Museum of American Art",
+    "date": "2026-12-06",
+    "time_start": "12:00",
+    "description": "A free, docent-led dialogue-based close looking session on works on view at the Whitney, part of Free Second Sundays.",
+    "url": "https://whitney.org/events/closer-look-fall2026",
+    "price": "free",
+    "format": "tour",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.350Z"
+  },
+  {
+    "id": "whitney-2026-12-06-exhibition-tour-untitled-america-",
+    "title": "Exhibition Tour: \"Untitled\" (America)",
+    "venue_id": "whitney",
+    "venue_name": "Whitney Museum of American Art",
+    "date": "2026-12-06",
+    "time_start": "13:00",
+    "description": "Free guided tour of the exhibition \"Untitled\" (America) at the Whitney.",
+    "url": "https://whitney.org/events/untitled-america-exh-tour-2026",
+    "price": "free",
+    "format": "tour",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.350Z"
+  },
+  {
+    "id": "whitney-2026-12-06-exhibition-tour-roy-lichtenstein-like-ne",
+    "title": "Exhibition Tour: Roy Lichtenstein: Like New",
+    "venue_id": "whitney",
+    "venue_name": "Whitney Museum of American Art",
+    "date": "2026-12-06",
+    "time_start": "15:00",
+    "description": "Free guided tour of the Roy Lichtenstein: Like New exhibition.",
+    "url": "https://whitney.org/events/exhibition-tour-lichtenstein",
+    "price": "free",
+    "format": "tour",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.350Z"
+  },
+  {
+    "id": "whitney-2026-12-07-exhibition-tour-the-lost-world-the-art-o",
+    "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
+    "venue_id": "whitney",
+    "venue_name": "Whitney Museum of American Art",
+    "date": "2026-12-07",
+    "time_start": "14:00",
+    "description": "Free guided tour of The Lost World: The Art of Minnie Evans exhibition.",
+    "url": "https://whitney.org/events/minnie-evans-tour",
+    "price": "free",
+    "format": "tour",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.350Z"
+  },
+  {
+    "id": "morus-2026-12-06-radical-history-walking-tour",
+    "title": "Radical History Walking Tour",
+    "venue_id": "morus",
+    "venue_name": "Museum of Reclaimed Urban Space",
+    "date": "2026-12-06",
+    "time_start": "15:00",
+    "description": "MoRUS's weekly Radical History Walking Tour through historic sites of squats, community gardens, and tenements where residents faced off against gentrification and financial power.",
+    "url": "https://morusnyc.org/join-our-tours/",
+    "format": "tour",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.360Z"
+  },
+  {
+    "id": "elsewhere-2026-12-19-lpr-presents-son-lux-friends",
+    "title": "LPR Presents: Son Lux & Friends",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2026-12-19",
+    "time_start": "19:00",
+    "description": "Experimental art-rock/electronic act Son Lux, known for genre-blending film scoring work, performs with friends at The Hall.",
+    "url": "https://www.elsewhere.club/events/2006005649899",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.372Z"
+  },
+  {
+    "id": "elsewhere-2027-01-09-hellotones-el-hijo-de-pueblayork-",
+    "title": "Hellotones \"El Hijo de Pueblayork\"",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-09",
+    "time_start": "22:30",
+    "description": "NYC-based cumbia/Latin-fusion band Hellotones plays a club set at the full venue.",
+    "url": "https://www.elsewhere.club/events/2004611326440",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [
+      "cumbia"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.373Z"
+  },
+  {
+    "id": "the-brick-2026-12-06-letters-from-tyra",
+    "title": "Letters from Tyra",
+    "venue_id": "the-brick",
+    "venue_name": "The Brick",
+    "date": "2026-12-06",
+    "description": "A revenge dream ballet blending song, dance, and scene work, billed as a spectacular spiral propelled by a performer abandoned by his collaborator at the last minute. Written by Derek Smith, directed by Matthew Antoci; runs 60 minutes, playing December 3-20, 2026 at The Brick Theater.",
+    "url": "https://www.bricktheater.com/event/letters-from-tyra/2026-12-06/",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:28:43.807Z"
   }
 ]

@@ -2,7 +2,7 @@
 
 Generated: Sunday, December 6, 2026
 Window: next 6 weeks | Min score: 2
-Total events: 261
+Total events: 317
 
 ---
 
@@ -25,6 +25,12 @@ Total events: 261
 `Experimental music/sound art` `Experimental animation/moving image`
 > A single long-night celebration of over half a century of Experimental Intermedia, featuring dance films by Elaine Summers, live music by Joseph Sledg...
 [View event](https://www.experimentalintermedia.org/concerts/29/December29/december29.shtml)
+
+### Radical History Walking Tour 🆕
+●●●●● Museum of Reclaimed Urban Space — 15:00 `tour`
+`Architecture & Urbanism` `Climate & Environment`
+> MoRUS's weekly Radical History Walking Tour through historic sites of squats, community gardens, and tenements where residents faced off against gentr...
+[View event](https://morusnyc.org/join-our-tours/)
 
 ### World Music Institute presents Laura Itandehui 🆕
 ●●●●○ Public Records — 19:00 `music`
@@ -55,6 +61,12 @@ Total events: 261
 `Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema` `Experimental animation, video art, moving image, game engine cinema` `Experimental Animation & Moving Image`
 > A screening and discussion with pioneering experimental filmmaker Abigail Child, surveying her work across structural film and feminist avant-garde ci...
 [View event](https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62405)
+
+### Exhibition Tour: Artport 🆕
+●●●●○ Whitney Museum of American Art — 14:00 | free `tour`
+`Art & Technology`
+> Free guided tour of Artport, the Whitney's net art and digital/internet art program.
+[View event](https://whitney.org/events/64871)
 
 ### LPR Presents: S. Carey 🆕
 ●●●○○ National Sawdust `music`
@@ -143,6 +155,18 @@ Total events: 261
 `World Music & Global Traditions`
 > Gypsy jazz guitarist Stephane Wrembel performs Django Reinhardt's solo improvisations as classical music, treating them in the spirit of French impres...
 
+### The Friend's House Is Here 🆕
+●●●○○ Film Forum — 15:45 `screening`
+`Film & Cinema`
+> Screening of the documentary introduced by filmmakers Maryam Ataei and Hossein Keshavarz.
+[View event](https://filmforum.org/events/event/the-friends-house-is-here-december-6)
+
+### Letters from Tyra 🆕
+●●●○○ The Brick `performance`
+`Contemporary Art`
+> A revenge dream ballet blending song, dance, and scene work, billed as a spectacular spiral propelled by a performer abandoned by his collaborator at ...
+[View event](https://www.bricktheater.com/event/letters-from-tyra/2026-12-06/)
+
 ### Pinball (with director Naveen Chaubal and producer Bryn Silverman in person) 🆕
 ●●○○○ Museum of the Moving Image — 15:00 `screening`
 `Film & Cinema` `Language & Culture`
@@ -200,9 +224,39 @@ Total events: 261
 `Film & Cinema`
 > 35mm screening of John Ford's late western, preceded by a book signing and introduced in person by filmmaker Matías Piñeiro.
 
+### Vocal Gumbo 🆕
+●●○○○ DROM — 18:30 `music`
+`Sound & Music`
+> A vocal jazz performance featuring Janis Siegel and Lauren Kinhan with guest Ekep Nkwelle, blending genres through their voices.
+[View event](https://dromnyc.com/event/vocal-gumbo-3/)
+
+### A Closer Look: Guided Close-Looking Through Dialogue 🆕
+●●○○○ Whitney Museum of American Art — 12:00 | free `tour`
+`Contemporary Art`
+> A free, docent-led dialogue-based close looking session on works on view at the Whitney, part of Free Second Sundays.
+[View event](https://whitney.org/events/closer-look-fall2026)
+
+### Exhibition Tour: "Untitled" (America) 🆕
+●●○○○ Whitney Museum of American Art — 13:00 | free `tour`
+`Contemporary Art`
+> Free guided tour of the exhibition "Untitled" (America) at the Whitney.
+[View event](https://whitney.org/events/untitled-america-exh-tour-2026)
+
+### Exhibition Tour: Roy Lichtenstein: Like New 🆕
+●●○○○ Whitney Museum of American Art — 15:00 | free `tour`
+`Contemporary Art`
+> Free guided tour of the Roy Lichtenstein: Like New exhibition.
+[View event](https://whitney.org/events/exhibition-tour-lichtenstein)
+
 ---
 
 ## Monday, December 7
+
+### Counterfictional Futures: Speculations On Machine Intelligence 🆕
+●●●●● Index Space `talk`
+`Neuroscience, AI & Cognitive Science` `Worldbuilding & Speculative Design`
+> A talk exploring counterfictional futures and speculative scenarios of machine intelligence, hosted by Tony Wang at Index Greenpoint.
+[View event](https://www.index-space.org/programming/counterfictional-futures-speculations-on-machine-intelligence-evt-gZD2TSC0bBpmZZD?view=list)
 
 ### Dead City Punx (w/ Q&A) 🆕
 ●●●○○ Nitehawk Cinema `screening`
@@ -224,6 +278,12 @@ Total events: 261
 `World Music & Global Traditions`
 > Modern Colombian folklore with resident DJs Adrian is Hungry and Sonido Chichadelico.
 
+### I Don't Want to Be a Man 🆕
+●●●○○ Film Forum — 18:20 `screening`
+`Film & Cinema`
+> Silent-era Ernst Lubitsch comedy screening as part of the Silent Lubitsch repertory series.
+[View event](https://filmforum.org/film/i-dont-want-to-be-a-man-silent-lubitsch)
+
 ### WEST SIDE FAMILIA 🆕
 ●●○○○ Maysles Documentary Center `screening`
 `Film & Cinema`
@@ -235,6 +295,18 @@ Total events: 261
 `Art & Technology`
 > A live, public-access-style broadcast variety show staged at Wonderville's arcade by the FORT90 Broadcast System.
 [View event](https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-7-26)
+
+### Movement Research at the Judson Church – AoCC Night 🆕
+●●○○○ Movement Research `performance`
+`Contemporary Art`
+> An evening of work from Artists of Color Council members Maria Bauman, Anh Vo, and Maddie Hopfield, presented as part of Movement Research's ongoing p...
+[View event](https://movementresearch.org/events/1474/)
+
+### Exhibition Tour: The Lost World: The Art of Minnie Evans 🆕
+●●○○○ Whitney Museum of American Art — 14:00 | free `tour`
+`Contemporary Art`
+> Free guided tour of The Lost World: The Art of Minnie Evans exhibition.
+[View event](https://whitney.org/events/minnie-evans-tour)
 
 ---
 
@@ -290,6 +362,12 @@ Total events: 261
 > Japan Society's traditional year-end 'forget-the-year' party with izakaya food and drink and a visit to the Inokuma NYC Salon gallery exhibition.
 [View event](https://www.japansociety.org)
 
+### The Lecture in Planning Series (LiPS) Panel 🆕
+●●●○○ Columbia GSAPP — 13:30 `talk`
+`Architecture & Urbanism`
+> A panel discussion in Columbia GSAPP's Lecture in Planning Series, addressing current issues in urban planning.
+[View event](https://www.arch.columbia.edu/events/4380-the-lecture-in-planning-series-li-ps-panel)
+
 ### Our Gay Children: New York City Gay Liberation Marches, 1979-80 (Book Presentation & Signing) 🆕
 ●●○○○ Printed Matter `talk`
 `Contemporary art (general)`
@@ -329,6 +407,12 @@ Total events: 261
 > Player Unlocked music night featuring a DJ/performer set at Wonderville's Brooklyn arcade.
 [View event](https://www.wonderville.nyc/events/player-unlocked-presha-12-8-26)
 
+### Retail Design Institute's 55th International Design Competition 🆕
+●●○○○ Center for Architecture / AIA New York — 18:00–20:00 `talk`
+`Architecture & Urbanism`
+> AIANY Interiors Committee and the Retail Design Institute NY Chapter present New York retail design projects and the Store of the Year award.
+[View event](https://calendar.aiany.org/2026/12/08/retail-design-institutes-55th-international-design-competition/)
+
 ---
 
 ## Wednesday, December 9
@@ -343,6 +427,18 @@ Total events: 261
 ●●●●○ Anthology Film Archives — 18:30 `screening`
 `Film & Cinema` `Philosophy & Critical Theory`
 > Lynne Sachs's feature documentary selects seven business cards from over 600 collected over the years and reconnects with the lives behind them; Sachs...
+
+### Xiomara Torres & Yuri Juárez | Boleros & Afro-Latin Traditions | First Set 🆕
+●●●●○ Terraza 7 `music`
+`World Music & Global Traditions`
+> Xiomara Torres and Yuri Juárez perform boleros and Afro-Latin traditional repertoire at Terraza 7.
+[View event](https://www.terraza7.com/detalles-y-registro/xiomara-torres-yuri-juarez-boleros-afro-latin-traditions-first-set)
+
+### Xiomara Torres & Yuri Juárez | Boleros & Afro-Latin Traditions | Second Set 🆕
+●●●●○ Terraza 7 `music`
+`World Music & Global Traditions`
+> Second set of Xiomara Torres and Yuri Juárez's program of boleros and Afro-Latin traditional repertoire.
+[View event](https://www.terraza7.com/detalles-y-registro/xiomara-torres-yuri-juarez-boleros-afro-latin-traditions-second-set)
 
 ### Scientific Publishing at the Edge: Trust and Authority in the Age of AI and Open Access 🆕
 ●●●○○ New York Academy of Sciences | free for members `talk`
@@ -387,11 +483,23 @@ Total events: 261
 `Film & Cinema`
 > An exhibition reflecting on filmmaker Chihiro Ito's relationship to legendary avant-garde filmmaker Jonas Mekas, on view at Millennium Film Workshop t...
 
+### New Perspectives on Latinx Art 🆕
+●●●○○ Whitney Museum of American Art — 18:30–20:30 `talk`
+`Contemporary Art`
+> A talk/discussion program exploring new curatorial and artistic perspectives on Latinx art.
+[View event](https://whitney.org/events/new-perspectives-latinx-art)
+
 ### they are gutting a body of water, Taxidermists 🆕
 ●●●○○ Elsewhere — 19:00 | varies `music`
 `Sound & Music` `Climate & Environment`
 > A shoegaze/noise-rock double bill featuring they are gutting a body of water and Taxidermists.
 [View event](https://www.elsewhere.club/events/2002961522833)
+
+### Advance Base 🆕
+●●○○○ Public Records — 19:00 `music`
+`Sound & Music`
+> Lo-fi indie/ambient songwriter Advance Base (Owen Ashworth) performs in the Sound Room.
+[View event](https://link.dice.fm/tf6411700a54)
 
 ### Monthly Jazz Jam: Celebrating Jewish Composers of Christmas Music & Their Songs 🆕
 ●●○○○ Flushing Town Hall | varies `music`
@@ -430,6 +538,12 @@ Total events: 261
 `experimental_music` `art_tech` `experimental_animation`
 > Premieres from rising composers responding to Hildegard von Bingen illustrations, with dynamic animations and projections.
 [View event](https://nationalsawdust.org/event/hildegard-commission-concert-2026)
+
+### The Infinite Wager: Risk, Uncertainty, and the Philosophy of Predictive Tech 🆕
+●●●●● Index Space `talk`
+`Philosophy & Critical Theory` `Neuroscience, AI & Cognitive Science`
+> A talk on risk, uncertainty, and the philosophy of predictive technology, hosted by Emma Stamm at Index Greenpoint.
+[View event](https://www.index-space.org/programming/the-infinite-wager-risk-uncertainty-and-the-philosophy-of-predic-evt-Hj2F0nEHBrDrCOk?view=list)
 
 ### Gallery Tour: Goddesses in the Machine: Fashion... 🆕
 ●●●●○ Bard Graduate Center `tour`
@@ -533,6 +647,12 @@ Total events: 261
 `Sound & Music`
 > Free community event celebrating new live, audio-driven performances by artists in this year's Audio & Performance Lab.
 
+### The Friend's House Is Here (co-presented by ArteEast) 🆕
+●●●○○ Film Forum — 19:45 `screening`
+`Film & Cinema`
+> Second screening of the documentary, this one co-presented by ArteEast.
+[View event](https://filmforum.org/events/event/the-friends-house-is-here-december-10)
+
 ### Past, Present & Future XII: 2026-27 FF Fund Recipients Celebration 🆕
 ●●○○○ Franklin Furnace — 18:30–20:00 `other`
 `Contemporary Art`
@@ -566,6 +686,12 @@ Total events: 261
 `Sound & Music`
 > An evening electronic/DJ event at Wonderville's Brooklyn arcade (further details not listed on the venue's main page).
 [View event](https://www.wonderville.nyc/events/nostalgic-inference-12-10-26)
+
+### Sounding Body Series 🆕
+●●○○○ Movement Research `workshop`
+`Sound & Music` `Contemporary Art`
+> A multi-day workshop led by Peter Sciscioli exploring voice, sound, and somatic practice as integrated with movement technique.
+[View event](https://movementresearch.org/workshops/3060/)
 
 ---
 
@@ -612,6 +738,12 @@ Total events: 261
 > Triple Canopy's holiday party featuring a 'bootleg aurora borealis' installation by artist Louis Osmosis and DJ/live sets from Signal Route artists Ar...
 [View event](https://canopycanopycanopy.com)
 
+### Darmstadt at 80 Festival: International Contemporary Ensemble x Tri-Centric Ensemble Plays Anthony Braxton's Thunder Music // GBSR Duo Plays Stockhausen's Kontakte 🆕
+●●●●○ Roulette — 20:00 | $25 `music`
+`Sound & Music`
+> International Contemporary Ensemble joins Tri-Centric Ensemble for Anthony Braxton's Thunder Music, with GBSR Duo performing Stockhausen's electroacou...
+[View event](https://roulette.org/event/darmstadt-at-80-international-contemporary-ensemble-x-tri-centric-anthony-braxtons-thunder-music/)
+
 ### Bria Bacon + Annie Minghao Wang 🆕
 ●●●○○ Danspace Project `performance`
 `Contemporary Art`
@@ -644,6 +776,18 @@ Total events: 261
 ●●●○○ Barbès — 22:00 `music`
 `World Music & Global Traditions`
 > Clarinetist and klezmer composer Michael Winograd brings an all-star band with special guest Socalled.
+
+### Cocktails & Conversation: Justin Garrett Moore and Keri Butler 🆕
+●●●○○ Center for Architecture / AIA New York — 18:30–20:00 `talk`
+`Architecture & Urbanism`
+> Cocktails & Conversation pairs an architect with a critic or journalist for a public dialogue about design; this installment features urbanist Justin ...
+[View event](https://calendar.aiany.org/2026/12/11/cocktails-conversation-justin-garrett-moore-and-keri-butler/)
+
+### Sertab Erener 🆕
+●●●○○ DROM — 18:00 `music`
+`World Music & Global Traditions`
+> Turkish pop legend Sertab Erener brings her powerful voice and genre-blending hits to DROM for a single NYC date.
+[View event](https://dromnyc.com/event/sertab-erener/)
 
 ### White Columns Online #38: Clothes, not Fashion 🆕
 ●●○○○ White Columns | free `gallery`
@@ -781,6 +925,24 @@ Total events: 261
 > ITP students embody new personas and experiment with abstract storytelling and audiovisual performance in this end-of-semester showcase.
 [View event](https://tisch.nyu.edu/itp/events/fall-2026/alter-egos-fall-2026-audio-visual-showcase)
 
+### Monthly 2 Hr GameJam Club: Mario Builder 🆕
+●●●○○ Wonderville — 13:00–17:00 `workshop`
+`Games & Interactive`
+> Wonderville's monthly two-hour game jam club, this edition themed around Mario Builder/level-building.
+[View event](https://www.wonderville.nyc/events/monthly-2-hr-gamejam-club-12-12-26)
+
+### Caleb Wheeler Curtis & Jason Moran: "Incantation" Album Release Celebration 🆕
+●●○○○ National Sawdust — 19:30 `music`
+`Sound & Music`
+> Saxophonist Caleb Wheeler Curtis and MacArthur fellow pianist Jason Moran celebrate the release of their album Incantation, exploring musical ancestry...
+[View event](https://www.nationalsawdust.org/event/caleb-wheeler-curtis-jason-moran-incantation-album-release-celebration)
+
+### Consider the Source 🆕
+●●○○○ DROM — 19:00 `music`
+`Sound & Music`
+> Consider the Source brings their self-described 'sci-fi fusion' sound to DROM, blending progressive rock, heavy metal, and electrifying improvisation.
+[View event](https://dromnyc.com/event/consider-the-source-2/)
+
 ### Paper Cuts: Independent Publishing in the United States, 2000-2025 🆕
 ●●○○○ Center for Book Arts | free `gallery`
 `Contemporary Art (general)`
@@ -824,6 +986,18 @@ Total events: 261
 ●●○○○ Pioneer Works — 12:00–19:00 `festival`
 `Contemporary Art`
 > Triple Canopy tables at this year's Press Play art book fair with a new publication by Nile Harris and discounted titles from Gregg Bordowitz, Hua Hsu...
+
+### Smash Bash Vol. 29 🆕
+●●○○○ Wonderville — 21:00 `other`
+`Games & Interactive`
+> A Super Smash Bros. themed gaming tournament/party at Wonderville, 29th edition.
+[View event](https://www.wonderville.nyc/events/smash-bash-12-12-26)
+
+### Letterpress Collage 🆕
+●●○○○ Center for Book Arts — 10:00–16:00 | $420 + $25 materials fee `workshop`
+`Hackerspaces & Creative Tech`
+> Two-day letterpress collage workshop with Roni Gross, Dec 12-13, 2026.
+[View event](https://shop.centerforbookarts.org/products/26flp000i)
 
 ---
 
@@ -916,6 +1090,12 @@ Total events: 261
 > Independent videotape vendors table all day at Millennium Film Workshop for a VHS-focused holiday market.
 [View event](https://www.millenniumfilm.org/)
 
+### Building Interactive Apps 🆕
+●●○○○ Index Space `workshop`
+`Games & Interactive`
+> A hands-on workshop on building interactive apps, hosted by Jillian Leedy at Index Greenpoint.
+[View event](https://www.index-space.org/programming/building-interactive-apps-evt-giVMagQYTaNj7Ct?view=list)
+
 ---
 
 ## Monday, December 14
@@ -925,6 +1105,12 @@ Total events: 261
 `Sound & Music` `Hackerspaces & Creative Tech`
 > Performers play a series of newly invented instruments that reimagine the creation and performance of digital and analog music.
 [View event](https://tisch.nyu.edu/itp/events/fall-2026/new-interfaces-for-musical-expression--nime--fall-2026-show)
+
+### Maestro Román Díaz & La Rumba de los Lunes 🆕
+●●●●○ Terraza 7 `music`
+`World Music & Global Traditions`
+> Maestro Román Díaz leads La Rumba de los Lunes, a weekly gathering centered on traditional Afro-Cuban rumba.
+[View event](https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-2)
 
 ### Stewdiozero: Holiday on Ice 🆕
 ●●○○○ JACK `performance`
@@ -939,6 +1125,12 @@ Total events: 261
 ### Experiments Reading: Elephant Memory (Memoria de Elefante) 🆕
 ●●○○○ La MaMa `reading`
 `Contemporary Art`
+
+### unknown sound collective show 🆕
+●●○○○ Wonderville — 20:00–23:00 `music`
+`Sound & Music`
+> A live show presented by unknown sound collective at Wonderville.
+[View event](https://www.wonderville.nyc/events/unknown-sound-collective-show-12-14-26)
 
 ---
 
@@ -995,9 +1187,21 @@ Total events: 261
 `Language & Culture`
 > Authors Rebecca Blumenstein and Diana Kapp discuss the escape of four Afghan women to the US, with special guest Mursal Rahim, one of the women featur...
 
+### Toni Erdmann (Young Film Forum Archive Dive) 🆕
+●●○○○ Film Forum — 18:00 `screening`
+`Film & Cinema`
+> Young Film Forum's Archive Dive series presents a screening of Maren Ade's Toni Erdmann.
+[View event](https://filmforum.org/film/toni-erdmann-yff-archive-dive)
+
 ---
 
 ## Wednesday, December 16
+
+### National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan 🆕
+●●●●● National Sawdust — 19:30 `music`
+`World Music & Global Traditions`
+> An intimate Silkroad Ensemble showcase pairing Malian griot kora player Yacouba Sissoko with cellist Mike Block, and Celtic harpist Maeve Gilchrist wi...
+[View event](https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilchrist-and-seamus-egan)
 
 ### National Sawdust Presents: Silkroad Up-Close Featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan 🆕
 ●●●●○ National Sawdust `music`
@@ -1072,6 +1276,18 @@ Total events: 261
 `Film & Cinema` `Contemporary Art`
 > A film program presenting works from the 9th edition of the Lubumbashi Biennale, organized with international collaborators as part of e-flux's sympos...
 [View event](https://www.e-flux.com/events/6783409/fault-lines-films-from-the-9th-edition-of-the-lubumbashi-biennale/)
+
+### The Pedro Giraudo Quartet — Contemporary Tango | First Set 🆕
+●●●○○ Terraza 7 `music`
+`World Music & Global Traditions`
+> The Pedro Giraudo Quartet performs contemporary tango compositions rooted in the Argentine tradition.
+[View event](https://www.terraza7.com/detalles-y-registro/the-pedro-giraudo-quartet-contemporary-tango-first-set-10)
+
+### The Pedro Giraudo Quartet — Contemporary Tango | Second Set 🆕
+●●●○○ Terraza 7 `music`
+`World Music & Global Traditions`
+> Second set of The Pedro Giraudo Quartet's contemporary tango program rooted in the Argentine tradition.
+[View event](https://www.terraza7.com/detalles-y-registro/the-pedro-giraudo-quartet-contemporary-tango-second-set-10)
 
 ### Writing Club at Home with Zoe Imani Sharpe: On Cuts 🆕
 ●●○○○ Wendy's Subway — 19:00–20:30 | varies `workshop`
@@ -1151,6 +1367,12 @@ Total events: 261
 > A double bill of documentary shorts, Mill-In and I Love Boosters, pairing labor-organizing history with stories of consumer resistance and shoplifting...
 [View event](https://www.maysles.org/calendar/shoplifting-the-revolution-mill-in-boosters)
 
+### YATTA: Iron + Palm Wine: Koneh Pelawoe 🆕
+●●●○○ Recess `gallery`
+`World Music & Global Traditions` `Contemporary Art`
+> Exhibition by artist YATTA exploring Liberian iron and palm-wine traditions, on view at Recess through December 18.
+[View event](https://www.recessart.org/projects/613-iron-palm-wine-koneh-pelawoe)
+
 ### AACM NYC: Celebrating 61 Years of Creative Music with Thurman Barker, The Rhythm Method, Noah Barker, and David Virelles 🆕
 ●●●○○ Roulette — 20:00 | $35 `music`
 `Sound & Music`
@@ -1173,6 +1395,18 @@ Total events: 261
 ●●○○○ Wave Farm — 19:00–21:00 `performance`
 `Sound & Music`
 > Holiday party at the Wave Farm Catskill studio with a live DJ set from SVB, live broadcast, and the experimental radio community.
+
+### Black Wander: A Reading with Camille T. Dungy, Marilyn Nelson, & Patricia Spears Jones 🆕
+●●○○○ Recess — 18:00–21:00 `reading`
+`Climate & Environment`
+> A poetry reading at Recess featuring Camille T. Dungy, Marilyn Nelson, and Patricia Spears Jones.
+[View event](https://www.recessart.org/events/649-black-wander-a-reading-with-camille-t-dungy-marilyn-nelson-patricia-spears-jones)
+
+### Accident 🆕
+●●○○○ Film Forum `screening`
+`Film & Cinema`
+> Theatrical run opens for Joseph Losey's Accident.
+[View event](https://filmforum.org/film/accident-2026)
 
 ---
 
@@ -1236,6 +1470,12 @@ Total events: 261
 `Film & Cinema`
 > Second post-screening Q&A session with director Marine Atlan on her feature debut La Gradiva.
 
+### The Janiken Dansen Show, Starring Clayworman, Erin Markey, and More 🆕
+●●●○○ Participant Inc — 19:00 `performance`
+`Contemporary Art`
+> A night of performance hosted by Janiken Dansen featuring Clayworman (Claywoman), Erin Markey, and additional guests.
+[View event](https://participantinc.org/seasons/season-25/the-janiken-dansen-show-with-special-guestclaywoman)
+
 ### A Closing Event & Holiday Party! 🆕
 ●●●○○ White Columns — 16:00 `talk`
 `Contemporary Art`
@@ -1271,6 +1511,12 @@ Total events: 261
 `World Music & Global Traditions`
 > A Noche Buena-themed reggaetón and perreo dance party.
 [View event](https://www.elsewhere.club/events/2004433123430)
+
+### LPR Presents: Son Lux & Friends 🆕
+●●○○○ Elsewhere — 19:00 `music`
+`Sound & Music`
+> Experimental art-rock/electronic act Son Lux, known for genre-blending film scoring work, performs with friends at The Hall.
+[View event](https://www.elsewhere.club/events/2006005649899)
 
 ---
 
@@ -1329,11 +1575,43 @@ Total events: 261
 `Sound & Music` `Contemporary Art`
 > Interdisciplinary artist Pohan discusses her multi-channel surround sound installation retelling Euripides' Medea.
 
+### The Janiken Dansen Show, Starring Clayworman, Erin Markey, and More 🆕
+●●●○○ Participant Inc — 19:00 `performance`
+`Contemporary Art`
+> A night of performance hosted by Janiken Dansen featuring Clayworman (Claywoman), Erin Markey, and additional guests.
+[View event](https://participantinc.org/seasons/season-25/the-janiken-dansen-show-with-special-guestclaywoman)
+
 ### Rest in Pace: Winter Solstice 🆕
 ●●○○○ Green-Wood Cemetery — 15:00–16:30 `walk`
 `Climate & Environment`
 > A leisurely winter-solstice walking tour through Green-Wood Cemetery's scenic paths with the Rest in Pace walking group, marking the shortest day of t...
 [View event](https://www.green-wood.com/event/rest-in-pace-winter-solstice/)
+
+---
+
+## Monday, December 21
+
+### Phill Niblock Winter Solstice 2026: 6 Hours of Music and Film 🆕
+●●●●● Roulette — 18:00 | $25 `music`
+`Sound & Music` `Experimental Animation & Moving Image` `Contemporary Art`
+> The 16th annual installment of Phill Niblock's meditative winter solstice installation, pairing numerous video projections with his iconic, permeating...
+[View event](https://roulette.org/event/phill-niblock-winter-solstice-2026/)
+
+### Poetry Meets Performance; Five-Session Workshop with Maya Martinez 🆕
+●●○○○ The Poetry Project — 19:00–21:00 | $200 `workshop`
+`Contemporary Art`
+> Five-session workshop (Nov 23-Dec 21, 2026) pairing poetry and performance practice, led by Maya Martinez; final session Dec 21.
+[View event](https://www.poetryproject.org/events/poetry-meets-performance-five-session-workshop-with-maya-martinez)
+
+---
+
+## Friday, December 25
+
+### Trouble in Paradise (35mm) 🆕
+●●○○○ Film Forum `screening`
+`Film & Cinema`
+> Theatrical run opens for Ernst Lubitsch's Trouble in Paradise, presented in 35mm.
+[View event](https://filmforum.org/film/trouble-in-paradise)
 
 ---
 
@@ -1379,6 +1657,27 @@ Total events: 261
 `World Music & Global Traditions`
 > A free music series returning for a second season, focusing on African diasporic artists and styles in a listening, mingling, and dancing space.
 [View event](https://www.bam.org/bfm)
+
+### The 53rd Annual New Year's Day Marathon 🆕
+●●○○○ The Poetry Project — 13:00 | $30 `festival`
+> The Poetry Project's annual New Year's Day Marathon reading, running from afternoon into midnight and featuring a wide range of poets and performers.
+[View event](https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon)
+
+### Un Flic 🆕
+●●○○○ Film Forum `screening`
+`Film & Cinema`
+> Theatrical run opens for Jean-Pierre Melville's Un Flic.
+[View event](https://filmforum.org/film/un-flic)
+
+---
+
+## Saturday, January 2
+
+### DREAM ROOM: Sound Meditation with Samer Ghadry 🆕
+●●○○○ Public Records — 19:00 `other`
+`Sound & Music`
+> Guided sound meditation session led by Samer Ghadry in the Sound Room.
+[View event](https://link.dice.fm/m7baf70b6bfa)
 
 ---
 
@@ -1449,6 +1748,12 @@ Total events: 261
 > An exhibition by LaJuné McMillian, whose work uses motion-capture and new media to build Black movement archives. Runs October 29, 2026 through Januar...
 [View event](https://www.bitforms.art/exhibition/to-see-for-oneself)
 
+### Hellotones "El Hijo de Pueblayork" 🆕
+●●○○○ Elsewhere — 22:30 `music`
+`World Music & Global Traditions`
+> NYC-based cumbia/Latin-fusion band Hellotones plays a club set at the full venue.
+[View event](https://www.elsewhere.club/events/2004611326440)
+
 ---
 
 ## Sunday, January 10
@@ -1474,9 +1779,21 @@ Total events: 261
 > A season preview celebrating the launch of PROTOTYPE 2027, featuring intimate performances and conversations with composers, performers, and creative ...
 [View event](https://www.nationalsawdust.org/event/inside-prototype-2027--a-conversation-with-operawire)
 
+### Collective Radiance: Damon Locks Black Monument Ensemble / Jimetta Rose Presents MettaSun / Victor Campbell / Aja Monet (Winter Jazzfest) 🆕
+●●○○○ Roulette — 18:30 | $45-50 `music`
+`Sound & Music`
+> A Winter Jazzfest showcase built around the theme of collective radiance, bringing together Damon Locks' Black Monument Ensemble, Jimetta Rose's Metta...
+[View event](https://roulette.org/event/collective-radiance-damon-locks-black-monument-ensemble-jimetta-rose-presents-mettasun-victor-campell-aja-monet/)
+
 ---
 
 ## Wednesday, January 13
+
+### National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Kaoru Watanabe and Layale Chaker 🆕
+●●●●● National Sawdust — 19:30 `music`
+`World Music & Global Traditions`
+> A Silkroad Ensemble showcase featuring Japanese taiko/shakuhachi artist Kaoru Watanabe and Lebanese violinist-composer Layale Chaker in an intimate se...
+[View event](https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-kaoru-watanabe-and-layale-chaker)
 
 ### Under the Radar: Symara Sarai: Angelic Architectures 🆕
 ●●●●○ Abrons Arts Center `performance`
@@ -1495,6 +1812,12 @@ Total events: 261
 `Contemporary Art` `Philosophy & Critical Theory`
 > Writer and critic Teju Cole delivers the AICA-USA Kippy Stroud Distinguished Critic Lecture, presented by the Vera List Center for Art and Politics.
 [View event](https://veralistcenter.org/events/teju-cole-aica-usa-kippy-stroud-distinguished-critic-lecture)
+
+### William Parker's 75th Birthday Celebration: William Parker, Hamid Drake, Shabaka / Wadada Leo Smith & Sylvie Courvoisier / Black Cherry & Shamanic Principle (Winter Jazzfest) 🆕
+●●●○○ Roulette — 20:00 | $55 `music`
+`Sound & Music`
+> Free-jazz bassist William Parker kicks off his Winter Jazzfest 75th-birthday celebration in trio with drummer Hamid Drake and saxophonist Shabaka, alo...
+[View event](https://roulette.org/event/william-parkers-75th-birthday-celebration/)
 
 ---
 
@@ -1535,6 +1858,22 @@ Total events: 261
 > A surreal, myth-inflected solo performance in which a British tourist's picnic is hijacked by the Greek god Pan and other beings, part of The Exponent...
 [View event](https://www.bricktheater.com/event/the-exponential-festival-tongues-in-the-garden/2027-01-14/)
 
+### Sarah K Finn: The Right Thing to Be Doing 🆕
+●●○○○ JACK `performance`
+`Contemporary Art`
+> A performance by Sarah K Finn running January 14-17 at JACK, an interdisciplinary experimental performance venue in Brooklyn. Title reconstructed from...
+[View event](https://www.jackny.org/sarahkfinn-therightthingtobedoing)
+
+---
+
+## Friday, January 15
+
+### Mary Prescott: Ancestral Table (Night 1) 🆕
+●●●●○ Roulette — 20:00 | $85 `performance`
+`Contemporary Art`
+> Interdisciplinary artist Mary Prescott presents Ancestral Table, a five-course communal meal interwoven with live performance examining relationships ...
+[View event](https://roulette.org/event/mary-prescott-ancestral-table/)
+
 ---
 
 ## Saturday, January 16
@@ -1544,6 +1883,18 @@ Total events: 261
 `World music & global traditions`
 > Secret Planet's annual NYC showcase highlighting emerging international music acts and cross-cultural sounds, hosted at DROM.
 [View event](https://dromnyc.com/event/secret-planet/)
+
+### Mary Prescott: Ancestral Table (Night 2) 🆕
+●●●●○ Roulette — 20:00 | $85 `performance`
+`Contemporary Art`
+> Interdisciplinary artist Mary Prescott presents Ancestral Table, a five-course communal meal interwoven with live performance examining relationships ...
+[View event](https://roulette.org/event/mary-prescott-ancestral-table-2/)
+
+### Gili Yalo 🆕
+●●○○○ Public Records — 19:00 `music`
+`World Music & Global Traditions`
+> Ethiopian-Israeli singer Gili Yalo blends traditional Ethiopian music with soul and funk.
+[View event](https://link.dice.fm/Uc8560ff250d)
 
 ---
 
