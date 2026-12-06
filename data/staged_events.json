@@ -6161,5 +6161,596 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-02T08:25:02.037Z"
+  },
+  {
+    "id": "columbia-science-society-2026-12-07-equal-opportunity-interpreter-co-designi",
+    "title": "Equal Opportunity Interpreter: Co-Designing Community-Centered AI for Environmental Science Communication",
+    "venue_id": "columbia-science-society",
+    "venue_name": "Columbia Center for Science and Society",
+    "date": "2026-12-07",
+    "time_start": "12:00",
+    "time_end": "13:00",
+    "description": "Talk on a three-year project building an AI-assisted framework to make environmental health data accessible and understandable.",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [
+      "science-communication"
+    ],
+    "matched_categories": [
+      "Art & Technology",
+      "Climate & Environment",
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.022Z"
+  },
+  {
+    "id": "columbia-science-society-2026-12-11-nature-race-and-indigeneity-in-the-us",
+    "title": "Nature, Race, and Indigeneity in the US",
+    "venue_id": "columbia-science-society",
+    "venue_name": "Columbia Center for Science and Society",
+    "date": "2026-12-11",
+    "time_start": "09:15",
+    "time_end": "15:40",
+    "description": "Daylong symposium exploring the connection between nature, race, and Indigeneity in American history from the colonial period to today.",
+    "format": "conference",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Science & Technology Studies / History of Science",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.022Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-13-eyeworks-experimental-animation-screenin",
+    "title": "Eyeworks Experimental Animation Screening Series",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-13",
+    "description": "Annual festival of experimental animation spotlighting individual artists working in avant-garde and underground animation traditions; 2026 NYC guest is Chris Sullivan.",
+    "format": "screening",
+    "interest_score": 5,
+    "tags": [
+      "animation",
+      "experimental-animation"
+    ],
+    "matched_categories": [
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.046Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-08-precipice-abigail-child-in-person-",
+    "title": "PRECIPICE (Abigail Child in person)",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-08",
+    "time_start": "20:45",
+    "description": "Abigail Child's new documentary on a working-class Nova Scotia shore community confronting climate change and coastal development; filmmaker in person.",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "climate-change",
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.045Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-09-every-contact-leaves-a-trace-lynne-sachs",
+    "title": "EVERY CONTACT LEAVES A TRACE (Lynne Sachs in person)",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-09",
+    "time_start": "18:30",
+    "description": "Lynne Sachs's feature documentary selects seven business cards from over 600 collected over the years and reconnects with the lives behind them; Sachs appears in person in conversation with guests.",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.045Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-08-cinexp-rimentaux-a-meeting-with-abigail-",
+    "title": "CINEXPÉRIMENTAUX: A Meeting with Abigail Child",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-08",
+    "time_start": "18:30",
+    "description": "Documentary portrait of experimental filmmaker Abigail Child, part of a series on figures furthering experimental cinema.",
+    "format": "screening",
+    "interest_score": 3.4,
+    "tags": [
+      "experimental-film",
+      "documentary",
+      "experimental-cinema"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.046Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-10-for-johanne-for-jojolo-black-women-cinem",
+    "title": "For Johanne, For Jojolo: Black Women, Cinema, and Self-Invention",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-10",
+    "description": "Two-evening series guest-programmed by Yasmina Price pairing the newly restored JOJOLO with features and shorts by or featuring Black women filmmakers, tracing a genealogy from Third Cinema to the L.A. Rebellion.",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.046Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-12-lives-of-eminent-sorcerers-the-magician-",
+    "title": "Lives of Eminent Sorcerers: The Magician's Cinema",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-12",
+    "description": "Film series assembled by Ed Halter to celebrate his debut fantasy novel, surveying cinematic depictions of magicians from Kenneth Anger and Derek Jarman to Méliès.",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Worldbuilding & Speculative Design"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.046Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-13-in-camera-effects-with-oscar-hudson",
+    "title": "In-Camera Effects with Oscar Hudson",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-13",
+    "time_start": "13:00",
+    "description": "Director Oscar Hudson and cinematographer Christopher Ripley discuss their in-camera practical-effects process ahead of Hudson's debut feature.",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.055Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-06-pinball-with-director-naveen-chaubal-and",
+    "title": "Pinball (with director Naveen Chaubal and producer Bryn Silverman in person)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-06",
+    "time_start": "15:00",
+    "description": "Coming-of-age documentary portrait of Yosef, a displaced Iraqi refugee turned Louisville athlete; director and producer in person.",
+    "format": "screening",
+    "interest_score": 2.1,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.055Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-06-the-man-who-shot-liberty-valance-35mm-wi",
+    "title": "The Man Who Shot Liberty Valance (35mm, with Matías Piñeiro in person + book signing)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-06",
+    "time_start": "16:00",
+    "description": "35mm screening of John Ford's late western, preceded by a book signing and introduced in person by filmmaker Matías Piñeiro.",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.056Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-12-mii-greet-nintendo-3ds-social",
+    "title": "Mii&Greet Nintendo 3DS Social",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-12",
+    "time_start": "14:00",
+    "description": "Social meetup for Nintendo 3DS fans with local game tournaments and an onsite console repair team.",
+    "price": "free",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.056Z"
+  },
+  {
+    "id": "asia-society-2027-01-03-film-screening-satan-s-slaves-featuring-",
+    "title": "Film Screening: Satan's Slaves, Featuring Joko Anwar",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-03",
+    "time_start": "18:30",
+    "time_end": "21:00",
+    "description": "Screening of Indonesian horror maestro Joko Anwar's acclaimed remake Satan's Slaves, followed by a Q&A with the director.",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "horror",
+      "indonesian"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.066Z"
+  },
+  {
+    "id": "asia-society-2026-12-06-hanging-by-a-wire-screening-and-q-a-",
+    "title": "Hanging By a Wire (screening and Q&A)",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2026-12-06",
+    "time_start": "18:30",
+    "time_end": "20:30",
+    "description": "Screening of Pakistan's 2027 Oscar entry, a documentary about a daring cable car rescue, followed by a Q&A with director Mohammed Ali Naqvi and producer Bilal Sami.",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.064Z"
+  },
+  {
+    "id": "asia-society-2026-12-15-meet-the-authors-the-last-free-women",
+    "title": "Meet the Authors: The Last Free Women",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2026-12-15",
+    "time_start": "18:30",
+    "time_end": "19:30",
+    "description": "Authors Rebecca Blumenstein and Diana Kapp discuss the escape of four Afghan women to the US, with special guest Mursal Rahim, one of the women featured in the book.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.066Z"
+  },
+  {
+    "id": "world-music-institute-2026-12-15-wmi-plus-at-home-chaia-with-arshia-fatim",
+    "title": "WMI Plus at Home: Chaia with Arshia Fatima Haq",
+    "venue_id": "world-music-institute",
+    "venue_name": "World Music Institute",
+    "date": "2026-12-15",
+    "time_start": "18:00",
+    "description": "Free virtual session of conversation and music with electronic Yiddish music pioneer Chaia and Discostan founder Arshia Fatima Haq.",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.083Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2026-12-11-film-comment-live-best-of-2026",
+    "title": "Film Comment Live: Best of 2026",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2026-12-11",
+    "time_start": "19:00",
+    "description": "Live countdown and discussion of Film Comment's annual year-end critics' poll with editors Devika Girish, Clinton Krute, Michael Koresky, and Alison Willmore.",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.132Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2026-12-17-la-gradiva-nyff64-selection-with-marine-",
+    "title": "La Gradiva (NYFF64 selection, with Marine Atlan in person)",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2026-12-17",
+    "time_start": "18:30",
+    "description": "NY premiere engagement of Marine Atlan's acclaimed feature debut about French teenagers on a school trip to Naples, with the director in person for Q&As over opening weekend.",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.132Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-12-press-play-art-book-fair",
+    "title": "Press Play Art Book Fair",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-12",
+    "time_start": "12:00",
+    "time_end": "19:00",
+    "description": "Triple Canopy tables at this year's Press Play art book fair with a new publication by Nile Harris and discounted titles from Gregg Bordowitz, Hua Hsu, and others.",
+    "format": "festival",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.144Z"
+  },
+  {
+    "id": "barbes-2026-12-11-peni-candra-rini-w-andy-mcgraw-and-shahz",
+    "title": "Peni Candra Rini w/ Andy McGraw and Shahzad Ismaily",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-11",
+    "time_start": "20:00",
+    "description": "Extraordinary Indonesian singer and Kronos Quartet collaborator Peni Candra Rini mixes traditional music with new experiments alongside gamelan scholar Andy McGraw and Shahzad Ismaily.",
+    "format": "music",
+    "interest_score": 5,
+    "tags": [
+      "indonesian",
+      "gamelan",
+      "traditional-music"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.158Z"
+  },
+  {
+    "id": "barbes-2026-12-10-red-baraat",
+    "title": "Red Baraat",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-10",
+    "time_start": "22:00",
+    "description": "The group merges hard-driving North Indian bhangra with hip-hop, jazz, and punk energy.",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.158Z"
+  },
+  {
+    "id": "barbes-2026-12-12-living-language",
+    "title": "Living Language",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-12",
+    "time_start": "22:00",
+    "description": "Nikhil P. Yerawadekar's soulful homage to Fela Kuti's Afrobeat.",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "afrobeat"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.158Z"
+  },
+  {
+    "id": "barbes-2026-12-06-stephane-wrembel-django-l-impressioniste",
+    "title": "Stephane Wrembel: Django l'Impressioniste",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-06",
+    "time_start": "18:00",
+    "description": "Gypsy jazz guitarist Stephane Wrembel performs Django Reinhardt's solo improvisations as classical music, treating them in the spirit of French impressionist composers.",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.157Z"
+  },
+  {
+    "id": "barbes-2026-12-07-musics",
+    "title": "MUSICS",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-07",
+    "time_start": "19:00",
+    "description": "Meditative musings with Georgian brothers Ilusha and Gocha Tsinadze on guitars, with Chris Tordini on bass and Jason Nazary on drums.",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.157Z"
+  },
+  {
+    "id": "barbes-2026-12-07-tropical-vortex-presents-elvira-y-la-tri",
+    "title": "Tropical Vortex presents Elvira y La Trietnia",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-07",
+    "time_start": "21:00",
+    "description": "Modern Colombian folklore with resident DJs Adrian is Hungry and Sonido Chichadelico.",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.157Z"
+  },
+  {
+    "id": "barbes-2026-12-09-brooklyn-maqam-presents-kelepo-ri",
+    "title": "Brooklyn Maqam presents: Kelepoúri",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-09",
+    "time_start": "19:00",
+    "description": "Andy Statman on clarinet and mandolin leads a trio exploring maqam and klezmer-adjacent traditional forms.",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "klezmer",
+      "maqam"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.158Z"
+  },
+  {
+    "id": "barbes-2026-12-09-mamady-kouyate-s-mandingo-ambassadors",
+    "title": "Mamady Kouyate's Mandingo Ambassadors",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-09",
+    "time_start": "22:00",
+    "description": "Guinean guitarist and bandleader Mamady Kouyate plays Guinea's 70s funk sound from the legendary Syliphone label.",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.158Z"
+  },
+  {
+    "id": "barbes-2026-12-11-michael-winograd-the-honorable-mentshn-w",
+    "title": "Michael Winograd & the Honorable Mentshn w/ Socalled",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-11",
+    "time_start": "22:00",
+    "description": "Clarinetist and klezmer composer Michael Winograd brings an all-star band with special guest Socalled.",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "klezmer"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.158Z"
+  },
+  {
+    "id": "union-docs-2027-01-22-re-enactment-finding-possibility-in-reco",
+    "title": "Re/enactment: Finding Possibility in Recollection",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2027-01-22",
+    "description": "Three-day workshop led by Anocha Suwichakornpong with Zoe Beloff and Robert Greene exploring reenactment as filmic technique and critical strategy in nonfiction cinema.",
+    "format": "workshop",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.168Z"
+  },
+  {
+    "id": "union-docs-2026-12-10-first-things-first-with-the-2026-apl-coh",
+    "title": "First Things First With the 2026 APL Cohort",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2026-12-10",
+    "description": "Free community event celebrating new live, audio-driven performances by artists in this year's Audio & Performance Lab.",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-06T08:14:03.167Z"
   }
 ]
