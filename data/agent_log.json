@@ -1,186 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "white-columns",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:30:11.720Z",
-    "completed_at": "2026-11-11T08:30:11.720Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "participant-inc",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:30:11.729Z",
-    "completed_at": "2026-11-11T08:30:11.729Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "whitney",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:11.093Z",
-    "completed_at": "2026-11-11T08:31:11.093Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "elsewhere",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:11.112Z",
-    "completed_at": "2026-11-11T08:31:11.112Z",
-    "events_found": 6,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "morus",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:11.132Z",
-    "completed_at": "2026-11-11T08:31:11.132Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "the-brick",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:11.148Z",
-    "completed_at": "2026-11-11T08:31:11.148Z",
-    "events_found": 4,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "recess-art",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:21.558Z",
-    "completed_at": "2026-11-11T08:31:21.558Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "amant",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:21.572Z",
-    "completed_at": "2026-11-11T08:31:21.572Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "la-mama",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:21.590Z",
-    "completed_at": "2026-11-11T08:31:21.590Z",
-    "events_found": 4,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "index-space",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:21.602Z",
-    "completed_at": "2026-11-11T08:31:21.602Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "movement-research",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:21.612Z",
-    "completed_at": "2026-11-11T08:31:21.612Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "danspace-project",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:21.623Z",
-    "completed_at": "2026-11-11T08:31:21.623Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "jack-arts",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:21.634Z",
-    "completed_at": "2026-11-11T08:31:21.634Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "green-wood",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:31.363Z",
-    "completed_at": "2026-11-11T08:31:31.363Z",
-    "events_found": 5,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "drom",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:31.378Z",
-    "completed_at": "2026-11-11T08:31:31.378Z",
-    "events_found": 3,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "flushing-town-hall",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:31.385Z",
-    "completed_at": "2026-11-11T08:31:31.385Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "terraza-7",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:31.403Z",
-    "completed_at": "2026-11-11T08:31:31.403Z",
-    "events_found": 7,
-    "events_new": 6,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "film-forum",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-11T08:31:31.419Z",
-    "completed_at": "2026-11-11T08:31:31.419Z",
-    "events_found": 8,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "columbia-gsapp",
     "scrape_tier_used": 3,
     "started_at": "2026-11-11T08:31:31.433Z",
@@ -4998,6 +4818,186 @@
     "completed_at": "2026-12-06T08:21:22.090Z",
     "events_found": 12,
     "events_new": 5,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "white-columns",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.309Z",
+    "completed_at": "2026-12-06T08:28:42.309Z",
+    "events_found": 5,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "participant-inc",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.322Z",
+    "completed_at": "2026-12-06T08:28:42.322Z",
+    "events_found": 2,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "recess-art",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.337Z",
+    "completed_at": "2026-12-06T08:28:42.337Z",
+    "events_found": 3,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "amant",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.344Z",
+    "completed_at": "2026-12-06T08:28:42.344Z",
+    "events_found": 4,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "la-mama",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.351Z",
+    "completed_at": "2026-12-06T08:28:42.351Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "index-space",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.363Z",
+    "completed_at": "2026-12-06T08:28:42.363Z",
+    "events_found": 4,
+    "events_new": 3,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "movement-research",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.818Z",
+    "completed_at": "2026-12-06T08:28:42.818Z",
+    "events_found": 2,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "danspace-project",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.829Z",
+    "completed_at": "2026-12-06T08:28:42.829Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "jack-arts",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.840Z",
+    "completed_at": "2026-12-06T08:28:42.840Z",
+    "events_found": 3,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "green-wood",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.849Z",
+    "completed_at": "2026-12-06T08:28:42.849Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "drom",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.859Z",
+    "completed_at": "2026-12-06T08:28:42.859Z",
+    "events_found": 4,
+    "events_new": 3,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "terraza-7",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:42.874Z",
+    "completed_at": "2026-12-06T08:28:42.874Z",
+    "events_found": 10,
+    "events_new": 5,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "film-forum",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:43.337Z",
+    "completed_at": "2026-12-06T08:28:43.337Z",
+    "events_found": 11,
+    "events_new": 7,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "columbia-gsapp",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:43.348Z",
+    "completed_at": "2026-12-06T08:28:43.348Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "whitney",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:43.358Z",
+    "completed_at": "2026-12-06T08:28:43.358Z",
+    "events_found": 6,
+    "events_new": 6,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "morus",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:43.369Z",
+    "completed_at": "2026-12-06T08:28:43.369Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "elsewhere",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:43.382Z",
+    "completed_at": "2026-12-06T08:28:43.382Z",
+    "events_found": 8,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "the-brick",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-06T08:28:43.829Z",
+    "completed_at": "2026-12-06T08:28:43.829Z",
+    "events_found": 7,
+    "events_new": 1,
     "status": "completed"
   }
 ]
