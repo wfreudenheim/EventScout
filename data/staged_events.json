@@ -7355,5 +7355,344 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-09T08:19:41.008Z"
+  },
+  {
+    "id": "wonderville-2026-12-17-wordhack-feat-blake-andrews-cecilia-d-an",
+    "title": "WordHack feat. Blake Andrews, Cecilia D'Anastasio and The Open Projector",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-17",
+    "time_start": "19:00",
+    "time_end": "22:00",
+    "description": "WordHack is a recurring NYC series at the intersection of code, text, and art; this installment features journalist/writer Cecilia D'Anastasio, Blake Andrews, and The Open Projector.",
+    "url": "https://www.wonderville.nyc/events/wordhack-12-17-26",
+    "format": "talk",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology",
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:57.662Z"
+  },
+  {
+    "id": "wonderville-2026-12-14-the-fort90-broadcast-system-presents-for",
+    "title": "the FORT90 BROADCAST SYSTEM presents: FORT90 TV",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-14",
+    "time_start": "20:00",
+    "description": "Live broadcast-style media/performance event at Wonderville from the FORT90 Broadcast System collective, blending live-TV format with in-person presentation.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-14-26",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology",
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:57.662Z"
+  },
+  {
+    "id": "wonderville-2026-12-15-wonderville-s-last-tuesday-of-the-month-",
+    "title": "Wonderville's Last Tuesday of the month PLAYTEST",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-15",
+    "time_start": "19:00",
+    "time_end": "22:00",
+    "description": "Monthly drop-in playtesting night at Wonderville where local game developers bring works-in-progress for public play and feedback.",
+    "url": "https://www.wonderville.nyc/events/playtest-12-15-26",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:57.662Z"
+  },
+  {
+    "id": "wonderville-2026-12-13-moderate-rock-fight-music-still-teddy-mo",
+    "title": "Moderate Rock / Fight Music / still.teddy / Monk Mode",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-13",
+    "time_start": "14:30",
+    "time_end": "17:30",
+    "description": "Afternoon multi-act live music show at Wonderville featuring Moderate Rock, Fight Music, still.teddy, and Monk Mode.",
+    "url": "https://www.wonderville.nyc/events/moderate-rock-/-fight-music-/-stillteddy-/-monk-mode-12-13-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:57.662Z"
+  },
+  {
+    "id": "wonderville-2026-12-19-yule-log-",
+    "title": "Yule.log()",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-19",
+    "time_start": "19:00",
+    "description": "Holiday-themed creative-tech/hacker night at Wonderville, playing on the \"Yule log\" broadcast tradition with a code-punning event name.",
+    "url": "https://www.wonderville.nyc/events/yulelog-12-19-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:57.662Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-09-courtyard-commission-precious-okoyomon-a",
+    "title": "Courtyard Commission: Precious Okoyomon — Among the Flowers I Learned to Love: A Garden of Decreation",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-09",
+    "description": "Artist and poet Precious Okoyomon transforms the MoMA PS1 courtyard into a living forest of plants, interactive sculpture, and sound, bringing together native and invasive species, cultivated and wild growth, in an ever-growing woodland installation. On view through 2028.",
+    "url": "https://www.momaps1.org/en/programs/747-courtyard-commission-precious-okoyomon",
+    "format": "gallery",
+    "interest_score": 4,
+    "tags": [
+      "sculpture",
+      "installation"
+    ],
+    "matched_categories": [
+      "Climate & Environment",
+      "Contemporary Art",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.100Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-09-homeroom-artists-against-the-bomb",
+    "title": "Homeroom: Artists Against the Bomb",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-09",
+    "description": "An international artistic campaign supporting the abolition of nuclear weapons, spanning posters, design, film, photography, literature, music, sculpture, and ephemera in support of the Treaty on the Prohibition of Nuclear Weapons. On view through Feb 8, 2027.",
+    "url": "https://www.momaps1.org/en/programs/838-homeroom-artists-against-the-bomb",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [
+      "sculpture",
+      "photography"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.101Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-09-teresa-margolles-en-el-lugar-de-los-hech",
+    "title": "Teresa Margolles: En el Lugar de los Hechos (At the Scene)",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-09",
+    "description": "Trained as a forensic pathologist and photographer, Margolles presents work examining transnational violence with attention to the US-Mexico border, tracing disappearances and political displacement through site-responsive interventions. On view through Feb 8, 2027.",
+    "url": "https://www.momaps1.org/en/programs/760-teresa-margolles",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.101Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-09-school-nite",
+    "title": "School Nite",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-09",
+    "description": "MoMA PS1's after-hours music series amplifying the next generation of sound — rising digital, internet-based, and underground acts take over the former schoolhouse with live performances across genres and disciplines. Running through Apr 15, 2027.",
+    "url": "https://www.momaps1.org/en/programs/889-school-nite",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.103Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-09-hard-art",
+    "title": "Hard Art",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-09",
+    "description": "An exhibition examining the legacy of abstract painting by Black artists in the US from 1969 to today, juxtaposing historical painters with recent conceptually driven practice across sculpture, video, sound, and painting. On view through Mar 15, 2027.",
+    "url": "https://www.momaps1.org/en/programs/744-hard-art",
+    "format": "gallery",
+    "interest_score": 2.5,
+    "tags": [
+      "sculpture",
+      "painting"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.103Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-09-masao-gozu-windows-and-bars",
+    "title": "Masao Gozu: Windows and Bars",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-09",
+    "description": "The first US museum exhibition of Masao Gozu's photography, featuring his Windows and Harry's Bar series documenting NYC tenement windows from the 1970s to today. On view through Mar 15, 2027.",
+    "url": "https://www.momaps1.org/en/programs/799-masao-gozu-windows-and-bars",
+    "format": "gallery",
+    "interest_score": 2.5,
+    "tags": [
+      "museum-exhibition",
+      "photography"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.103Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-09-modern-spotlight-fred-wilson",
+    "title": "Modern Spotlight: Fred Wilson",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-09",
+    "description": "Fred Wilson's sculpture To Die Upon A Kiss (2011), created with Murano glassblowers using black glass chandeliers titled after lines from Othello's closing monologue. On view through Sep 6, 2027.",
+    "url": "https://www.momaps1.org/en/programs/884-modern-spotlight-fred-wilson",
+    "format": "gallery",
+    "interest_score": 2.2,
+    "tags": [
+      "sculpture"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.103Z"
+  },
+  {
+    "id": "national-sawdust-2026-12-13-creatine-price-presents-the-drag-messiah",
+    "title": "Creatine Price Presents The Drag Messiah",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2026-12-13",
+    "time_start": "19:30",
+    "description": "A queer, drag reimagining of Handel's Messiah, blending baroque grandeur with drag theatricality, performed with an ensemble of singers and instrumentalists.",
+    "url": "https://www.nationalsawdust.org/event/creatine-price-presents-the-drag-messiah-12-13-26",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.125Z"
+  },
+  {
+    "id": "national-sawdust-2026-12-14-creatine-price-presents-the-drag-messiah",
+    "title": "Creatine Price Presents The Drag Messiah",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2026-12-14",
+    "time_start": "19:30",
+    "description": "A queer, drag reimagining of Handel's Messiah, blending baroque grandeur with drag theatricality, performed with an ensemble of singers and instrumentalists.",
+    "url": "https://www.nationalsawdust.org/event/creatine-price-presents-the-drag-messiah-12-14-26",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.125Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-15-designed-to-grow-integrating-farms-into-",
+    "title": "Designed to Grow: Integrating Farms Into NYC Buildings",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-15",
+    "description": "A discussion on integrating urban farming into New York City building design, bridging architecture, climate, and food systems.",
+    "url": "https://calendar.aiany.org/2026/12/15/designed-to-grow-integrating-farms-into-nyc-buildings/",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.568Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-14-reflections-and-resolutions-a-storytelli",
+    "title": "Reflections and Resolutions: A Storytelling Open Mic",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-14",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "The AIANY Committee on Residential Architecture hosts The Howl, a multimedia storytelling open mic exploring how architects communicate ideas and connect with audiences.",
+    "url": "https://calendar.aiany.org/2026/12/14/reflections-and-resolutions-a-storytelling-open-mic/",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.568Z"
+  },
+  {
+    "id": "poetry-project-2026-12-09-fall-2026-workshop-reading",
+    "title": "Fall 2026 Workshop Reading",
+    "venue_id": "poetry-project",
+    "venue_name": "The Poetry Project",
+    "date": "2026-12-09",
+    "time_start": "19:00",
+    "description": "Participants from the Poetry Project's fall workshops share new work in a free public reading.",
+    "url": "https://www.poetryproject.org/events/fall-2026-workshop-reading",
+    "price": "free",
+    "format": "reading",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:23:58.619Z"
   }
 ]
