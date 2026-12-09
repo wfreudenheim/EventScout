@@ -7694,5 +7694,275 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-09T08:23:58.619Z"
+  },
+  {
+    "id": "swiss-institute-2027-02-17-si-offsite-osama-al-rayyan-sleepers-open",
+    "title": "SI Offsite: Osama Al Rayyan — Sleepers (opening)",
+    "venue_id": "swiss-institute",
+    "venue_name": "Swiss Institute",
+    "date": "2027-02-17",
+    "description": "Swiss Institute offsite exhibition opening at WSA, 161 Water Street, running through April 17, 2027.",
+    "url": "https://swissinstitute.net/exhibitions/osama-al-rayyan-sleepers",
+    "format": "opening",
+    "interest_score": 3.1,
+    "tags": [
+      "water"
+    ],
+    "matched_categories": [
+      "Contemporary Art",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:03.665Z"
+  },
+  {
+    "id": "amant-2027-02-14-sentient-earth-on-view-through-feb-14-20",
+    "title": "Sentient Earth (on view through Feb 14, 2027)",
+    "venue_id": "amant",
+    "venue_name": "Amant",
+    "date": "2027-02-14",
+    "description": "Group exhibition exploring ecological entanglement and nonhuman sentience; on view at Amant through February 14, 2027.",
+    "url": "https://www.amant.org/exhibitions/360-sentient-earth",
+    "format": "gallery",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Climate & Environment",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:03.704Z"
+  },
+  {
+    "id": "amant-2026-12-10-images-a-revelation-by-gideon-jacobs",
+    "title": "IMAGES: A Revelation by Gideon Jacobs",
+    "venue_id": "amant",
+    "venue_name": "Amant",
+    "date": "2026-12-10",
+    "description": "Performance piece by writer/photographer Gideon Jacobs; final day of its Dec 8–10 run at Amant.",
+    "url": "https://www.amant.org/programs/3132-images-a-revelation-by-gideon-jacobs",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:03.703Z"
+  },
+  {
+    "id": "movement-research-2026-12-15-gps-chats-reports-from-the-field-disabil",
+    "title": "GPS Chats: Reports from the Field – Disability Arts Across Borders",
+    "venue_id": "movement-research",
+    "venue_name": "Movement Research",
+    "date": "2026-12-15",
+    "description": "Panel conversation on disability arts practices across borders with Maka Chkhaidze and Kayla Hamilton.",
+    "url": "https://movementresearch.org/events/1460/",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:03.720Z"
+  },
+  {
+    "id": "movement-research-2027-01-08-bates-dance-festival-train-create-nyc",
+    "title": "Bates Dance Festival: Train & Create/NYC",
+    "venue_id": "movement-research",
+    "venue_name": "Movement Research",
+    "date": "2027-01-08",
+    "description": "Multi-day dance training and creation workshop featuring Jennifer Nugent, André Zachery, Ogemdi Ude, Ishmael Houston-Jones, and Tania Isaac, Jan 8–10, 2027.",
+    "url": "https://movementresearch.org/workshops/3043/",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:03.720Z"
+  },
+  {
+    "id": "danspace-project-2027-01-08-out-front-festival-2027-pioneers-go-east",
+    "title": "Out-Front! Festival 2027 (Pioneers Go East Collective)",
+    "venue_id": "danspace-project",
+    "venue_name": "Danspace Project",
+    "date": "2027-01-08",
+    "description": "An off-season rental presentation at Danspace Project: Pioneers Go East Collective's Out-Front! Festival, a multi-day dance festival.",
+    "url": "https://danspaceproject.org/calendar/os2027_pioneers_go_east/",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.086Z"
+  },
+  {
+    "id": "jack-arts-2027-01-22-cucaracha",
+    "title": "Cucaracha",
+    "venue_id": "jack-arts",
+    "venue_name": "JACK",
+    "date": "2027-01-22",
+    "description": "Khristian Mendez Aguirre presents a new performance work, Cucaracha, at JACK, running January 22-24.",
+    "url": "https://www.jackny.org/khristianmendezaguirre-cucaracha",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.102Z"
+  },
+  {
+    "id": "jack-arts-2027-01-26-but-i-m-carrie-bradshaw",
+    "title": "But I'm Carrie Bradshaw",
+    "venue_id": "jack-arts",
+    "venue_name": "JACK",
+    "date": "2027-01-26",
+    "description": "Thalia Sablon presents a new performance piece at JACK, running January 26-30.",
+    "url": "https://www.jackny.org/thaliasablon-butimcarriebradshaw",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.102Z"
+  },
+  {
+    "id": "drom-2026-12-10-psycheground-presents-phoenix-rising",
+    "title": "Psycheground Presents: Phoenix Rising",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2026-12-10",
+    "time_start": "22:00",
+    "description": "Psycheground, a long-running fixture of NYC psytrance, brings its psychedelic electronic music showcase to DROM.",
+    "url": "https://dromnyc.com/event/psycheground-presents-phoenix-rising/",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "electronic-music"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.118Z"
+  },
+  {
+    "id": "film-forum-2026-12-14-the-oyster-princess-silent-lubitsch-seri",
+    "title": "The Oyster Princess (Silent Lubitsch series)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-14",
+    "time_start": "18:00",
+    "description": "A repertory screening of Ernst Lubitsch's 1919 silent comedy The Oyster Princess, part of Film Forum's Silent Lubitsch retrospective.",
+    "url": "https://filmforum.org/film/the-oyster-princess-silent-lubitsch",
+    "price": "$12 members / $18 general",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "repertory-screening"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.128Z"
+  },
+  {
+    "id": "film-forum-2026-12-25-trouble-in-paradise-in-35mm-",
+    "title": "Trouble in Paradise (in 35mm)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-25",
+    "description": "A 35mm repertory screening of Ernst Lubitsch's 1932 romantic comedy Trouble in Paradise, playing December 25-31.",
+    "url": "https://filmforum.org/film/trouble-in-paradise",
+    "price": "$12 members / $18 general",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "repertory-screening"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.128Z"
+  },
+  {
+    "id": "elsewhere-2027-01-22-elsewhere-presents-anna-von-hausswolff-k",
+    "title": "Elsewhere Presents: Anna von Hausswolff @ Knockdown Center",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-22",
+    "time_start": "19:00",
+    "description": "Swedish dark-ambient/drone artist Anna von Hausswolff performs her atmospheric pipe-organ-driven sound art, presented by Elsewhere at Knockdown Center.",
+    "url": "https://www.elsewhere.club/presents/2003515702399",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "sound-art",
+      "ambient",
+      "drone"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.479Z"
+  },
+  {
+    "id": "morus-2026-12-19-2026-annual-holiday-market",
+    "title": "2026 Annual Holiday Market",
+    "venue_id": "morus",
+    "venue_name": "Museum of Reclaimed Urban Space",
+    "date": "2026-12-19",
+    "time_start": "12:00",
+    "time_end": "18:00",
+    "description": "MoRUS's annual holiday market featuring handmade zines, pins, prints, and other items from local makers Fly and Carla; free admission.",
+    "url": "https://morusnyc.org/2026-annual-holiday-market/",
+    "price": "free",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.491Z"
+  },
+  {
+    "id": "the-brick-2026-12-09-letters-from-tyra",
+    "title": "Letters from Tyra",
+    "venue_id": "the-brick",
+    "venue_name": "The Brick",
+    "date": "2026-12-09",
+    "description": "Derek Smith's 'Letters from Tyra,' a 'revenge dream ballet' blending song, dance, and scene work, running through December 20 at The Brick Theater.",
+    "url": "https://www.bricktheater.com/event/letters-from-tyra/2026-12-09/",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-09T08:28:04.500Z"
   }
 ]

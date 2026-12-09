@@ -1,176 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "anthology-film-archives",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:20:26.876Z",
-    "completed_at": "2026-11-15T08:20:26.876Z",
-    "events_found": 12,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "issue-project-room",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:20:26.884Z",
-    "completed_at": "2026-11-15T08:20:26.884Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "e-flux",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:20:26.890Z",
-    "completed_at": "2026-11-15T08:20:26.890Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "light-industry",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:20:26.897Z",
-    "completed_at": "2026-11-15T08:20:26.897Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "simons-foundation",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:20:26.910Z",
-    "completed_at": "2026-11-15T08:20:26.910Z",
-    "events_found": 4,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "bitforms",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:20:26.924Z",
-    "completed_at": "2026-11-15T08:20:26.924Z",
-    "events_found": 4,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "wonderville",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:24:11.989Z",
-    "completed_at": "2026-11-15T08:24:11.989Z",
-    "events_found": 10,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "moma-ps1",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:24:12.005Z",
-    "completed_at": "2026-11-15T08:24:12.005Z",
-    "events_found": 8,
-    "events_new": 7,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "architectural-league",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:24:54.628Z",
-    "completed_at": "2026-11-15T08:24:54.628Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "nyas",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:24:54.642Z",
-    "completed_at": "2026-11-15T08:24:54.642Z",
-    "events_found": 6,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "poetry-project",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:24:54.654Z",
-    "completed_at": "2026-11-15T08:24:54.654Z",
-    "events_found": 2,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "center-for-book-arts",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:24:54.670Z",
-    "completed_at": "2026-11-15T08:24:54.670Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "franklin-furnace",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:24:54.691Z",
-    "completed_at": "2026-11-15T08:24:54.691Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "fridman-gallery",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:24:54.706Z",
-    "completed_at": "2026-11-15T08:24:54.706Z",
-    "events_found": 2,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "public-records",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:25:58.906Z",
-    "completed_at": "2026-11-15T08:25:58.906Z",
-    "events_found": 12,
-    "events_new": 9,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "swiss-institute",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:25:58.913Z",
-    "completed_at": "2026-11-15T08:25:58.913Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "white-columns",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:25:58.920Z",
-    "completed_at": "2026-11-15T08:25:58.920Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "national-sawdust",
     "scrape_tier_used": 3,
     "started_at": "2026-11-15T08:27:46.462Z",
@@ -4998,6 +4828,176 @@
     "completed_at": "2026-12-09T08:23:59.051Z",
     "events_found": 4,
     "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "swiss-institute",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:03.673Z",
+    "completed_at": "2026-12-09T08:28:03.673Z",
+    "events_found": 2,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "white-columns",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:03.682Z",
+    "completed_at": "2026-12-09T08:28:03.682Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "participant-inc",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:03.687Z",
+    "completed_at": "2026-12-09T08:28:03.687Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "recess-art",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:03.701Z",
+    "completed_at": "2026-12-09T08:28:03.701Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "amant",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:03.712Z",
+    "completed_at": "2026-12-09T08:28:03.712Z",
+    "events_found": 4,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "index-space",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:03.718Z",
+    "completed_at": "2026-12-09T08:28:03.718Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "movement-research",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:03.728Z",
+    "completed_at": "2026-12-09T08:28:03.728Z",
+    "events_found": 3,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "danspace-project",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.100Z",
+    "completed_at": "2026-12-09T08:28:04.100Z",
+    "events_found": 5,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "jack-arts",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.111Z",
+    "completed_at": "2026-12-09T08:28:04.111Z",
+    "events_found": 5,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "green-wood",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.117Z",
+    "completed_at": "2026-12-09T08:28:04.117Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "drom",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.126Z",
+    "completed_at": "2026-12-09T08:28:04.126Z",
+    "events_found": 4,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "film-forum",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.137Z",
+    "completed_at": "2026-12-09T08:28:04.137Z",
+    "events_found": 6,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "sculpture-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.469Z",
+    "completed_at": "2026-12-09T08:28:04.469Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "whitney",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.477Z",
+    "completed_at": "2026-12-09T08:28:04.477Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "elsewhere",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.489Z",
+    "completed_at": "2026-12-09T08:28:04.489Z",
+    "events_found": 6,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "morus",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.499Z",
+    "completed_at": "2026-12-09T08:28:04.499Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "the-brick",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-09T08:28:04.508Z",
+    "completed_at": "2026-12-09T08:28:04.508Z",
+    "events_found": 7,
+    "events_new": 1,
     "status": "completed"
   }
 ]
