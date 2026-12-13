@@ -6479,5 +6479,64 @@
     "source_agent": "tier3-claude",
     "status": "staged",
     "discovered_at": "2026-12-13T08:14:02.139Z"
+  },
+  {
+    "id": "microscope-gallery-2026-12-14-paper-expanded-live-expanded-cinema-perf",
+    "title": "Paper Expanded: Live Expanded Cinema Performances",
+    "venue_id": "microscope-gallery",
+    "venue_name": "Microscope Gallery",
+    "date": "2026-12-14",
+    "time_start": "19:00",
+    "description": "Natalia Kozieł-Kalliomäki presents live expanded cinema performances exploring paper as a medium for projection and performance.",
+    "url": "https://microscopegallery.com/natalia-koziel-kalliomaki-paper-expanded/",
+    "format": "performance",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:30.515Z"
+  },
+  {
+    "id": "microscope-gallery-2026-12-10-omar-abreu-poluci-n-nocturna",
+    "title": "Omar Abreu: Polución Nocturna",
+    "venue_id": "microscope-gallery",
+    "venue_name": "Microscope Gallery",
+    "date": "2026-12-10",
+    "description": "Solo exhibition by Omar Abreu, on view December 10, 2026 through January 16, 2027 (opening reception was Dec 10, 6-8pm).",
+    "url": "https://microscopegallery.com/omar-abreu-polucion-nocturna/",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art (general)"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:30.515Z"
+  },
+  {
+    "id": "mono-no-aware-2026-12-20-mono-no-aware-xx-20th-anniversary-expand",
+    "title": "Mono No Aware XX: 20th Anniversary Expanded Cinema Arts Festival",
+    "venue_id": "mono-no-aware",
+    "venue_name": "Mono No Aware",
+    "date": "2026-12-20",
+    "description": "Festival program featuring over 100 artists of the moving image across 7 host venues, running Dec 2-20, 2026; free and open to the public, RSVP required due to limited capacity at each host.",
+    "url": "http://www.mononoawarefilm.com/mono-no-aware-xx-program",
+    "price": "free",
+    "format": "festival",
+    "interest_score": 5,
+    "tags": [
+      "moving-image"
+    ],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:30.537Z"
   }
 ]

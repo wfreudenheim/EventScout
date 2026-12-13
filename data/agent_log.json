@@ -1,56 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "green-wood",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:59.767Z",
-    "completed_at": "2026-11-15T08:32:59.767Z",
-    "events_found": 7,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "drom",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:59.782Z",
-    "completed_at": "2026-11-15T08:32:59.782Z",
-    "events_found": 3,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "flushing-town-hall",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:59.797Z",
-    "completed_at": "2026-11-15T08:32:59.797Z",
-    "events_found": 4,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "terraza-7",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:59.818Z",
-    "completed_at": "2026-11-15T08:32:59.818Z",
-    "events_found": 12,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "film-forum",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:59.835Z",
-    "completed_at": "2026-11-15T08:32:59.835Z",
-    "events_found": 12,
-    "events_new": 8,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "columbia-gsapp",
     "scrape_tier_used": 3,
     "started_at": "2026-11-15T08:32:59.849Z",
@@ -4998,6 +4948,56 @@
     "started_at": "2026-12-13T08:16:43.847Z",
     "completed_at": "2026-12-13T08:16:43.847Z",
     "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "nyu-itp",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:30.509Z",
+    "completed_at": "2026-12-13T08:18:30.510Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "microscope-gallery",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:30.526Z",
+    "completed_at": "2026-12-13T08:18:30.526Z",
+    "events_found": 2,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "vera-list-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:30.535Z",
+    "completed_at": "2026-12-13T08:18:30.535Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "mono-no-aware",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:30.544Z",
+    "completed_at": "2026-12-13T08:18:30.544Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "sfpc",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:30.550Z",
+    "completed_at": "2026-12-13T08:18:30.550Z",
+    "events_found": 9,
     "events_new": 0,
     "status": "completed"
   }
