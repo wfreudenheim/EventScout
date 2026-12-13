@@ -6833,5 +6833,108 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-13T08:22:05.352Z"
+  },
+  {
+    "id": "national-sawdust-2027-01-11-magos-herrera-presents-antonio-carlos-jo",
+    "title": "Magos Herrera Presents Antonio Carlos Jobim Tribute with Special Guest Monica Salmaso",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-01-11",
+    "time_start": "19:30",
+    "description": "Vocalist Magos Herrera presents a personal tribute to bossa nova composer Antonio Carlos Jobim on what would have been his 100th birthday, joined by Monica Salmaso.",
+    "url": "https://www.nationalsawdust.org/event/magos-herrera-presents-antonio-carlos-jobim-tribute-with-special-guest-monica-salmaso-1-11-2027",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [
+      "bossa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:39.220Z"
+  },
+  {
+    "id": "roulette-2027-01-20-michael-gordon-8",
+    "title": "Michael Gordon: 8",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-20",
+    "time_start": "20:00",
+    "description": "New York premiere of Bang on a Can co-founder Michael Gordon's 8, a contemporary composition performed by an all-star cast of eight cellists including Nick Photinos and Jeffrey Zeigler.",
+    "url": "https://roulette.org/event/michael-gordon-8/",
+    "price": "$30",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:39.246Z"
+  },
+  {
+    "id": "roulette-2027-01-19-spirits-of-coltrane-ravi-coltrane-miguel",
+    "title": "Spirits of Coltrane: Ravi Coltrane, Miguel Atwood-Ferguson, Gary Bartz, Aja Monet, Morgan Guerin, Joel Ross, Brandee Younger, Justin Brown (Winter Jazzfest)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-19",
+    "time_start": "20:00",
+    "description": "Ravi Coltrane leads a centennial tribute to John Coltrane with an extended set of improvisations, presented by Winter Jazzfest.",
+    "url": "https://roulette.org/event/spirits-of-coltrane-ravi-coltrane-miguel-atwood-ferguson/",
+    "price": "$55-65",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:39.245Z"
+  },
+  {
+    "id": "roulette-2027-01-21-new-amsterdam-presents-mob-y-lola-irizar",
+    "title": "New Amsterdam Presents: Mobéy Lola Irizarry // Scott Li & Claire Zhang (Album Release)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-21",
+    "time_start": "20:00",
+    "description": "New Amsterdam Records celebrates two new releases from alumni of its Composers Lab initiative, Mobéy Lola Irizarry and the duo Scott Li & Claire Zhang.",
+    "url": "https://roulette.org/event/mobey-lola-irizarry-scott-li-claire-zhang-new-amsterdam/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:39.246Z"
+  },
+  {
+    "id": "center-for-architecture-2026-12-19-walking-tour-madison-avenue-high-fashion",
+    "title": "Walking Tour: Madison Avenue, High Fashion, and Historic Preservation",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2026-12-19",
+    "time_start": "13:00",
+    "time_end": "15:00",
+    "description": "AIANY and the Madison Avenue BID lead a walking tour through the history behind Madison Avenue's landmark buildings and how high-fashion retail has been incorporated into historic preservation.",
+    "url": "https://calendar.aiany.org/2026/12/19/walking-tour-madison-avenue-high-fashion-and-historic-preservation-48/",
+    "format": "walk",
+    "interest_score": 3,
+    "tags": [
+      "preservation"
+    ],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:39.255Z"
   }
 ]

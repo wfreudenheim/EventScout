@@ -1,36 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "japan-society",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.577Z",
-    "completed_at": "2026-11-18T08:13:18.577Z",
-    "events_found": 2,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "issue-project-room",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.587Z",
-    "completed_at": "2026-11-18T08:13:18.587Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "caveat",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:17:15.287Z",
-    "completed_at": "2026-11-18T08:17:15.287Z",
-    "events_found": 4,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "lectures-on-tap-prospect-park-south",
     "scrape_tier_used": 3,
     "started_at": "2026-11-18T08:17:15.299Z",
@@ -4999,6 +4969,36 @@
     "completed_at": "2026-12-13T08:22:05.373Z",
     "events_found": 1,
     "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "national-sawdust",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:22:39.242Z",
+    "completed_at": "2026-12-13T08:22:39.242Z",
+    "events_found": 12,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "roulette",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:22:39.253Z",
+    "completed_at": "2026-12-13T08:22:39.253Z",
+    "events_found": 10,
+    "events_new": 3,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "center-for-architecture",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:22:39.262Z",
+    "completed_at": "2026-12-13T08:22:39.262Z",
+    "events_found": 3,
+    "events_new": 1,
     "status": "completed"
   }
 ]
