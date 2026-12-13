@@ -6615,5 +6615,43 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-13T08:18:34.980Z"
+  },
+  {
+    "id": "interference-archive-2026-12-16-collections-work-party",
+    "title": "Collections Work Party",
+    "venue_id": "interference-archive",
+    "venue_name": "Interference Archive",
+    "date": "2026-12-16",
+    "time_start": "18:30",
+    "description": "Hands-on volunteer session with Interference Archive's Collections Management working group, organizing the donation backlog, cataloging books, and working on the online catalog. No experience necessary; bring a laptop if you have one.",
+    "url": "https://interferencearchive.org/event/collections-work-party-24/",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:43.860Z"
+  },
+  {
+    "id": "maysles-documentary-center-2026-12-20-sunday-with-genet-cinema-desire-and-revo",
+    "title": "Sunday with Genet: Cinema, Desire, and Revolt",
+    "venue_id": "maysles-documentary-center",
+    "venue_name": "Maysles Documentary Center",
+    "date": "2026-12-20",
+    "description": "A themed screening and discussion program at Maysles Documentary Center centered on writer and filmmaker Jean Genet, exploring cinema, desire, and revolt through his work and legacy.",
+    "url": "https://www.maysles.org/calendar/sunday-with-genet-cinema-desire-and-revolt",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:43.907Z"
   }
 ]

@@ -1,56 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "e-flux",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.443Z",
-    "completed_at": "2026-11-18T08:13:18.443Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "columbia-heyman",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.455Z",
-    "completed_at": "2026-11-18T08:13:18.455Z",
-    "events_found": 2,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "lincoln-center-summer",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.467Z",
-    "completed_at": "2026-11-18T08:13:18.467Z",
-    "events_found": 2,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "nyu-game-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.479Z",
-    "completed_at": "2026-11-18T08:13:18.479Z",
-    "events_found": 3,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "culturehub",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.486Z",
-    "completed_at": "2026-11-18T08:13:18.486Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "guggenheim",
     "scrape_tier_used": 3,
     "started_at": "2026-11-18T08:13:18.496Z",
@@ -4999,6 +4949,56 @@
     "completed_at": "2026-12-13T08:18:34.988Z",
     "events_found": 1,
     "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "interference-archive",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:43.880Z",
+    "completed_at": "2026-12-13T08:18:43.880Z",
+    "events_found": 2,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "maysles-documentary-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:43.917Z",
+    "completed_at": "2026-12-13T08:18:43.917Z",
+    "events_found": 3,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "millennium-film-workshop",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:43.925Z",
+    "completed_at": "2026-12-13T08:18:43.925Z",
+    "events_found": 0,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "japan-society",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:43.935Z",
+    "completed_at": "2026-12-13T08:18:43.935Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "creative-time",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:43.946Z",
+    "completed_at": "2026-12-13T08:18:43.946Z",
+    "events_found": 1,
+    "events_new": 0,
     "status": "completed"
   }
 ]
