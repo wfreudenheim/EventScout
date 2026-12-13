@@ -6538,5 +6538,82 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-13T08:18:30.537Z"
+  },
+  {
+    "id": "issue-project-room-2027-01-29-l-rain-darian-donovan-thomas",
+    "title": "L'Rain / Darian Donovan Thomas",
+    "venue_id": "issue-project-room",
+    "venue_name": "Issue Project Room",
+    "date": "2027-01-29",
+    "time_start": "20:00",
+    "description": "ISSUE Project Room opens its 2027 Winter season with solo performances by two artists who have built singular musical worlds: L'Rain and Darian Donovan Thomas.",
+    "url": "https://issueprojectroom.org/event/lrain-darian-donovan-thomas",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:34.946Z"
+  },
+  {
+    "id": "issue-project-room-2027-02-06-evidence-stephan-moore-scott-smallwood",
+    "title": "Evidence: Stephan Moore & Scott Smallwood",
+    "venue_id": "issue-project-room",
+    "venue_name": "Issue Project Room",
+    "date": "2027-02-06",
+    "time_start": "20:00",
+    "description": "Evidence's newest project, Nanocosmos, builds intricate textures from close-up recordings of everyday objects. Seated within an octophonic speaker array, the artists and audience listen as sounds move through an ever-shifting lattice of geometric forms.",
+    "url": "https://issueprojectroom.org/event/evidence-stephan-moore-scott-smallwood",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:34.946Z"
+  },
+  {
+    "id": "bitforms-2027-02-13-contemplative-systems",
+    "title": "Contemplative Systems",
+    "venue_id": "bitforms",
+    "venue_name": "bitforms gallery",
+    "date": "2027-02-13",
+    "description": "A group exhibition of generative, light-based, and systems-driven works by Jim Campbell, Scott Snibbe, and Ahna Girshick, on view at bitforms gallery December 11, 2026 through February 13, 2027.",
+    "url": "https://www.bitforms.art/exhibition/contemplative-systems",
+    "format": "gallery",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:34.971Z"
+  },
+  {
+    "id": "wendys-subway-2026-12-17-writing-club-with-zoe-imani-sharpe",
+    "title": "Writing Club with Zoe Imani Sharpe",
+    "venue_id": "wendys-subway",
+    "venue_name": "Wendy's Subway",
+    "date": "2026-12-17",
+    "time_start": "19:00",
+    "time_end": "20:30",
+    "description": "A writing workshop co-hosted with MoMA and led by writer Zoe Imani Sharpe, held at Wendy's Subway.",
+    "url": "https://wendyssubway.com/programs/workshops",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:18:34.980Z"
   }
 ]

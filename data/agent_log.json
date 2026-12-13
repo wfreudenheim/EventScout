@@ -1,46 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "columbia-gsapp",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:59.849Z",
-    "completed_at": "2026-11-15T08:32:59.849Z",
-    "events_found": 2,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "venue-agent",
-    "target_id": "union-docs",
-    "scrape_tier_used": 2,
-    "started_at": "2026-11-18T06:41:07.890Z",
-    "completed_at": "2026-11-18T06:41:07.890Z",
-    "events_found": 0,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "flushing-town-hall",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.411Z",
-    "completed_at": "2026-11-18T08:13:18.411Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "nypl-live",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.435Z",
-    "completed_at": "2026-11-18T08:13:18.435Z",
-    "events_found": 3,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "e-flux",
     "scrape_tier_used": 3,
     "started_at": "2026-11-18T08:13:18.443Z",
@@ -4999,6 +4959,46 @@
     "completed_at": "2026-12-13T08:18:30.550Z",
     "events_found": 9,
     "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "issue-project-room",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:34.961Z",
+    "completed_at": "2026-12-13T08:18:34.961Z",
+    "events_found": 6,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "e-flux",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:34.969Z",
+    "completed_at": "2026-12-13T08:18:34.969Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "bitforms",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:34.978Z",
+    "completed_at": "2026-12-13T08:18:34.978Z",
+    "events_found": 2,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "wendys-subway",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:18:34.988Z",
+    "completed_at": "2026-12-13T08:18:34.988Z",
+    "events_found": 1,
+    "events_new": 1,
     "status": "completed"
   }
 ]
