@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "national-sawdust",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:27:46.462Z",
-    "completed_at": "2026-11-15T08:27:46.462Z",
-    "events_found": 12,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "roulette",
     "scrape_tier_used": 3,
     "started_at": "2026-11-15T08:27:46.476Z",
@@ -4999,5 +4989,16 @@
     "events_found": 7,
     "events_new": 1,
     "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "union-docs",
+    "scrape_tier_used": 2,
+    "started_at": "2026-12-13T06:45:56.616Z",
+    "completed_at": "2026-12-13T06:45:56.616Z",
+    "events_found": 0,
+    "events_new": 0,
+    "status": "failed",
+    "error": "scraper returned 0 events (site redesigned?)"
   }
 ]

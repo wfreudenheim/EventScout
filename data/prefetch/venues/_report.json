@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-09T06:49:01.296Z",
+  "fetched_at": "2026-12-13T06:46:13.280Z",
   "total": 134,
-  "ok": 97,
-  "empty": 10,
-  "http": 21,
-  "error": 6,
+  "ok": 96,
+  "empty": 15,
+  "http": 18,
+  "error": 5,
   "venues": [
     {
       "id": "aaww",
@@ -12,7 +12,7 @@
       "url": "https://aaww.org/",
       "status": "ok",
       "http": 200,
-      "chars": 7822
+      "chars": 8045
     },
     {
       "id": "abrons-arts-center",
@@ -20,7 +20,7 @@
       "url": "https://abronsartscenter.org/",
       "status": "ok",
       "http": 200,
-      "chars": 927
+      "chars": 1518
     },
     {
       "id": "amant",
@@ -28,7 +28,7 @@
       "url": "https://www.amant.org/",
       "status": "ok",
       "http": 200,
-      "chars": 734
+      "chars": 887
     },
     {
       "id": "ambient-church",
@@ -53,7 +53,7 @@
       "url": "https://archleague.org/events/",
       "status": "ok",
       "http": 200,
-      "chars": 4349
+      "chars": 3975
     },
     {
       "id": "artists-space",
@@ -117,15 +117,16 @@
       "url": "https://www.bgc.bard.edu/events",
       "status": "ok",
       "http": 200,
-      "chars": 1548
+      "chars": 1284
     },
     {
       "id": "bisr",
       "name": "Brooklyn Institute for Social Research",
       "url": "https://thebrooklyninstitute.com/",
-      "status": "ok",
-      "http": 200,
-      "chars": 18660
+      "status": "empty",
+      "http": 202,
+      "chars": 0,
+      "note": "page text too short — likely JS-rendered"
     },
     {
       "id": "bitforms",
@@ -133,7 +134,7 @@
       "url": "https://bitforms.art",
       "status": "ok",
       "http": 200,
-      "chars": 4694
+      "chars": 4568
     },
     {
       "id": "blank-forms",
@@ -141,7 +142,7 @@
       "url": "https://blankforms.org/",
       "status": "ok",
       "http": 200,
-      "chars": 4414
+      "chars": 4584
     },
     {
       "id": "brooklyn-raga-massive",
@@ -149,7 +150,7 @@
       "url": "https://www.brooklynragamassive.org/",
       "status": "ok",
       "http": 200,
-      "chars": 479
+      "chars": 498
     },
     {
       "id": "brooklyn-rail",
@@ -173,7 +174,7 @@
       "url": "https://canalprojects.org/",
       "status": "ok",
       "http": 200,
-      "chars": 1509
+      "chars": 1590
     },
     {
       "id": "canyon",
@@ -188,7 +189,7 @@
       "url": "https://bricartsmedia.org/celebrate-brooklyn/",
       "status": "ok",
       "http": 200,
-      "chars": 2449
+      "chars": 2448
     },
     {
       "id": "center-for-architecture",
@@ -196,7 +197,7 @@
       "url": "https://calendar.aiany.org/",
       "status": "ok",
       "http": 200,
-      "chars": 8505
+      "chars": 5997
     },
     {
       "id": "center-for-book-arts",
@@ -228,7 +229,7 @@
       "url": "https://www.arch.columbia.edu/events",
       "status": "ok",
       "http": 200,
-      "chars": 13014
+      "chars": 12887
     },
     {
       "id": "columbia-heyman",
@@ -267,7 +268,7 @@
       "url": "https://cooper.edu/events",
       "status": "ok",
       "http": 200,
-      "chars": 1772
+      "chars": 1510
     },
     {
       "id": "creative-time",
@@ -283,7 +284,7 @@
       "url": "https://www.culturehub.org/",
       "status": "ok",
       "http": 200,
-      "chars": 7937
+      "chars": 7950
     },
     {
       "id": "cuny-graduate-center",
@@ -321,9 +322,10 @@
       "id": "do-not-research",
       "name": "Do Not Research",
       "url": "https://donotresearch.substack.com/",
-      "status": "http",
-      "http": 403,
-      "note": "Forbidden"
+      "status": "empty",
+      "http": 200,
+      "chars": 353,
+      "note": "page text too short — likely JS-rendered"
     },
     {
       "id": "drom",
@@ -331,7 +333,7 @@
       "url": "https://dromnyc.com/",
       "status": "ok",
       "http": 200,
-      "chars": 4701
+      "chars": 5173
     },
     {
       "id": "e-flux",
@@ -339,7 +341,7 @@
       "url": "https://www.e-flux.com/live",
       "status": "ok",
       "http": 200,
-      "chars": 4976
+      "chars": 4314
     },
     {
       "id": "electronic-arts-intermix",
@@ -347,7 +349,7 @@
       "url": "https://www.eai.org/",
       "status": "ok",
       "http": 200,
-      "chars": 2612
+      "chars": 2482
     },
     {
       "id": "elsewhere",
@@ -355,7 +357,7 @@
       "url": "https://www.elsewhere.club/events",
       "status": "ok",
       "http": 200,
-      "chars": 7761
+      "chars": 7691
     },
     {
       "id": "emily-harvey-foundation",
@@ -396,7 +398,7 @@
       "url": "https://filmforum.org/now-playing",
       "status": "ok",
       "http": 200,
-      "chars": 14972
+      "chars": 12426
     },
     {
       "id": "film-noir-cinema",
@@ -421,7 +423,7 @@
       "url": "https://www.flushingtownhall.org/",
       "status": "ok",
       "http": 200,
-      "chars": 4602
+      "chars": 4673
     },
     {
       "id": "franklin-furnace",
@@ -429,7 +431,7 @@
       "url": "https://franklinfurnace.org/",
       "status": "ok",
       "http": 200,
-      "chars": 7328
+      "chars": 6297
     },
     {
       "id": "fridman-gallery",
@@ -437,7 +439,7 @@
       "url": "https://www.fridmangallery.com/",
       "status": "ok",
       "http": 200,
-      "chars": 3482
+      "chars": 3483
     },
     {
       "id": "genspace",
@@ -453,7 +455,7 @@
       "url": "https://www.green-wood.com/events/",
       "status": "ok",
       "http": 200,
-      "chars": 2737
+      "chars": 2171
     },
     {
       "id": "guggenheim",
@@ -470,7 +472,7 @@
       "url": "https://www.harvestworks.org/",
       "status": "ok",
       "http": 200,
-      "chars": 2000
+      "chars": 1848
     },
     {
       "id": "helix-center",
@@ -486,7 +488,7 @@
       "url": "https://www.housingworks.org/events",
       "status": "ok",
       "http": 200,
-      "chars": 3211
+      "chars": 3208
     },
     {
       "id": "index-space",
@@ -494,7 +496,7 @@
       "url": "https://www.index-space.org/",
       "status": "ok",
       "http": 200,
-      "chars": 9287
+      "chars": 9090
     },
     {
       "id": "interference-archive",
@@ -502,7 +504,7 @@
       "url": "https://interferencearchive.org/",
       "status": "ok",
       "http": 200,
-      "chars": 8346
+      "chars": 6584
     },
     {
       "id": "issue-project-room",
@@ -510,7 +512,7 @@
       "url": "https://issueprojectroom.org/events",
       "status": "ok",
       "http": 200,
-      "chars": 9689
+      "chars": 9735
     },
     {
       "id": "jack-arts",
@@ -534,7 +536,7 @@
       "url": "https://japansociety.org/",
       "status": "ok",
       "http": 200,
-      "chars": 14499
+      "chars": 14501
     },
     {
       "id": "knockdown-center",
@@ -550,7 +552,7 @@
       "url": "https://www.lamama.org/",
       "status": "ok",
       "http": 200,
-      "chars": 10779
+      "chars": 10854
     },
     {
       "id": "light-industry",
@@ -574,7 +576,7 @@
       "url": "https://www.maysles.org/",
       "status": "ok",
       "http": 200,
-      "chars": 2288
+      "chars": 2135
     },
     {
       "id": "mcnally-jackson",
@@ -598,7 +600,7 @@
       "url": "https://www.microscopegallery.com",
       "status": "ok",
       "http": 200,
-      "chars": 582
+      "chars": 1097
     },
     {
       "id": "millennium-film-workshop",
@@ -630,7 +632,7 @@
       "url": "https://www.momaps1.org/calendar",
       "status": "ok",
       "http": 200,
-      "chars": 9649
+      "chars": 9089
     },
     {
       "id": "mono-no-aware",
@@ -671,7 +673,7 @@
       "url": "https://movementresearch.org/",
       "status": "ok",
       "http": 200,
-      "chars": 6839
+      "chars": 6642
     },
     {
       "id": "museum-of-moving-image",
@@ -685,9 +687,10 @@
       "id": "n-plus-one",
       "name": "n+1 Magazine",
       "url": "https://www.nplusonemag.com/",
-      "status": "ok",
-      "http": 200,
-      "chars": 13168
+      "status": "empty",
+      "http": 202,
+      "chars": 0,
+      "note": "page text too short — likely JS-rendered"
     },
     {
       "id": "national-sawdust",
@@ -695,7 +698,7 @@
       "url": "https://nationalsawdust.org/performances",
       "status": "ok",
       "http": 200,
-      "chars": 34297
+      "chars": 29287
     },
     {
       "id": "new-museum",
@@ -728,15 +731,16 @@
       "url": "https://www.nyas.org/events/",
       "status": "ok",
       "http": 200,
-      "chars": 7272
+      "chars": 7172
     },
     {
       "id": "nypl-live",
       "name": "LIVE from NYPL",
       "url": "https://www.nypl.org/events/live-nypl",
-      "status": "ok",
+      "status": "empty",
       "http": 200,
-      "chars": 1234
+      "chars": 0,
+      "note": "page text too short — likely JS-rendered"
     },
     {
       "id": "nyu-cds",
@@ -750,9 +754,10 @@
       "id": "nyu-cns",
       "name": "NYU Center for Neural Science",
       "url": "https://as.nyu.edu/departments/cns/events.html",
-      "status": "http",
-      "http": 405,
-      "note": "Not Allowed"
+      "status": "empty",
+      "http": 202,
+      "chars": 0,
+      "note": "page text too short — likely JS-rendered"
     },
     {
       "id": "nyu-game-center",
@@ -768,7 +773,7 @@
       "url": "https://tisch.nyu.edu/itp/events",
       "status": "ok",
       "http": 200,
-      "chars": 7080
+      "chars": 6727
     },
     {
       "id": "onassis-onx",
@@ -776,7 +781,7 @@
       "url": "https://onx.studio/",
       "status": "ok",
       "http": 200,
-      "chars": 2547
+      "chars": 2610
     },
     {
       "id": "participant-inc",
@@ -800,15 +805,15 @@
       "url": "https://www.poetryproject.org/",
       "status": "ok",
       "http": 200,
-      "chars": 1132
+      "chars": 1121
     },
     {
       "id": "printed-matter",
       "name": "Printed Matter",
       "url": "https://www.printedmatter.org/programs",
-      "status": "http",
-      "http": 403,
-      "note": "Forbidden"
+      "status": "ok",
+      "http": 200,
+      "chars": 10304
     },
     {
       "id": "prismatic-ground",
@@ -824,7 +829,7 @@
       "url": "https://publicrecords.nyc/",
       "status": "ok",
       "http": 200,
-      "chars": 17245
+      "chars": 16767
     },
     {
       "id": "recess-art",
@@ -832,7 +837,7 @@
       "url": "https://www.recessart.org/",
       "status": "ok",
       "http": 200,
-      "chars": 2696
+      "chars": 2441
     },
     {
       "id": "rhizome",
@@ -848,7 +853,7 @@
       "url": "https://www.rockawayfilmfestival.org/",
       "status": "ok",
       "http": 200,
-      "chars": 1400
+      "chars": 1622
     },
     {
       "id": "rockefeller-university",
@@ -872,7 +877,7 @@
       "url": "https://roulette.org/calendar/",
       "status": "ok",
       "http": 200,
-      "chars": 5478
+      "chars": 5376
     },
     {
       "id": "sculpture-center",
@@ -903,7 +908,7 @@
       "url": "https://www.simonsfoundation.org/events",
       "status": "ok",
       "http": 200,
-      "chars": 12989
+      "chars": 12546
     },
     {
       "id": "spectacle-theater",
@@ -911,7 +916,7 @@
       "url": "https://www.spectacletheater.com",
       "status": "ok",
       "http": 200,
-      "chars": 1743
+      "chars": 1737
     },
     {
       "id": "storefront-art-arch",
@@ -934,7 +939,7 @@
       "url": "https://www.swissinstitute.net/",
       "status": "ok",
       "http": 200,
-      "chars": 4791
+      "chars": 4430
     },
     {
       "id": "terraza-7",
@@ -942,7 +947,7 @@
       "url": "https://terraza7.com/",
       "status": "ok",
       "http": 200,
-      "chars": 8144
+      "chars": 7857
     },
     {
       "id": "the-brick",
@@ -966,7 +971,7 @@
       "url": "https://www.thedriftmag.com/",
       "status": "ok",
       "http": 200,
-      "chars": 13289
+      "chars": 12971
     },
     {
       "id": "the-kitchen",
@@ -983,7 +988,7 @@
       "url": "https://www.thelotradio.com/",
       "status": "ok",
       "http": 200,
-      "chars": 3351
+      "chars": 3272
     },
     {
       "id": "the-new-school",
@@ -1015,7 +1020,7 @@
       "url": "https://timespans.org/",
       "status": "ok",
       "http": 200,
-      "chars": 946
+      "chars": 1124
     },
     {
       "id": "triple-canopy",
@@ -1032,7 +1037,7 @@
       "url": "https://veralistcenter.org/events/",
       "status": "ok",
       "http": 200,
-      "chars": 4552
+      "chars": 4388
     },
     {
       "id": "wave-farm",
@@ -1047,8 +1052,9 @@
       "id": "wendys-subway",
       "name": "Wendy's Subway",
       "url": "https://wendyssubway.com/",
-      "status": "error",
-      "note": "fetch failed"
+      "status": "ok",
+      "http": 200,
+      "chars": 2894
     },
     {
       "id": "white-columns",
@@ -1064,7 +1070,7 @@
       "url": "https://whitney.org/events",
       "status": "ok",
       "http": 200,
-      "chars": 5680
+      "chars": 8847
     },
     {
       "id": "wonderville",
@@ -1072,7 +1078,7 @@
       "url": "https://www.wonderville.nyc/",
       "status": "ok",
       "http": 200,
-      "chars": 7899
+      "chars": 8140
     },
     {
       "id": "world-music-institute",
