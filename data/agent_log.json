@@ -1,36 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "movement-research",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:06.944Z",
-    "completed_at": "2026-11-15T08:32:06.944Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "danspace-project",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:06.950Z",
-    "completed_at": "2026-11-15T08:32:06.950Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "index-space",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:06.963Z",
-    "completed_at": "2026-11-15T08:32:06.963Z",
-    "events_found": 2,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "jack-arts",
     "scrape_tier_used": 3,
     "started_at": "2026-11-15T08:32:59.736Z",
@@ -4999,6 +4969,36 @@
     "completed_at": "2026-12-13T08:12:20.704Z",
     "events_found": 1,
     "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "caveat",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:14:01.145Z",
+    "completed_at": "2026-12-13T08:14:01.145Z",
+    "events_found": 4,
+    "events_new": 4,
+    "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "nyc-resistor",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:14:01.673Z",
+    "completed_at": "2026-12-13T08:14:01.673Z",
+    "events_found": 8,
+    "events_new": 7,
+    "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "pioneer-works",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:14:02.162Z",
+    "completed_at": "2026-12-13T08:14:02.162Z",
+    "events_found": 12,
+    "events_new": 11,
     "status": "completed"
   }
 ]

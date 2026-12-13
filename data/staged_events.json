@@ -6074,5 +6074,410 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-13T08:12:20.694Z"
+  },
+  {
+    "id": "caveat-2026-12-13-person-place-thing",
+    "title": "Person Place Thing",
+    "venue_id": "caveat",
+    "venue_name": "Caveat",
+    "date": "2026-12-13",
+    "description": "A live radio recording of Person Place Thing with host Randy Cohen, guest Dan Toomey, and musician (TK).",
+    "url": "https://www.eventbrite.com/e/person-place-thing-tickets-2005104580777",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.117Z"
+  },
+  {
+    "id": "caveat-2026-12-13-hallmark-presents-franz-kafka-s-the-meta",
+    "title": "Hallmark Presents: Franz Kafka's The Metamorphosis",
+    "venue_id": "caveat",
+    "venue_name": "Caveat",
+    "date": "2026-12-13",
+    "description": "A classic Hallmark Christmas Movie with one twist: the main character is a giant bug.",
+    "url": "https://www.eventbrite.com/e/hallmark-presents-franz-kafkas-the-metamorphosis-tickets-2003436463393",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.117Z"
+  },
+  {
+    "id": "caveat-2026-12-19-phd-d",
+    "title": "PhD&D",
+    "venue_id": "caveat",
+    "venue_name": "Caveat",
+    "date": "2026-12-19",
+    "description": "Caveat plays D&D the only way we know how: WITH SCIENCE!",
+    "url": "https://www.eventbrite.com/e/phdd-tickets-2004676791247",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.110Z"
+  },
+  {
+    "id": "caveat-2027-01-08-the-earth-is-flat-and-other-facts",
+    "title": "The Earth is Flat, and Other Facts",
+    "venue_id": "caveat",
+    "venue_name": "Caveat",
+    "date": "2027-01-08",
+    "description": "A conspiracy conference where five free-thinking comedians will connect dots that you never knew existed.",
+    "url": "https://www.eventbrite.com/e/the-earth-is-flat-and-other-facts-tickets-2005666093276",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.111Z"
+  },
+  {
+    "id": "nyc-resistor-2026-12-19-soldering-workshop-make-an-led-tile",
+    "title": "Soldering Workshop: Make an LED Tile",
+    "venue_id": "nyc-resistor",
+    "venue_name": "NYC Resistor",
+    "date": "2026-12-19",
+    "description": "Soldering is one of the most important skills you'll need for working with electronics. Come join us for an introductory through-hole solder",
+    "url": "https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2005237010879",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [
+      "soldering"
+    ],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.646Z"
+  },
+  {
+    "id": "nyc-resistor-2026-12-20-soldering-workshop-absolute-beginner-cir",
+    "title": "Soldering Workshop: Absolute Beginner Circuits 101",
+    "venue_id": "nyc-resistor",
+    "venue_name": "NYC Resistor",
+    "date": "2026-12-20",
+    "description": "Are you an artist eyeing electronics? Maybe cyberdeck curious?  A mod synth builder? Tired of squirmy breadboards? Learn soldering!",
+    "url": "https://www.eventbrite.com/e/soldering-workshop-absolute-beginner-circuits-101-tickets-2005234282719",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [
+      "soldering"
+    ],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.649Z"
+  },
+  {
+    "id": "nyc-resistor-2026-12-26-a-very-merry-paintmas-partake-nyc",
+    "title": "A Very Merry Paintmas @ Partake NYC",
+    "venue_id": "nyc-resistor",
+    "venue_name": "NYC Resistor",
+    "date": "2026-12-26",
+    "description": "Keep the Christmas magic alive with festive painting fun for kids and a special meet & greet with Santa Claus at Partake NYC!",
+    "url": "https://www.eventbrite.com/e/a-very-merry-paintmas-partake-nyc-tickets-2005719659494",
+    "format": "other",
+    "interest_score": 2.2,
+    "tags": [
+      "painting"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.648Z"
+  },
+  {
+    "id": "nyc-resistor-2026-12-14-public-craft-night-mondays-and-thursdays",
+    "title": "Public Craft Night Mondays and Thursdays!",
+    "venue_id": "nyc-resistor",
+    "venue_name": "NYC Resistor",
+    "date": "2026-12-14",
+    "description": "Learn, make and share at NYC Resistor (all events18+)",
+    "url": "https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098786095",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.641Z"
+  },
+  {
+    "id": "nyc-resistor-2026-12-14-nyc-cartoonist-meetup-",
+    "title": "NYC Cartoonist Meetup!",
+    "venue_id": "nyc-resistor",
+    "venue_name": "NYC Resistor",
+    "date": "2026-12-14",
+    "description": "NYC Cartoonist Meetup (MASKED EVENT) @ Bat Haus – Door Fee $10 – Join your fellow comic creators and make some new friends!",
+    "url": "https://www.eventbrite.com/e/nyc-cartoonist-meetup-tickets-2003260218239",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.649Z"
+  },
+  {
+    "id": "nyc-resistor-2027-01-15-wikipedia-day-nyc-2027",
+    "title": "Wikipedia Day NYC 2027",
+    "venue_id": "nyc-resistor",
+    "venue_name": "NYC Resistor",
+    "date": "2027-01-15",
+    "description": "Come celebrate the world of free knowledge and Wikipedia's 26th birthday with us on Friday, January 15, at the CUNY Graduate Center!",
+    "url": "https://www.eventbrite.com/e/wikipedia-day-nyc-2027-tickets-2005160175061",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.646Z"
+  },
+  {
+    "id": "nyc-resistor-2027-01-15-nyc-writers-writing-workshop-open-mic",
+    "title": "NYC Writers’: Writing Workshop & Open Mic",
+    "venue_id": "nyc-resistor",
+    "venue_name": "NYC Resistor",
+    "date": "2027-01-15",
+    "description": "Develop your writing, share at the open mic, and connect with NYC creatives in a welcoming, low-pressure space. All stages welcome!",
+    "url": "https://www.eventbrite.com/e/nyc-writers-writing-workshop-open-mic-tickets-2003783427171",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:01.648Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-18-black-wander-camille-t-dungy-marilyn-nel",
+    "title": "Black Wander: Camille T. Dungy, Marilyn Nelson & Patricia Spears Jones LIVE",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-18",
+    "description": "Live readings from the groundbreaking anthology by Camille T. Dungy Black Nature: Four Centuries of African American Nature Poetry",
+    "url": "https://www.eventbrite.com/e/black-wander-camille-t-dungy-marilyn-nelson-patricia-spears-jones-live-tickets-2005057405675",
+    "format": "reading",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture",
+      "Climate & Environment"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.139Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-19--cpr-easy-baby-an-electro-opera-wip-",
+    "title": "@CPR | Easy Baby: an electro-opera (WIP)",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-19",
+    "description": "An electro-opera adaptation of \"The Third Baby is the Easiest\" by Shirley Jackson,",
+    "url": "https://www.eventbrite.com/e/cpr-easy-baby-an-electro-opera-wip-tickets-2005798367913",
+    "format": "other",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.139Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-22-afro-future-summit-2026-6th-annual-editi",
+    "title": "Afro Future Summit 2026 (6th Annual Edition)",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-22",
+    "description": "The Annual Afro Future Summit  brings together powerful influencers within the black community to embrace the future!",
+    "url": "https://www.eventbrite.com/e/afro-future-summit-2026-6th-annual-edition-tickets-1975187427767",
+    "format": "other",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Worldbuilding & Speculative Design"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.140Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-14-fall-2026-drag-showcase-between-and-beyo",
+    "title": "Fall 2026 Drag Showcase: Between and Beyond Gender",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-14",
+    "description": "Announcing our Fall 2026 Drag Show featuring participants from “Drag Performance: Between and Beyond Gender.\"",
+    "url": "https://www.eventbrite.com/e/fall-2026-drag-showcase-between-and-beyond-gender-tickets-2004675997874",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.137Z"
+  },
+  {
+    "id": "pioneer-works-2027-01-12-out-front-fest-2027-presenting-ching-i-c",
+    "title": "Out-FRONT! Fest. 2027 Presenting: Ching-I Chang & Tristan Koepke",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2027-01-12",
+    "description": "A Festival presented by Pioneers Go East Collective: Gian Marco Riccardo Lo Forte, Remi Harris, Philip Treviño, and Alexa Grae",
+    "url": "https://www.eventbrite.com/e/out-front-fest-2027-presenting-ching-i-chang-tristan-koepke-tickets-2003307739376",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.139Z"
+  },
+  {
+    "id": "pioneer-works-2027-01-15-out-front-fest-2027-presenting-ching-i-c",
+    "title": "Out-FRONT! Fest. 2027 Presenting: Ching-I Chang & Darvejon A. Jones",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2027-01-15",
+    "description": "A Festival presented by Pioneers Go East Collective: Gian Marco Riccardo Lo Forte, Remi Harris, Philip Treviño, and Alexa Grae",
+    "url": "https://www.eventbrite.com/e/out-front-fest-2027-presenting-ching-i-chang-darvejon-a-jones-tickets-2003425678134",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.138Z"
+  },
+  {
+    "id": "pioneer-works-2027-01-16-out-front-fest-2027-presenting-darvejon-",
+    "title": "Out-FRONT! Fest. 2027 Presenting: Darvejon A. Jones & Same as Sister",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2027-01-16",
+    "description": "A Festival presented by Pioneers Go East Collective: Gian Marco Riccardo Lo Forte, Remi Harris, Philip Treviño, and Alexa Grae",
+    "url": "https://www.eventbrite.com/e/out-front-fest-2027-presenting-darvejon-a-jones-same-as-sister-tickets-2003426474516",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.138Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-13-dungeons-dolls-a-live-d-d-show",
+    "title": "Dungeons & Dolls: A Live D&D Show",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-13",
+    "description": "When 311 gets a call they don’t know how to handle, they give it to the Dungeon Dolls, a misfit group of freaks and geeks.",
+    "url": "https://www.eventbrite.com/e/dungeons-dolls-a-live-dd-show-tickets-2005925384824",
+    "format": "gallery",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.139Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-14-kundalini-activation-by-purity-sensation",
+    "title": "Kundalini Activation by Purity Sensation with Mayu & Chrysti",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-14",
+    "description": "Come home to yourself with Kundalini Activation by Purity Sensation—live and in person! Bring a friend for free with early bird BOGO!",
+    "url": "https://www.eventbrite.com/e/kundalini-activation-by-purity-sensation-with-mayu-chrysti-tickets-2001635170678",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.140Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-15-horology-101",
+    "title": "Horology 101",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-15",
+    "description": "Take the Horological Society of New York's award winning classes to find out what makes a mechanical watch tick!",
+    "url": "https://www.eventbrite.com/e/horology-101-tickets-2004023399936",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.134Z"
+  },
+  {
+    "id": "pioneer-works-2026-12-16-interference-archive-collections-work-pa",
+    "title": "Interference Archive Collections Work Party",
+    "venue_id": "pioneer-works",
+    "venue_name": "Pioneer Works",
+    "date": "2026-12-16",
+    "description": "This Wed., December 16, 6:30-8:30PM, is Interference's monthly Collections Work Party. No experience needed—come work with our collection!",
+    "url": "https://www.eventbrite.com/e/interference-archive-collections-work-party-tickets-2006467960683",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:14:02.139Z"
   }
 ]
