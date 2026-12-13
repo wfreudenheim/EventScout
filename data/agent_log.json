@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "jack-arts",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-15T08:32:59.736Z",
-    "completed_at": "2026-11-15T08:32:59.736Z",
-    "events_found": 0,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "green-wood",
     "scrape_tier_used": 3,
     "started_at": "2026-11-15T08:32:59.767Z",
@@ -4999,6 +4989,16 @@
     "completed_at": "2026-12-13T08:14:02.162Z",
     "events_found": 12,
     "events_new": 11,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "culturehub",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:16:43.847Z",
+    "completed_at": "2026-12-13T08:16:43.847Z",
+    "events_found": 1,
+    "events_new": 0,
     "status": "completed"
   }
 ]
