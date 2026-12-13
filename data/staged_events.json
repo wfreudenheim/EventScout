@@ -6734,5 +6734,104 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-13T08:21:51.676Z"
+  },
+  {
+    "id": "public-records-2027-01-20-dance-practice-ca-n-lima-yaz-lancaster-l",
+    "title": "Dance Practice: Caín Lima, Yaz Lancaster [Live], Connor Finnerty, dance instruction by Caleb Thomas",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-20",
+    "time_start": "19:00",
+    "description": "A participatory dance-and-live-music event combining movement instruction from Caleb Thomas with live experimental sound from Yaz Lancaster and Connor Finnerty, curated with Caín Lima.",
+    "url": "https://ra.co/events/2605438",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:05.351Z"
+  },
+  {
+    "id": "public-records-2027-01-22-surya-botofasina-with-swisschris-malik-w",
+    "title": "Surya Botofasina with SwissChris & Malik Work – '400' Excerpts of the Diaspora",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-22",
+    "time_start": "19:00",
+    "description": "Spiritual jazz keyboardist Surya Botofasina performs excerpts from '400,' a meditation on the African diaspora, with SwissChris and Malik Work.",
+    "url": "https://link.dice.fm/gb5dc73d684d",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "diaspora"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:05.353Z"
+  },
+  {
+    "id": "public-records-2026-12-18-spencer-zahn-and-friends-play-vince-guar",
+    "title": "Spencer Zahn and friends play Vince Guaraldi's 'A Charlie Brown Christmas' [Early Show]",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2026-12-18",
+    "time_start": "18:30",
+    "description": "Spencer Zahn and friends perform a live interpretation of Vince Guaraldi's holiday jazz score for 'A Charlie Brown Christmas' in the Sound Room.",
+    "url": "https://link.dice.fm/U6bc49ad0ee3",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:05.351Z"
+  },
+  {
+    "id": "public-records-2026-12-18-spencer-zahn-and-friends-play-vince-guar",
+    "title": "Spencer Zahn and friends play Vince Guaraldi's 'A Charlie Brown Christmas' [Late Show]",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2026-12-18",
+    "time_start": "20:30",
+    "description": "Second, later performance of Spencer Zahn and friends' live interpretation of Vince Guaraldi's 'A Charlie Brown Christmas' score in the Sound Room.",
+    "url": "https://link.dice.fm/D38822662faa",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:05.351Z"
+  },
+  {
+    "id": "public-records-2027-01-21-kino-disk-eden-aurelius-live-psalm-star-",
+    "title": "Kino Disk: Eden Aurelius [Live], Psalm Star Electric [Live], Millia, 40099",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-21",
+    "time_start": "22:30",
+    "description": "A late-night live-electronic showcase in the Sound Room featuring Eden Aurelius, Psalm Star Electric, Millia and 40099, part of the 'Kino Disk' series.",
+    "url": "https://link.dice.fm/jdeea822adef",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:22:05.352Z"
   }
 ]

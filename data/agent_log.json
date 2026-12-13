@@ -1,46 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "brooklyn-rail",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.530Z",
-    "completed_at": "2026-11-18T08:13:18.530Z",
-    "events_found": 4,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "vera-list-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.541Z",
-    "completed_at": "2026-11-18T08:13:18.541Z",
-    "events_found": 2,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "pioneer-works",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.551Z",
-    "completed_at": "2026-11-18T08:13:18.551Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "cuny-graduate-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.557Z",
-    "completed_at": "2026-11-18T08:13:18.557Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "japan-society",
     "scrape_tier_used": 3,
     "started_at": "2026-11-18T08:13:18.577Z",
@@ -4998,6 +4958,46 @@
     "started_at": "2026-12-13T08:21:51.709Z",
     "completed_at": "2026-12-13T08:21:51.709Z",
     "events_found": 0,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "fridman-gallery",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:22:05.348Z",
+    "completed_at": "2026-12-13T08:22:05.348Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "public-records",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:22:05.361Z",
+    "completed_at": "2026-12-13T08:22:05.361Z",
+    "events_found": 11,
+    "events_new": 5,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "time-spans",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:22:05.367Z",
+    "completed_at": "2026-12-13T08:22:05.367Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "swiss-institute",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:22:05.373Z",
+    "completed_at": "2026-12-13T08:22:05.373Z",
+    "events_found": 1,
     "events_new": 0,
     "status": "completed"
   }
