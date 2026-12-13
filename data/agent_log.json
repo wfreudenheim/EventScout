@@ -1,36 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "guggenheim",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.496Z",
-    "completed_at": "2026-11-18T08:13:18.496Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "nitehawk",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.508Z",
-    "completed_at": "2026-11-18T08:13:18.508Z",
-    "events_found": 6,
-    "events_new": 5,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "asia-society",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:13:18.521Z",
-    "completed_at": "2026-11-18T08:13:18.521Z",
-    "events_found": 6,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "brooklyn-rail",
     "scrape_tier_used": 3,
     "started_at": "2026-11-18T08:13:18.530Z",
@@ -4998,6 +4968,36 @@
     "started_at": "2026-12-13T08:18:43.946Z",
     "completed_at": "2026-12-13T08:18:43.946Z",
     "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "wonderville",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:21:51.694Z",
+    "completed_at": "2026-12-13T08:21:51.694Z",
+    "events_found": 9,
+    "events_new": 4,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "summerstage",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:21:51.700Z",
+    "completed_at": "2026-12-13T08:21:51.700Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "celebrate-brooklyn",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-13T08:21:51.709Z",
+    "completed_at": "2026-12-13T08:21:51.709Z",
+    "events_found": 0,
     "events_new": 0,
     "status": "completed"
   }

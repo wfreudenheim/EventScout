@@ -6653,5 +6653,86 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-13T08:18:43.907Z"
+  },
+  {
+    "id": "wonderville-2026-12-14-the-fort90-broadcast-system-presents-the",
+    "title": "THE FORT90 BROADCAST SYSTEM presents: THE FORT90 FILM CLUB (\"GHOSTS OF A _____ CHRISTMAS PAST\")",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-14",
+    "time_start": "20:00",
+    "description": "A holiday-themed screening night from the FORT90 Broadcast System's recurring film club series, mixing cult/camp Christmas media with their pirate-broadcast presentation style.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-film-club-12-14-26",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:21:51.675Z"
+  },
+  {
+    "id": "wonderville-2026-12-21-the-fort90-broadcast-system-presents-for",
+    "title": "the FORT90 BROADCAST SYSTEM presents: FORT90 TV",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-21",
+    "time_start": "20:00",
+    "description": "A pirate-broadcast-style variety/media-art night from the FORT90 Broadcast System collective at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-21-26",
+    "format": "other",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:21:51.676Z"
+  },
+  {
+    "id": "wonderville-2026-12-20-disasterpiece-movie-night-star-wars-holi",
+    "title": "Disasterpiece Movie Night: Star Wars Holiday Special",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-20",
+    "time_start": "20:00",
+    "time_end": "23:59",
+    "description": "A cult/camp repertory screening of the infamous Star Wars Holiday Special, part of Wonderville's recurring Disasterpiece Movie Night series.",
+    "url": "https://www.wonderville.nyc/events/disasterpiece-movie-night-12-20-26",
+    "format": "screening",
+    "interest_score": 2.1,
+    "tags": [
+      "repertory-screening"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:21:51.676Z"
+  },
+  {
+    "id": "wonderville-2026-12-21-headfooter-w-analog-monsters-benjamin-ro",
+    "title": "Headfooter w/ Analog Monsters & Benjamin Rosfeld",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-21",
+    "time_start": "20:00",
+    "time_end": "23:00",
+    "description": "A live electronic/synth-leaning music bill at Wonderville headlined by Headfooter with support from Analog Monsters and Benjamin Rosfeld.",
+    "url": "https://www.wonderville.nyc/events/headfooter-w/-analog-monsters-benjamin-rosfeld-12-21-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-13T08:21:51.676Z"
   }
 ]
