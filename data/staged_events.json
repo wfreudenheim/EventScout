@@ -6080,5 +6080,212 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-16T08:12:24.964Z"
+  },
+  {
+    "id": "sfpc-2027-01-18-indigenous-cartography-gis",
+    "title": "Indigenous Cartography & GIS",
+    "venue_id": "sfpc",
+    "venue_name": "School for Poetic Computation",
+    "date": "2027-01-18",
+    "time_start": "18:30",
+    "description": "10-week online workshop with Yvonne Mpwo examining indigenous mapping practices and geographic information systems as tools of critical cartography. Part of SFPC's Winter 2027 session; applications are closed.",
+    "url": "https://sfpc.study/sessions/winter-27/indigenous-cartography-and-gis",
+    "price": "varies",
+    "format": "workshop",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Science & Technology Studies / History of Science",
+      "Worldbuilding & Speculative Design",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:05.628Z"
+  },
+  {
+    "id": "sfpc-2027-01-19-singing-to-ourselves-animating-3d-charac",
+    "title": "Singing to Ourselves: Animating 3D Characters",
+    "venue_id": "sfpc",
+    "venue_name": "School for Poetic Computation",
+    "date": "2027-01-19",
+    "time_start": "12:00",
+    "description": "10-week online class with Hiba Ali combining voice, song, and 3D character animation to explore self-representation. Part of SFPC's Winter 2027 session.",
+    "url": "https://sfpc.study/sessions/winter-27/singing-to-ourselves",
+    "price": "varies",
+    "format": "workshop",
+    "interest_score": 4,
+    "tags": [
+      "animation"
+    ],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:05.629Z"
+  },
+  {
+    "id": "microscope-gallery-2027-01-16-omar-abreu-poluci-n-nocturna",
+    "title": "Omar Abreu: Polución Nocturna",
+    "venue_id": "microscope-gallery",
+    "venue_name": "Microscope Gallery",
+    "date": "2027-01-16",
+    "description": "Solo exhibition of new work by Omar Abreu at Microscope Gallery, on view December 10, 2026 through January 16, 2027 (opening reception was held Dec 10, 6-8pm).",
+    "url": "https://microscopegallery.com/omar-abreu-polucion-nocturna/",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:05.659Z"
+  },
+  {
+    "id": "prismatic-ground-2027-04-28-prismatic-ground-year-seven",
+    "title": "Prismatic Ground: Year Seven",
+    "venue_id": "prismatic-ground",
+    "venue_name": "Prismatic Ground",
+    "date": "2027-04-28",
+    "time_start": null,
+    "time_end": null,
+    "description": "Prismatic Ground returns for its seventh edition, an annual NYC festival centered on experimental documentary and avant-garde film, running April 28-May 2, 2027. Submissions for the program are open now; full lineup not yet announced.",
+    "url": "https://www.prismaticground.com/",
+    "price": "varies",
+    "format": "festival",
+    "interest_score": 4,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:08.959Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-18-cipr-maresco-pgm-1-cinema",
+    "title": "Ciprì & Maresco Pgm 1: Cinema",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-18",
+    "time_start": "18:45",
+    "description": "First program in a retrospective of Italian avant-garde duo Ciprì & Maresco, known for their surreal, grotesque Sicilian cinema. Repeats December 21.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62409",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:11.829Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-18-cipr-maresco-pgm-2-in-human-urges",
+    "title": "Ciprì & Maresco Pgm 2: (In)Human Urges",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-18",
+    "time_start": "20:45",
+    "description": "Second program in the Ciprì & Maresco retrospective. Repeats December 20.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62412",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:11.829Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-19-cipr-maresco-pgm-3-criminal-dis-organiza",
+    "title": "Ciprì & Maresco Pgm 3: Criminal (Dis)Organization",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-19",
+    "time_start": "18:30",
+    "description": "Third program in the Ciprì & Maresco retrospective. Repeats December 20.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62415",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:11.830Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-19-cipr-maresco-pgm-4-with-out-freedom",
+    "title": "Ciprì & Maresco Pgm 4: With(out) Freedom",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-19",
+    "time_start": "20:30",
+    "description": "Fourth program in the Ciprì & Maresco retrospective. Repeats December 21.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62418",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:11.831Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-16--posthumous-no-title",
+    "title": "(Posthumous) + No Title",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-16",
+    "time_start": "19:00",
+    "description": "A double bill of short films, (Posthumous) and No Title, screened at Anthology Film Archives.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62442",
+    "format": "screening",
+    "interest_score": 2.1,
+    "tags": [
+      "short-film"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:11.828Z"
+  },
+  {
+    "id": "canal-projects-2027-02-19-do-ho-suh-i-dream-in-another-language",
+    "title": "Do Ho Suh: I Dream in Another Language",
+    "venue_id": "canal-projects",
+    "venue_name": "Canal Projects",
+    "date": "2027-02-19",
+    "time_start": null,
+    "time_end": null,
+    "description": "A retrospective exhibition of Do Ho Suh's architectural fabric sculptures and installations exploring memory, migration, and domestic space, at the Guggenheim Museum, sponsored by the Canal Projects Fund.",
+    "url": "https://canalprojects.org/grants/do-ho-suh-guggenheim-exhibit",
+    "price": null,
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:19:14.603Z"
   }
 ]

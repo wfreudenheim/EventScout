@@ -1,146 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "white-columns",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:25:48.759Z",
-    "completed_at": "2026-11-18T08:25:48.759Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "participant-inc",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:25:48.774Z",
-    "completed_at": "2026-11-18T08:25:48.774Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "recess-art",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:25:48.781Z",
-    "completed_at": "2026-11-18T08:25:48.781Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "amant",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:25:48.788Z",
-    "completed_at": "2026-11-18T08:25:48.788Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "index-space",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:27:44.697Z",
-    "completed_at": "2026-11-18T08:27:44.697Z",
-    "events_found": 3,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "movement-research",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:27:44.710Z",
-    "completed_at": "2026-11-18T08:27:44.710Z",
-    "events_found": 3,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "danspace-project",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:27:44.724Z",
-    "completed_at": "2026-11-18T08:27:44.724Z",
-    "events_found": 5,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "jack-arts",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:27:44.737Z",
-    "completed_at": "2026-11-18T08:27:44.737Z",
-    "events_found": 3,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "green-wood",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:27:44.751Z",
-    "completed_at": "2026-11-18T08:27:44.751Z",
-    "events_found": 6,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "terraza-7",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:27:44.766Z",
-    "completed_at": "2026-11-18T08:27:44.766Z",
-    "events_found": 9,
-    "events_new": 6,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "printed-matter",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:28:02.403Z",
-    "completed_at": "2026-11-18T08:28:02.403Z",
-    "events_found": 7,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "architectural-league",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:28:02.410Z",
-    "completed_at": "2026-11-18T08:28:02.410Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "nyas",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:28:02.418Z",
-    "completed_at": "2026-11-18T08:28:02.418Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "bard-graduate-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:28:02.425Z",
-    "completed_at": "2026-11-18T08:28:02.425Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "center-for-book-arts",
     "scrape_tier_used": 3,
     "started_at": "2026-11-18T08:28:02.440Z",
@@ -5002,5 +4862,145 @@
     "events_new": 0,
     "status": "failed",
     "error": "fetch failed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "nyu-itp",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:05.618Z",
+    "completed_at": "2026-12-16T08:19:05.618Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "sfpc",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:05.654Z",
+    "completed_at": "2026-12-16T08:19:05.654Z",
+    "events_found": 10,
+    "events_new": 2,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "microscope-gallery",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:05.671Z",
+    "completed_at": "2026-12-16T08:19:05.671Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "prismatic-ground",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:08.982Z",
+    "completed_at": "2026-12-16T08:19:08.982Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "culturehub",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:09.003Z",
+    "completed_at": "2026-12-16T08:19:09.003Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "onassis-onx",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:09.018Z",
+    "completed_at": "2026-12-16T08:19:09.018Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "world-music-institute",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:11.824Z",
+    "completed_at": "2026-12-16T08:19:11.824Z",
+    "events_found": 11,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "anthology-film-archives",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:11.847Z",
+    "completed_at": "2026-12-16T08:19:11.847Z",
+    "events_found": 12,
+    "events_new": 5,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "e-flux",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:11.861Z",
+    "completed_at": "2026-12-16T08:19:11.861Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "bitforms",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:11.872Z",
+    "completed_at": "2026-12-16T08:19:11.872Z",
+    "events_found": 4,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "interference-archive",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:14.580Z",
+    "completed_at": "2026-12-16T08:19:14.580Z",
+    "events_found": 0,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "maysles-documentary-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:14.592Z",
+    "completed_at": "2026-12-16T08:19:14.592Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "creative-time",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:14.600Z",
+    "completed_at": "2026-12-16T08:19:14.600Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "canal-projects",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-16T08:19:14.611Z",
+    "completed_at": "2026-12-16T08:19:14.611Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
   }
 ]
