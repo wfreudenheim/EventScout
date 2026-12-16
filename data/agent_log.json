@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "swiss-institute",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:25:48.749Z",
-    "completed_at": "2026-11-18T08:25:48.749Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "white-columns",
     "scrape_tier_used": 3,
     "started_at": "2026-11-18T08:25:48.759Z",
@@ -5001,5 +4991,16 @@
     "events_found": 5,
     "events_new": 3,
     "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "union-docs",
+    "scrape_tier_used": 2,
+    "started_at": "2026-12-16T08:13:34.449Z",
+    "completed_at": "2026-12-16T08:13:34.449Z",
+    "events_found": 0,
+    "events_new": 0,
+    "status": "failed",
+    "error": "fetch failed"
   }
 ]
