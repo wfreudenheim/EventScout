@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "nyu-itp",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-18T08:21:53.453Z",
-    "completed_at": "2026-11-18T08:21:53.453Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "sfpc",
     "scrape_tier_used": 3,
     "started_at": "2026-11-18T08:21:53.463Z",
@@ -5000,5 +4990,16 @@
     "events_found": 6,
     "events_new": 4,
     "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "union-docs",
+    "scrape_tier_used": 2,
+    "started_at": "2026-12-16T06:39:03.488Z",
+    "completed_at": "2026-12-16T06:39:03.488Z",
+    "events_found": 0,
+    "events_new": 0,
+    "status": "failed",
+    "error": "scraper returned 0 events (site redesigned?)"
   }
 ]
