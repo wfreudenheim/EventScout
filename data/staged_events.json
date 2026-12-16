@@ -6287,5 +6287,651 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-16T08:19:14.603Z"
+  },
+  {
+    "id": "wonderville-2026-12-21-the-fort90-broadcast-system-presents-the",
+    "title": "THE FORT90 BROADCAST SYSTEM presents: (the best of) \"A _____ CHRISTMAS!\"",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-21",
+    "time_start": "20:00",
+    "time_end": null,
+    "description": "A live public-access-style broadcast variety show from the Fort90 Broadcast System, screening a holiday-themed 'best of' compilation at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-21-26",
+    "price": null,
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.195Z"
+  },
+  {
+    "id": "wonderville-2026-12-23-the-fort90-broadcast-system-presents-a-c",
+    "title": "THE FORT90 BROADCAST SYSTEM presents: \"A _____ CHRISTMAS!\" (2026 edition)",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-23",
+    "time_start": "20:00",
+    "time_end": null,
+    "description": "A repeat screening of Fort90 Broadcast System's public-access-style holiday broadcast variety show at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-23-26",
+    "price": null,
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.196Z"
+  },
+  {
+    "id": "wonderville-2026-12-28-open-vcr-night",
+    "title": "OPEN VCR Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-28",
+    "time_start": "19:00",
+    "time_end": "22:00",
+    "description": "A communal VHS-watching night at Wonderville where attendees bring and share analog video tapes.",
+    "url": "https://www.wonderville.nyc/events/openvcrnight-12-28-26",
+    "price": null,
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.196Z"
+  },
+  {
+    "id": "wonderville-2026-12-16-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-16",
+    "time_start": "20:00",
+    "time_end": null,
+    "description": "An open-play arcade night for Killer Queen, the 10-player cabinet strategy game, at Wonderville's Brooklyn arcade.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-12-16-26",
+    "price": null,
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.192Z"
+  },
+  {
+    "id": "wonderville-2026-12-23-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-23",
+    "time_start": "20:00",
+    "time_end": null,
+    "description": "An open-play arcade night for the 10-player cabinet game Killer Queen.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-12-23-26",
+    "price": null,
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.196Z"
+  },
+  {
+    "id": "wonderville-2026-12-30-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-30",
+    "time_start": "20:00",
+    "time_end": null,
+    "description": "An open-play arcade night for the 10-player cabinet game Killer Queen.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-12-30-26",
+    "price": null,
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.196Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-04-01-emily-johnson-and-kai-recollet-kinstilla",
+    "title": "Emily Johnson and Kai Recollet: Kinstillatory Mappings in Light and Dark Matter",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-04-01",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "Choreographer Emily Johnson and collaborator Kai Recollet present an embodied, site-specific performance work engaging cosmology and Indigenous mapping at Abrons Arts Center.",
+    "url": "https://abronsartscenter.org/programs/kinstillatory-mappings-in-light-and-dark-matter-2027a",
+    "price": null,
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Worldbuilding & Speculative Design",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.222Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-01-16-from-chinatown-with-love-exhibition-resi",
+    "title": "From Chinatown, With Love: Exhibition: Resilient Roots",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-01-16",
+    "time_start": null,
+    "time_end": null,
+    "description": "An exhibition at Abrons Arts Center presented as part of the From Chinatown, With Love series, running January 16-February 28.",
+    "url": "https://abronsartscenter.org/programs/from-chinatown-with-love-exhibition2027",
+    "price": null,
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.222Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-05-14-las-nietas-de-non-circuits-of-kin-workin",
+    "title": "Las Nietas de Nonó: Circuits of Kin (working title)",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-05-14",
+    "time_start": null,
+    "time_end": null,
+    "description": "Puerto Rican interdisciplinary duo Las Nietas de Nonó present a new performance work at Abrons Arts Center, running May 14-August 1.",
+    "url": "https://abronsartscenter.org/programs/lasnietasdenono",
+    "price": null,
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.223Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-03-12-district-1-arts-festival-2027",
+    "title": "District 1 Arts Festival 2027",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-03-12",
+    "time_start": null,
+    "time_end": null,
+    "description": "A multi-venue, multi-week arts festival produced by Abrons Arts Center across Lower Manhattan's District 1, running March 12-May 4.",
+    "url": "https://abronsartscenter.org/programs/district-1-arts-festival-2027",
+    "price": null,
+    "format": "festival",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.222Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-03-18-shamar-wayne-watt-hug-me-close-bush-worl",
+    "title": "Shamar Wayne Watt: Hug Me Close Bush (World Premiere)",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-03-18",
+    "time_start": null,
+    "time_end": null,
+    "description": "World premiere performance work by Shamar Wayne Watt at Abrons Arts Center, running March 18-27.",
+    "url": "https://abronsartscenter.org/programs/hugmeclosebush",
+    "price": null,
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.222Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-04-24-open-studios-erica-enriquez-and-ms-z-tye",
+    "title": "Open Studios: Erica Enriquez and Ms. Z Tye",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-04-24",
+    "time_start": null,
+    "time_end": null,
+    "description": "An open-studio viewing of work-in-progress by artists-in-residence Erica Enriquez and Ms. Z Tye at Abrons Arts Center.",
+    "url": "https://abronsartscenter.org/programs/openstudios-2027",
+    "price": null,
+    "format": "tour",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.223Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-04-29-miguel-alejandro-castillo-le-maitre-elmo",
+    "title": "Miguel Alejandro Castillo Le Maitre: Elmo-mento (World Premiere)",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-04-29",
+    "time_start": null,
+    "time_end": null,
+    "description": "World premiere performance work by Miguel Alejandro Castillo Le Maitre at Abrons Arts Center, running April 29-May 1.",
+    "url": "https://abronsartscenter.org/programs/elmomento",
+    "price": null,
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.223Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-16-courtyard-commission-precious-okoyomon",
+    "title": "Courtyard Commission: Precious Okoyomon",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-16",
+    "time_start": null,
+    "time_end": null,
+    "description": "Precious Okoyomon's inaugural Courtyard Commission transforms the MoMA PS1 courtyard into a living, ever-growing woodland of interactive sculpture, plants, and sound, on view through 2028.",
+    "url": "https://www.momaps1.org/en/programs/747-courtyard-commission-precious-okoyomon",
+    "price": null,
+    "format": "gallery",
+    "interest_score": 5,
+    "tags": [
+      "sculpture"
+    ],
+    "matched_categories": [
+      "Art & Technology",
+      "Climate & Environment",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.237Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-16-homeroom-artists-against-the-bomb",
+    "title": "Homeroom: Artists Against the Bomb",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-16",
+    "time_start": null,
+    "time_end": null,
+    "description": "An international artistic campaign exhibition supporting nuclear disarmament, spanning posters, design, film, photography, literature, music, and sculpture; on view through February 8, 2027.",
+    "url": "https://www.momaps1.org/en/programs/838-homeroom-artists-against-the-bomb",
+    "price": null,
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [
+      "sculpture",
+      "photography"
+    ],
+    "matched_categories": [
+      "Contemporary Art",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.237Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-16-teresa-margolles-en-el-lugar-de-los-hech",
+    "title": "Teresa Margolles: En el Lugar de los Hechos (At the Scene)",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-16",
+    "time_start": null,
+    "time_end": null,
+    "description": "Trained as a forensic pathologist, Teresa Margolles presents site-responsive work examining transnational violence and disappearance along the US-Mexico border; on view through February 8, 2027.",
+    "url": "https://www.momaps1.org/en/programs/760-teresa-margolles",
+    "price": null,
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.237Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-16-new-york-fashion-at-ps1-1980-1984",
+    "title": "New York Fashion at PS1, 1980-1984",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-16",
+    "time_start": null,
+    "time_end": null,
+    "description": "An archival exhibition revisiting MoMA PS1's early-1980s fashion program, part of its wider multidisciplinary program spanning sound, performance, poetry, film, and architecture; on view through March 15, 2027.",
+    "url": "https://www.momaps1.org/en/programs/793-new-york-fashion-at-ps1-1980-1984",
+    "price": null,
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.238Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-16-hard-art",
+    "title": "Hard Art",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-16",
+    "time_start": null,
+    "time_end": null,
+    "description": "A survey of abstract painting by Black artists in the US from 1969 to today, featuring over forty artists across painting, sculpture, video, and sound; on view through March 15, 2027.",
+    "url": "https://www.momaps1.org/en/programs/744-hard-art",
+    "price": null,
+    "format": "gallery",
+    "interest_score": 2.5,
+    "tags": [
+      "sculpture",
+      "painting"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.238Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-16-modern-spotlight-fred-wilson",
+    "title": "Modern Spotlight: Fred Wilson",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-16",
+    "time_start": null,
+    "time_end": null,
+    "description": "A focused presentation of Fred Wilson's sculpture To Die Upon a Kiss, a chandelier work made with Murano glassblowers inspired by Shakespeare's Othello; on view through September 6, 2027.",
+    "url": "https://www.momaps1.org/en/programs/884-modern-spotlight-fred-wilson",
+    "price": null,
+    "format": "gallery",
+    "interest_score": 2.2,
+    "tags": [
+      "sculpture"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.238Z"
+  },
+  {
+    "id": "moma-ps1-2026-12-16-masao-gozu-windows-and-bars",
+    "title": "Masao Gozu: Windows and Bars",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2026-12-16",
+    "time_start": null,
+    "time_end": null,
+    "description": "The first US museum exhibition of photographer Masao Gozu, surveying his Windows and Harry's Bar series photographed through NYC tenement windows from the 1970s to today; on view through March 15, 2027.",
+    "url": "https://www.momaps1.org/en/programs/799-masao-gozu-windows-and-bars",
+    "price": null,
+    "format": "gallery",
+    "interest_score": 2.2,
+    "tags": [
+      "museum-exhibition"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:11.238Z"
+  },
+  {
+    "id": "national-sawdust-2027-01-14-2027-composers-now-festival-kick-off-con",
+    "title": "2027 Composers Now Festival Kick-Off Concert",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-01-14",
+    "time_start": "19:30",
+    "description": "The Kick-Off Concert brings together artists spanning contemporary classical, Latin, and jazz traditions, presenting the Visionary Award to composer Annea Lockwood and Rio Sakairi, with performances by Tamar Muskal, Niloufar Nourbakhsh, Alexis Cuadrado, Yuhan Su, and Daniel Prim, plus a debut by teenage First Commission recipient Andromeda Smith.",
+    "url": "https://www.nationalsawdust.org/event/2027-composers-now-festival-kick-off-concert",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:14.049Z"
+  },
+  {
+    "id": "the-kitchen-2027-02-06-steffani-jemison-cant",
+    "title": "Steffani Jemison: Cant",
+    "venue_id": "the-kitchen",
+    "venue_name": "The Kitchen",
+    "date": "2027-02-06",
+    "description": "A solo exhibition by artist Steffani Jemison, on view at The Kitchen from December 4, 2026 through February 6, 2027.",
+    "url": "https://thekitchen.org/on-view/cant/",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:14.089Z"
+  },
+  {
+    "id": "bam-2027-01-18-the-41st-annual-tribute-to-dr-martin-lut",
+    "title": "The 41st Annual Tribute to Dr. Martin Luther King, Jr.",
+    "venue_id": "bam",
+    "venue_name": "Brooklyn Academy of Music",
+    "date": "2027-01-18",
+    "description": "BAM hosts the largest and longest-running public celebration of Dr. King in New York City, a free and open Brooklyn tradition.",
+    "url": "https://www.bam.org/mlk",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:14.102Z"
+  },
+  {
+    "id": "bard-graduate-center-2026-12-17-goddesses-in-the-machine-fashion-gallery",
+    "title": "Goddesses in the Machine: Fashion… (Gallery Tour)",
+    "venue_id": "bard-graduate-center",
+    "venue_name": "Bard Graduate Center",
+    "date": "2026-12-17",
+    "description": "A guided gallery tour of an exhibition exploring the intersection of fashion, mechanism, and the feminine figure through historical and artistic objects.",
+    "url": "https://www.bgc.bard.edu/events/1656/17-dec-2026-gallery-tour",
+    "format": "tour",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:16.944Z"
+  },
+  {
+    "id": "center-for-book-arts-2026-12-16-hanji-here-book-talk-with-aimee-lee-",
+    "title": "Hanji, Here (Book Talk with Aimee Lee)",
+    "venue_id": "center-for-book-arts",
+    "venue_name": "Center for Book Arts",
+    "date": "2026-12-16",
+    "time_start": "18:00",
+    "description": "A curatorial walkthrough and book talk with artist Aimee Lee on hanji, traditional Korean handmade paper, and its use in contemporary book arts.",
+    "url": "https://shop.centerforbookarts.org/products/curatorial-walkthrough-of-paper-cuts-copy",
+    "format": "talk",
+    "interest_score": 2.2,
+    "tags": [
+      "curatorial"
+    ],
+    "matched_categories": [
+      "Contemporary Art",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:16.970Z"
+  },
+  {
+    "id": "center-for-book-arts-2027-01-27-2025-2026-artists-in-residence",
+    "title": "2025–2026 Artists in Residence",
+    "venue_id": "center-for-book-arts",
+    "venue_name": "Center for Book Arts",
+    "date": "2027-01-27",
+    "description": "An exhibition showcasing new work created by Center for Book Arts' 2025–2026 artists in residence.",
+    "url": "https://centerforbookarts.org/exhibitions/2026-artists-in-residence",
+    "format": "opening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:16.971Z"
+  },
+  {
+    "id": "fridman-gallery-2027-01-14-tzta-ethiopian-jewish-worlds",
+    "title": "TzTa ትዝታ: Ethiopian Jewish Worlds",
+    "venue_id": "fridman-gallery",
+    "venue_name": "Fridman Gallery",
+    "date": "2027-01-14",
+    "time_start": null,
+    "time_end": null,
+    "description": "A group exhibition exploring Ethiopian Jewish identity and history, curated by Efrat Yerday. Runs through March 14, 2027 at Fridman Gallery.",
+    "url": "https://fridmangallery.com/2026/12/09/exhibitions-tzta-%e1%89%b5%e1%8b%9d%e1%89%b3-ethiopian-jewish-worlds-1-14-3-14-2027/",
+    "price": "free",
+    "format": "opening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:19.858Z"
+  },
+  {
+    "id": "public-records-2027-02-20-laraaji-imal-gnawa",
+    "title": "Laraaji & Imal Gnawa",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-02-20",
+    "time_start": "19:00",
+    "time_end": null,
+    "description": "A standout bill pairing ambient music legend Laraaji with Moroccan Gnawa ensemble Imal Gnawa in the Sound Room.",
+    "url": "https://link.dice.fm/od9ebe0d3662",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "ambient",
+      "gnawa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:19.898Z"
+  },
+  {
+    "id": "public-records-2027-01-14-20-years-of-rebirth-records-egyptian-lov",
+    "title": "20 Years of Rebirth Records: Egyptian Lover, Sal P [Liquid Liquid], Shield, Chromatic Filters",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-14",
+    "time_start": "22:30",
+    "time_end": null,
+    "description": "A club night in the Sound Room celebrating 20 years of Rebirth Records with electro pioneer Egyptian Lover and Sal P of seminal no-wave/post-punk group Liquid Liquid.",
+    "url": "https://link.dice.fm/rf6e94870765",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:19.894Z"
+  },
+  {
+    "id": "public-records-2027-02-18-underground-system",
+    "title": "Underground System",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-02-18",
+    "time_start": "19:00",
+    "time_end": null,
+    "description": "Live performance by Afrobeat-influenced NYC band Underground System in the Sound Room.",
+    "url": "https://link.dice.fm/P43530fce303",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "afrobeat"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-16T08:24:19.898Z"
   }
 ]
