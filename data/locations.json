@@ -301,7 +301,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-13T08:18:34.960Z"
+    "last_checked": "2026-12-16T08:12:24.926Z"
   },
   {
     "id": "roulette",
@@ -1108,7 +1108,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-15T08:18:18.533Z",
+    "last_checked": "2026-12-16T08:12:24.939Z",
     "scrape_notes": "Sweep 2026-07: now 403s via WebFetch too (worked in March). | Audit 2026-07: blocks plain HTTP clients (403; WebFetch worked March 2026). Tier 3 WebFetch only."
   },
   {
@@ -1133,7 +1133,7 @@
     "added_by": "manual",
     "status": "active",
     "scrape_notes": "Audit 2026-07: /calendar 404s, no obvious replacement (JS nav). WebFetch root and locate events path during sweep.",
-    "last_checked": "2026-12-02T08:14:13.819Z"
+    "last_checked": "2026-12-16T08:12:24.894Z"
   },
   {
     "id": "cooper-union",
@@ -1605,7 +1605,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-13T08:18:30.534Z"
+    "last_checked": "2026-12-16T08:12:24.948Z"
   },
   {
     "id": "rockefeller-university",
@@ -1653,7 +1653,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-13T08:22:44.099Z"
+    "last_checked": "2026-12-16T08:12:24.917Z"
   },
   {
     "id": "bard-graduate-center",
@@ -2223,7 +2223,7 @@
     "relevance_score": 3,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-09T08:12:19.164Z"
+    "last_checked": "2026-12-16T08:12:24.871Z"
   },
   {
     "id": "japan-society",
@@ -2248,7 +2248,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-13T08:18:43.933Z"
+    "last_checked": "2026-12-16T08:12:24.957Z"
   },
   {
     "id": "asia-society",
@@ -2273,7 +2273,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-13T08:12:20.635Z"
+    "last_checked": "2026-12-16T08:12:24.904Z"
   },
   {
     "id": "aaww",
@@ -2911,7 +2911,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-09T08:12:19.207Z"
+    "last_checked": "2026-12-16T08:12:24.973Z"
   },
   {
     "id": "harvestworks",
@@ -3499,7 +3499,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-11-15T08:15:59.155Z"
+    "last_checked": "2026-12-16T08:12:24.816Z"
   },
   {
     "id": "terraza-7",
@@ -3524,7 +3524,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-09T08:12:19.148Z"
+    "last_checked": "2026-12-16T08:12:24.844Z"
   },
   {
     "id": "lincoln-center-summer",
@@ -3549,7 +3549,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-02T08:14:13.731Z"
+    "last_checked": "2026-12-16T08:12:24.858Z"
   },
   {
     "id": "bryant-park-picnics",
@@ -3644,7 +3644,7 @@
     "relevance_score": 2.5,
     "added_by": "aggregator",
     "status": "pending",
-    "last_checked": "2026-12-06T08:14:03.095Z"
+    "last_checked": "2026-12-16T08:12:24.881Z"
   },
   {
     "id": "nublu",
