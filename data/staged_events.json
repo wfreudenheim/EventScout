@@ -5902,5 +5902,558 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-20T08:23:23.484Z"
+  },
+  {
+    "id": "recess-art-2027-01-07-opening-the-center-for-sonic-research-sp",
+    "title": "Opening: The Center for Sonic Research & Speculative Futures",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2027-01-07",
+    "time_start": "19:00",
+    "description": "Opening event at Recess for a new project exploring sonic research and speculative futures, part of the gallery's artist-led programming on sound, technology, and imagined worlds.",
+    "url": "https://www.recessart.org/events/687-opening-the-center-for-sonic-research-speculative-futures",
+    "format": "opening",
+    "interest_score": 4,
+    "tags": [
+      "speculative-futures"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Worldbuilding & Speculative Design",
+      "Art & Technology",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:05.701Z"
+  },
+  {
+    "id": "danspace-project-2027-01-22-new-voices-new-creations-early-career-sh",
+    "title": "New Voices, New Creations: Early Career Showcase with Wendell Gray II, Dominica Greene, Glenn Potter-Takata, and Annie Minghao Wang",
+    "venue_id": "danspace-project",
+    "venue_name": "Danspace Project",
+    "date": "2027-01-22",
+    "description": "An early-career choreographer showcase at Danspace Project featuring Wendell Gray II, Dominica Greene, Glenn Potter-Takata, and Annie Minghao Wang, Jan. 22-23, 2027.",
+    "url": "https://danspaceproject.org/calendar/ws2027-new-voices/",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:05.725Z"
+  },
+  {
+    "id": "flushing-town-hall-2027-01-13-monthly-jazz-jam-born-in-january-django-",
+    "title": "Monthly Jazz Jam | Born in January: Django, Golson & Jobim",
+    "venue_id": "flushing-town-hall",
+    "venue_name": "Flushing Town Hall",
+    "date": "2027-01-13",
+    "description": "A jazz jam celebrating January-born legends Django Reinhardt, Benny Golson, and Tom Jobim, led by Carol Sudhalter.",
+    "url": "https://www.flushingtownhall.org/show-details/monthly-jazz-jam-born-in-january",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.114Z"
+  },
+  {
+    "id": "flushing-town-hall-2027-01-29-shared-light-art-heritage-new-beginnings",
+    "title": "Shared Light: Art • Heritage • New Beginnings",
+    "venue_id": "flushing-town-hall",
+    "venue_name": "Flushing Town Hall",
+    "date": "2027-01-29",
+    "description": "Group exhibition curated by Stephanie S. Lee featuring 12 NYC artists exploring how heritage is carried forward and reimagined, timed to Lunar New Year. On view through Feb 22; free RSVP for the opening reception.",
+    "url": "https://www.flushingtownhall.org/show-details/shared-light-art-heritage-new-beginnings",
+    "price": "free",
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.114Z"
+  },
+  {
+    "id": "flushing-town-hall-2027-02-10-monthly-jazz-jam-queens-of-february-ida-",
+    "title": "Monthly Jazz Jam | Queens of February: Ida Cox, Nancy Wilson & Nina Simone",
+    "venue_id": "flushing-town-hall",
+    "venue_name": "Flushing Town Hall",
+    "date": "2027-02-10",
+    "description": "A jazz jam celebrating February-born legends Ida Cox, Nancy Wilson, Nina Simone, and Lil Hardin Armstrong, led by Carol Sudhalter.",
+    "url": "https://www.flushingtownhall.org/show-details/monthly-jazz-jam-queens-of-february",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.114Z"
+  },
+  {
+    "id": "terraza-7-2026-12-21-maestro-rom-n-d-az-la-rumba-de-los-lunes",
+    "title": "Maestro Román Díaz & La Rumba de los Lunes",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-21",
+    "description": "Weekly Monday-night Cuban rumba session led by master percussionist Román Díaz.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-3",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.122Z"
+  },
+  {
+    "id": "terraza-7-2026-12-27-caracas-trio-venezuelan-jazz-latin-gramm",
+    "title": "Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-27",
+    "description": "Latin Grammy-nominated Caracas Trio performs Venezuelan jazz.",
+    "url": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-first-set-2",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-27-caracas-trio-venezuelan-jazz-latin-gramm",
+    "title": "Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-27",
+    "description": "Latin Grammy-nominated Caracas Trio performs Venezuelan jazz, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-second-set-2",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-28-maestro-rom-n-d-az-la-rumba-de-los-lunes",
+    "title": "Maestro Román Díaz & La Rumba de los Lunes",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-28",
+    "description": "Weekly Monday-night Cuban rumba session led by master percussionist Román Díaz.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-4",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-31-guachinangos-nyc-son-jarocho-cumbia-a-ne",
+    "title": "Guachinangos | NYC Son Jarocho & Cumbia | A New Year's Eve Celebration",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-31",
+    "description": "Son jarocho and cumbia New Year's Eve celebration with Guachinangos.",
+    "url": "https://www.terraza7.com/detalles-y-registro/guachinangos-nyc-son-jarocho-cumbia-a-new-years-eve-celebration-2-1",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "cumbia",
+      "son-jarocho"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.124Z"
+  },
+  {
+    "id": "terraza-7-2026-12-23-xianix-barrera-nueva-york-flamenco-city-",
+    "title": "Xianix Barrera & Nueva York Flamenco City | Flamenco | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-23",
+    "description": "Flamenco performance by Xianix Barrera and Nueva York Flamenco City.",
+    "url": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-first-set-3",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "flamenco"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-23-xianix-barrera-nueva-york-flamenco-city-",
+    "title": "Xianix Barrera & Nueva York Flamenco City | Flamenco | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-23",
+    "description": "Flamenco performance by Xianix Barrera and Nueva York Flamenco City, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-second-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "flamenco"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-24-baden-goyo-trio-guachafita-navide-a-vene",
+    "title": "Baden Goyo Trio | Guachafita Navideña Venezolana | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-24",
+    "description": "Venezuelan holiday music ('Guachafita Navideña') from Baden Goyo Trio.",
+    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita-navidena-venezolana-first-set",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-24-baden-goyo-trio-guachafita-navide-a-vene",
+    "title": "Baden Goyo Trio | Guachafita Navideña Venezolana | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-24",
+    "description": "Venezuelan holiday music ('Guachafita Navideña') from Baden Goyo Trio, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita-navidena-venezolana-second-set",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-25-maria-raquel-quintet-salsa-first-set",
+    "title": "Maria Raquel Quintet - Salsa | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-25",
+    "description": "Live salsa set from Maria Raquel Quintet.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-first-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "salsa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-25-maria-raquel-quintet-salsa-second-set",
+    "title": "Maria Raquel Quintet - Salsa | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-25",
+    "description": "Live salsa set from Maria Raquel Quintet, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-second-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "salsa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "film-forum-2026-12-21-madame-dubarry-silent-lubitsch-",
+    "title": "Madame DuBarry (Silent Lubitsch)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-21",
+    "time_start": "18:00",
+    "description": "Silent-era Ernst Lubitsch feature screened as part of the Silent Lubitsch repertory series.",
+    "url": "https://filmforum.org/film/madame-dubarry-silent-lubitsch",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-08-david-bowie-movie-star",
+    "title": "David Bowie, Movie Star",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-08",
+    "description": "Repertory series surveying David Bowie's film career, running through Jan 21.",
+    "url": "https://filmforum.org/series/david-bowie-movie-star",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-08-rehearsals-for-a-revolution",
+    "title": "Rehearsals for a Revolution",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-08",
+    "description": "Opening engagement of the documentary Rehearsals for a Revolution.",
+    "url": "https://filmforum.org/film/rehearsals-for-a-revolution",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2.1,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-15-the-red-hangar",
+    "title": "The Red Hangar",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-15",
+    "description": "Opening engagement of The Red Hangar at Film Forum.",
+    "url": "https://filmforum.org/film/the-red-hangar",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-22-iron-boy",
+    "title": "Iron Boy",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-22",
+    "description": "Opening engagement of Iron Boy at Film Forum.",
+    "url": "https://filmforum.org/film/iron-boy",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-22-jacques-tati",
+    "title": "Jacques Tati",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-22",
+    "description": "Repertory series devoted to the films of Jacques Tati, running through Feb 4.",
+    "url": "https://filmforum.org/series/jacques-tati",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.132Z"
+  },
+  {
+    "id": "film-forum-2027-02-05-trial-of-hein",
+    "title": "Trial of Hein",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-02-05",
+    "description": "Opening engagement of Trial of Hein at Film Forum.",
+    "url": "https://filmforum.org/film/trial-of-hein",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.132Z"
+  },
+  {
+    "id": "film-forum-2027-02-19-one-more-time",
+    "title": "One More Time",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-02-19",
+    "description": "Opening engagement of One More Time at Film Forum.",
+    "url": "https://filmforum.org/film/one-more-time",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.132Z"
+  },
+  {
+    "id": "elsewhere-2027-01-22-laylit",
+    "title": "Laylit",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-22",
+    "time_start": "21:00",
+    "description": "Laylit, NYC's celebrated SWANA (Southwest Asian & North African) diaspora dance party, takes over Elsewhere's full venue with Arabic, Persian, and Mediterranean club sounds.",
+    "url": "https://www.elsewhere.club/events/2006307796628",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "diaspora"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.501Z"
+  },
+  {
+    "id": "elsewhere-2027-01-01-new-year-s-day-soul-summit",
+    "title": "New Year's Day: Soul Summit",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-01",
+    "time_start": "23:00",
+    "description": "Brooklyn's long-running Soul Summit sound-system collective brings reggae, soul, and dub selections to ring in the New Year.",
+    "url": "https://www.elsewhere.club/events/2004449764203",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "reggae",
+      "dub"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.500Z"
+  },
+  {
+    "id": "elsewhere-2027-01-08-club-para-so-rave-del-mundo",
+    "title": "Club Paraíso: Rave del Mundo",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-08",
+    "time_start": "22:30",
+    "description": "Club Paraíso's \"Rave del Mundo\" full-venue takeover blends global club sounds with Latin dance rhythms.",
+    "url": "https://www.elsewhere.club/events/2005050995502",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.500Z"
+  },
+  {
+    "id": "morus-2026-12-20-radical-history-walking-tour",
+    "title": "Radical History Walking Tour",
+    "venue_id": "morus",
+    "venue_name": "Museum of Reclaimed Urban Space",
+    "date": "2026-12-20",
+    "time_start": "15:00",
+    "description": "MoRUS's Radical History Walking Tour visits Lower East Side sites of squatting, community gardens, and tenement activism where residents fought gentrification and financial power. Runs weekly every Saturday and Sunday at 3pm.",
+    "url": "https://morusnyc.org/join-our-tours/",
+    "price": "varies",
+    "format": "walk",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.516Z"
   }
 ]
