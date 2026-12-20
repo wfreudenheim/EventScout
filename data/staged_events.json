@@ -5683,5 +5683,224 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-20T08:17:53.953Z"
+  },
+  {
+    "id": "wonderville-2026-12-26-35th-line-clear-3",
+    "title": "35th Line Clear 3",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-26",
+    "time_start": "20:00",
+    "description": "A community arcade tournament/gathering centered on line-clear style games (e.g. Tetris), part of an ongoing series at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/35th-line-clear-3-12-26-26",
+    "format": "other",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.256Z"
+  },
+  {
+    "id": "wonderville-2026-12-20-an-animal-crossing-christmas",
+    "title": "An Animal Crossing Christmas",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-20",
+    "time_start": "14:30",
+    "time_end": "18:00",
+    "description": "A holiday-themed community meetup at the arcade centered on Animal Crossing, with seasonal decor and casual multiplayer play.",
+    "url": "https://www.wonderville.nyc/events/an-animal-crossing-christmas-12-20-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.255Z"
+  },
+  {
+    "id": "wonderville-2026-12-31--the-sopranos-and-undertale-and-also-tor",
+    "title": "「THE SOPRANOS and UNDERTALE and also TORADORA NEW YEAR’S EVE RAVE (Toby Fox and New Jersey Solidarity)」 presented by WEEB ADJACENT",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-31",
+    "time_start": "21:00",
+    "description": "A New Year's Eve rave/party mashing up Sopranos, Undertale, and Toradora references, presented by the Weeb Adjacent collective with a New Jersey Solidarity benefit angle.",
+    "url": "https://www.wonderville.nyc/events/the-sopranos-and-undertale-and-also-toradora-new-years-eve-rave-12-31-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.258Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-05-14-las-nietas-de-non-la-pared-del-ojo",
+    "title": "Las Nietas de Nonó: La Pared del Ojo",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-05-14",
+    "description": "An interdisciplinary, embodied performance/installation work by Puerto Rican duo Las Nietas de Nonó, known for durational pieces engaging memory and colonial history.",
+    "url": "https://abronsartscenter.org/programs/lasnietasdenono",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [
+      "installation"
+    ],
+    "matched_categories": [
+      "Contemporary Art",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.276Z"
+  },
+  {
+    "id": "roulette-2027-01-28-improv-nights-2027-a-tribute-to-derek-ba",
+    "title": "Improv Nights 2027: A Tribute to Derek Bailey Curated by Gabby Fluke-Mogul (Night 1)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-28",
+    "time_start": "20:00",
+    "description": "The fifth annual three-night celebration of the late guitarist Derek Bailey, bringing together master improvisers to perform in his memory.",
+    "url": "https://roulette.org/event/improv-nights-2027-a-tribute-to-derek-bailey-night-1/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.704Z"
+  },
+  {
+    "id": "roulette-2027-01-29-improv-nights-2027-a-tribute-to-derek-ba",
+    "title": "Improv Nights 2027: A Tribute to Derek Bailey Curated by David Watson (Night 2)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-29",
+    "time_start": "20:00",
+    "description": "The fifth annual three-night celebration of the late guitarist Derek Bailey, bringing together master improvisers to perform in his memory.",
+    "url": "https://roulette.org/event/improv-nights-2027-a-tribute-to-derek-bailey-night-2/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.704Z"
+  },
+  {
+    "id": "roulette-2027-01-27-randy-coleman-memorial-concert",
+    "title": "Randy Coleman Memorial Concert",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-27",
+    "time_start": "20:00",
+    "description": "A memorial concert honoring Randolph Coleman, beloved professor of Composition and Music Theory at the Oberlin Conservatory of Music, who passed away in early 2025.",
+    "url": "https://roulette.org/event/randy-coleman-memorial-concert/",
+    "price": "free",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.704Z"
+  },
+  {
+    "id": "architectural-league-2027-01-13-after-hours-distance-edition-tatiana-bil",
+    "title": "After Hours—Distance Edition: Tatiana Bilbao Estudio",
+    "venue_id": "architectural-league",
+    "venue_name": "Architectural League of New York",
+    "date": "2027-01-13",
+    "description": "A virtual studio visit in which Tatiana Bilbao ESTUDIO guides League members through their firm's Mexico City office, discussing their design practice.",
+    "url": "https://archleague.org/event/after-hours-distance-edition-tatiana-bilbao-estudio/",
+    "price": "members only",
+    "format": "tour",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:23.064Z"
+  },
+  {
+    "id": "nyas-2027-04-01-expanding-the-endocrine-landscape-peptid",
+    "title": "Expanding the Endocrine Landscape: Peptide Hormones, Receptors, and the Microbiome",
+    "venue_id": "nyas",
+    "venue_name": "New York Academy of Sciences",
+    "date": "2027-04-01",
+    "description": "A hybrid scientific symposium on peptide hormone signaling, receptors, and the microbiome.",
+    "url": "https://www.nyas.org/shaping-science/events/expanding-the-endocrine-landscape-peptide-hormones-receptors-and-the-microbiome",
+    "price": "free for members",
+    "format": "conference",
+    "interest_score": 3.1,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:23.075Z"
+  },
+  {
+    "id": "white-columns-2027-01-16-looking-back-the-17th-white-columns-annu",
+    "title": "Looking Back / The 17th White Columns Annual, Selected by Mutt Art Review",
+    "venue_id": "white-columns",
+    "venue_name": "White Columns",
+    "date": "2027-01-16",
+    "description": "Annual group exhibition surveying the past year in contemporary art, selected by Mutt Art Review. On view January 16 through February 27, 2027.",
+    "url": "https://whitecolumns.org/exhibitions/2027-the-17th-white-columns-annual-selected-by-mutt-art-review/",
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [
+      "contemporary-art"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:23.466Z"
+  },
+  {
+    "id": "public-records-2027-02-19-new-york-records-and-culture-with-frank-",
+    "title": "New York Records and Culture with Frank Ramos",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-02-19",
+    "time_start": "18:00",
+    "description": "Talk and listening session on New York's record and music culture with Frank Ramos, held Upstairs.",
+    "url": "https://link.dice.fm/wf538559e10d",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:23.484Z"
   }
 ]
