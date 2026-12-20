@@ -560,7 +560,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-16T08:24:14.097Z"
+    "last_checked": "2026-12-20T08:12:58.582Z"
   },
   {
     "id": "bam",
@@ -645,7 +645,7 @@
     "scrape_tier": 2,
     "structured_source": null,
     "generated_scraper": "scrapers/union-docs.ts",
-    "last_checked": "2026-12-20T06:38:27.019Z"
+    "last_checked": "2026-12-20T08:12:58.618Z"
   },
   {
     "id": "whitney",
@@ -1056,7 +1056,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-13T08:12:20.644Z"
+    "last_checked": "2026-12-20T08:12:58.603Z"
   },
   {
     "id": "museum-of-moving-image",
@@ -1085,7 +1085,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-13T08:12:20.625Z"
+    "last_checked": "2026-12-20T08:12:58.590Z"
   },
   {
     "id": "moma",
@@ -1182,7 +1182,7 @@
     "added_by": "manual",
     "status": "active",
     "scrape_notes": "Audit 2026-07: direct node fetch fails (TLS/DNS). Try WebFetch; if that fails too, find alternate source.",
-    "last_checked": "2026-12-13T08:22:44.080Z"
+    "last_checked": "2026-12-20T08:12:58.632Z"
   },
   {
     "id": "the-shed",
@@ -1208,7 +1208,7 @@
     "added_by": "manual",
     "status": "active",
     "scrape_notes": "Sweep 2026-07: queue-it bot wall blocks fetching. Try off-peak or newsletter.",
-    "last_checked": "2026-11-15T08:15:59.246Z"
+    "last_checked": "2026-12-20T08:12:58.638Z"
   },
   {
     "id": "performance-space-ny",
@@ -1678,7 +1678,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-16T08:24:16.956Z"
+    "last_checked": "2026-12-20T08:12:58.625Z"
   },
   {
     "id": "the-stone",
@@ -2249,7 +2249,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-16T08:12:24.957Z"
+    "last_checked": "2026-12-20T08:12:58.610Z"
   },
   {
     "id": "asia-society",
@@ -2771,7 +2771,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-16T08:24:19.875Z"
+    "last_checked": "2026-12-20T08:12:58.594Z"
   },
   {
     "id": "white-columns",
@@ -3341,7 +3341,7 @@
     "relevance_score": 4,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-13T08:12:20.671Z"
+    "last_checked": "2026-12-20T08:12:58.643Z"
   },
   {
     "id": "jalopy-theatre",
@@ -3395,7 +3395,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-16T08:29:29.114Z"
+    "last_checked": "2026-12-20T08:12:58.647Z"
   },
   {
     "id": "summerstage",
@@ -3646,7 +3646,7 @@
     "relevance_score": 2.5,
     "added_by": "aggregator",
     "status": "pending",
-    "last_checked": "2026-12-16T08:12:24.881Z"
+    "last_checked": "2026-12-20T08:12:58.565Z"
   },
   {
     "id": "nublu",
