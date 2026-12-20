@@ -1,45 +1,5 @@
 [
   {
-    "id": "pioneer-works-2026-12-18-son-lux-mmeadows-vines",
-    "title": "Son Lux, mmeadows, Vines",
-    "venue_id": "pioneer-works",
-    "venue_name": "Pioneer Works",
-    "date": "2026-12-18",
-    "description": "Night 1 of 2 nights of performances, alongside a video installation at Pioneer Works in Brooklyn, NY.",
-    "url": "https://www.eventbrite.com/e/son-lux-mmeadows-vines-tickets-1989843845507",
-    "format": "performance",
-    "interest_score": 2.2,
-    "tags": [
-      "installation"
-    ],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-07-24T14:57:54.991Z"
-  },
-  {
-    "id": "pioneer-works-2026-12-19-son-lux-samora-pinderhughes-holland-andr",
-    "title": "Son Lux, Samora Pinderhughes, Holland Andrews",
-    "venue_id": "pioneer-works",
-    "venue_name": "Pioneer Works",
-    "date": "2026-12-19",
-    "description": "Presenting night 2 of 2 nights of performances, alongside a video installation at Pioneer Works in Brooklyn, NY.",
-    "url": "https://www.eventbrite.com/e/son-lux-samora-pinderhughes-holland-andrews-tickets-1989844734165",
-    "format": "performance",
-    "interest_score": 2.2,
-    "tags": [
-      "installation"
-    ],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-07-24T14:57:54.991Z"
-  },
-  {
     "id": "national-sawdust-2027-02-27-peni-candra-rini-jiwa-kala-world-music-i",
     "title": "Peni Candra Rini: Jiwa Kala (World Music Institute)",
     "venue_id": "national-sawdust",
@@ -145,27 +105,6 @@
     "source_agent": "aggregator:wmi",
     "status": "staged",
     "discovered_at": "2026-07-27T15:32:29.545Z"
-  },
-  {
-    "id": "nyu-itp-2026-12-18-itp-ima-winter-show-2026",
-    "title": "ITP/IMA Winter Show 2026",
-    "venue_id": "nyu-itp",
-    "venue_name": "NYU ITP / IMA",
-    "date": "2026-12-18",
-    "description": "Two-day showcase (Dec 18–19) of recent creative interactive projects by students of NYU's ITP/IMA/LowRes programs. Free and open to the public.",
-    "url": "https://tisch.nyu.edu/itp/events/fall-2026/itp-ima-winter-show-2026",
-    "price": "free",
-    "format": "festival",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Art & Technology",
-      "Games & Interactive Art",
-      "Hackerspaces & Creative Tech"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-09-15T14:59:55.121Z"
   },
   {
     "id": "summerstage-2027-05-29-odd-mob",
@@ -562,25 +501,6 @@
     "discovered_at": "2026-10-04T07:29:26.579Z"
   },
   {
-    "id": "participant-inc-2026-12-19-the-janiken-dansen-show-starring-claywom",
-    "title": "The Janiken Dansen Show, starring Claywoman, Erin Markey, and more",
-    "venue_id": "participant-inc",
-    "venue_name": "Participant Inc",
-    "date": "2026-12-19",
-    "time_start": "19:00",
-    "description": "A night of experimental downtown performance and cabaret starring Claywoman, Erin Markey, and others at Participant Inc.",
-    "url": "https://participantinc.org/",
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general) — gallery openings, exhibitions, sculpture, photography"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-04T07:29:26.643Z"
-  },
-  {
     "id": "participant-inc-2026-12-20-the-janiken-dansen-show-starring-claywom",
     "title": "The Janiken Dansen Show, starring Claywoman, Erin Markey, and more",
     "venue_id": "participant-inc",
@@ -799,72 +719,6 @@
     "discovered_at": "2026-10-11T07:36:00.502Z"
   },
   {
-    "id": "participant-inc-2026-12-19-the-janiken-dansen-show-with-special-gue",
-    "title": "The Janiken Dansen Show, with special guest Claywoman",
-    "venue_id": "participant-inc",
-    "venue_name": "Participant Inc",
-    "date": "2026-12-19",
-    "time_start": "19:00",
-    "time_end": null,
-    "description": "Variety performance show starring Claywoman, Erin Markey, and additional guests at Participant Inc.",
-    "url": "https://participantinc.org/seasons/season-25/the-janiken-dansen-show-with-special-guestclaywoman",
-    "price": null,
-    "format": "performance",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-11T07:42:21.118Z"
-  },
-  {
-    "id": "nyu-itp-2026-12-19-itp-ima-winter-show-2026",
-    "title": "ITP/IMA Winter Show 2026",
-    "venue_id": "nyu-itp",
-    "venue_name": "NYU ITP / IMA",
-    "date": "2026-12-19",
-    "description": "Second day of Tisch's biannual two-day showcase of recent creative interactive projects by ITP, IMA, and Low Res students — new media, interactive installation, and emerging-tech work. Free and open to the public.",
-    "url": "https://tisch.nyu.edu/itp/events/fall-2026/itp-ima-winter-show-2026",
-    "price": "free",
-    "format": "festival",
-    "interest_score": 4,
-    "tags": [
-      "new-media",
-      "interactive-installation",
-      "installation"
-    ],
-    "matched_categories": [
-      "Art & technology — generative art, creative coding, new media, interactive installation",
-      "Games & interactive art, game design, VR/AR",
-      "Art & Technology",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-14T07:25:11.207Z"
-  },
-  {
-    "id": "creative-time-2026-12-17-consejos-de-las-estrellas",
-    "title": "Consejos de las Estrellas",
-    "venue_id": "creative-time",
-    "venue_name": "Creative Time",
-    "date": "2026-12-17",
-    "description": "A new site-specific public art commission by Guadalupe Maravilla, on view at Synod Hall at the Cathedral of St. John the Divine, December 17, 2026 through February 7, 2027.",
-    "url": "https://creativetime.org/projects/guadalupe-maravilla-consejos-de-las-estrellas/",
-    "price": "free",
-    "format": "gallery",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general) — gallery openings, exhibitions, sculpture, photography"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-14T07:25:55.523Z"
-  },
-  {
     "id": "world-music-institute-2027-01-23-caama-ameixeiras",
     "title": "Caamañó&Ameixeiras",
     "venue_id": "world-music-institute",
@@ -964,24 +818,6 @@
     "discovered_at": "2026-10-21T07:34:34.995Z"
   },
   {
-    "id": "danspace-project-2026-12-18-juliette-mapp-vicky-shick",
-    "title": "Juliette Mapp + Vicky Shick",
-    "venue_id": "danspace-project",
-    "venue_name": "Danspace Project",
-    "date": "2026-12-18",
-    "description": "A shared evening of new choreographic work by Juliette Mapp and Vicky Shick at Danspace Project, running December 18-19.",
-    "url": "https://danspaceproject.org/calendar/fw2026-mapp-shick/",
-    "format": "performance",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Embodied/site-specific work"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-21T07:34:35.675Z"
-  },
-  {
     "id": "the-drawing-center-2027-01-24-form-shadow-motion-selections-from-the-b",
     "title": "Form, Shadow, Motion: Selections from the Burger Collection, Hong Kong",
     "venue_id": "the-drawing-center",
@@ -998,24 +834,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-10-21T07:34:36.408Z"
-  },
-  {
-    "id": "onassis-onx-2026-12-18-3etv-on-somerset-house-studios",
-    "title": "3ETV on Somerset House Studios",
-    "venue_id": "onassis-onx",
-    "venue_name": "Onassis ONX",
-    "date": "2026-12-18",
-    "description": "A bespoke 9-channel TV station curated and produced by Somerset House Studios, developed in collaboration with HEK, M+, Onassis ONX and Pioneer Works, broadcasting online from Oct 12 through Dec 18, 2026.",
-    "url": "https://www.onx.studio/onx-programming/3etv",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Art & Technology"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-25T07:23:13.828Z"
   },
   {
     "id": "nyas-2027-03-24-neuroimmunology-and-autoimmunity-from-me",
@@ -1072,45 +890,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-10-28T07:18:41.614Z"
-  },
-  {
-    "id": "danspace-project-2026-12-19-draftwork-iliana-penichet-ram-rez-joel-w",
-    "title": "DRAFTWORK: Iliana Penichet-Ramírez + Joel Watson",
-    "venue_id": "danspace-project",
-    "venue_name": "Danspace Project",
-    "date": "2026-12-19",
-    "description": "A Draftwork showing (works-in-progress) by choreographers Iliana Penichet-Ramírez and Joel Watson, presented by Danspace Project at St. Mark's Church.",
-    "url": "https://danspaceproject.org/calendar/draftwork-dec-fw26/",
-    "format": "performance",
-    "interest_score": 5,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-28T07:19:24.432Z"
-  },
-  {
-    "id": "national-sawdust-2026-12-16-national-sawdust-presents-silkroad-up-cl",
-    "title": "National Sawdust Presents: Silkroad Up-Close Featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan",
-    "venue_id": "national-sawdust",
-    "venue_name": "National Sawdust",
-    "date": "2026-12-16",
-    "description": "An intimate Silkroad Ensemble showcase featuring kora player Yacouba Sissoko with cellist Mike Block, and Celtic harpist Maeve Gilchrist with flutist Seamus Egan, tracing global musical lineages and traditions.",
-    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilchrist-and-seamus-egan",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [
-      "global-music",
-      "kora"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-10-28T07:25:32.885Z"
   },
   {
     "id": "national-sawdust-2027-01-13-national-sawdust-presents-silkroad-up-cl",
@@ -1399,27 +1178,6 @@
     "discovered_at": "2026-11-01T07:19:46.536Z"
   },
   {
-    "id": "film-forum-2026-12-16-to-hold-a-mountain",
-    "title": "To Hold a Mountain",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-12-16",
-    "description": "Theatrical opening of the documentary To Hold a Mountain.",
-    "url": "https://filmforum.org/film/to-hold-a-mountain",
-    "format": "screening",
-    "interest_score": 2.1,
-    "tags": [
-      "documentary"
-    ],
-    "matched_categories": [
-      "Film & cinema (general)",
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-01T07:20:59.079Z"
-  },
-  {
     "id": "national-sawdust-2027-04-28-national-sawdust-presents-silkroad-up-cl",
     "title": "National Sawdust Presents: Silkroad Up-Close Featuring Shane Shanahan Quartet and Edward Pérez Trio with Guest Mahya Hamedi",
     "venue_id": "national-sawdust",
@@ -1474,46 +1232,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-01T07:29:50.219Z"
-  },
-  {
-    "id": "issue-project-room-2026-12-19-leila-bordreuil-numinosum",
-    "title": "Leila Bordreuil: Numinosum",
-    "venue_id": "issue-project-room",
-    "venue_name": "Issue Project Room",
-    "date": "2026-12-19",
-    "time_start": "20:00",
-    "description": "French cellist/composer Leila Bordreuil leads an ensemble treating resonance as the primary instrument, closing ISSUE's 20th-anniversary Artists-in-Residence season with collective deep listening.",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-04T07:17:15.466Z"
-  },
-  {
-    "id": "public-records-2026-12-19-dos-santos",
-    "title": "Dos Santos",
-    "venue_id": "public-records",
-    "venue_name": "Public Records",
-    "date": "2026-12-19",
-    "time_start": "19:00",
-    "description": "A live performance by Latin psych/cumbia band Dos Santos at Public Records's Sound Room.",
-    "url": "https://link.dice.fm/nf2c2c423652",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [
-      "cumbia"
-    ],
-    "matched_categories": [
-      "World music & global traditions",
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-04T07:33:55.883Z"
   },
   {
     "id": "sfpc-2027-01-17-play-and-pedagogy",
@@ -1579,60 +1297,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-08T08:22:17.878Z"
-  },
-  {
-    "id": "white-columns-2026-12-19-marc-hundley-satellites-are-out-tonight",
-    "title": "Marc Hundley: SATELLITES ARE OUT TONIGHT",
-    "venue_id": "white-columns",
-    "venue_name": "White Columns",
-    "date": "2026-12-19",
-    "description": "Exhibition of new work by Marc Hundley at White Columns, on view November 7 through December 19, 2026.",
-    "url": "https://whitecolumns.org/exhibitions/marc-hundley/",
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-08T08:32:09.371Z"
-  },
-  {
-    "id": "white-columns-2026-12-19-claire-watson-re-assembled",
-    "title": "Claire Watson: Re-Assembled",
-    "venue_id": "white-columns",
-    "venue_name": "White Columns",
-    "date": "2026-12-19",
-    "description": "Exhibition of new work by Claire Watson at White Columns, on view November 7 through December 19, 2026.",
-    "url": "https://whitecolumns.org/exhibitions/claire-watson/",
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-08T08:32:09.373Z"
-  },
-  {
-    "id": "white-columns-2026-12-19-shop-artists-who-do-shirts",
-    "title": "SHOP: Artists Who Do Shirts",
-    "venue_id": "white-columns",
-    "venue_name": "White Columns",
-    "date": "2026-12-19",
-    "description": "Group exhibition/shop of artist-made shirts at White Columns, on view November 7 through December 19, 2026.",
-    "url": "https://whitecolumns.org/exhibitions/shop-artists-who-do-shirts/",
-    "format": "gallery",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-08T08:32:09.373Z"
   },
   {
     "id": "interference-archive-2027-01-31-call-and-response-songbooks-to-power-the",
@@ -1793,48 +1457,6 @@
     "discovered_at": "2026-11-11T08:31:11.135Z"
   },
   {
-    "id": "film-at-lincoln-center-2026-12-18-la-gradiva-q-a-with-director-marine-atla",
-    "title": "La Gradiva: Q&A with director Marine Atlan",
-    "venue_id": "film-at-lincoln-center",
-    "venue_name": "Film at Lincoln Center",
-    "date": "2026-12-18",
-    "time_start": "18:00",
-    "time_end": null,
-    "description": "Director Marine Atlan discusses her acclaimed feature debut La Gradiva, which follows a group of French teenagers on a high school trip to Naples, in a post-screening Q&A at its NYFF64 opening.",
-    "url": "",
-    "price": "varies",
-    "format": "talk",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:15:59.124Z"
-  },
-  {
-    "id": "film-at-lincoln-center-2026-12-19-la-gradiva-q-a-with-director-marine-atla",
-    "title": "La Gradiva: Q&A with director Marine Atlan",
-    "venue_id": "film-at-lincoln-center",
-    "venue_name": "Film at Lincoln Center",
-    "date": "2026-12-19",
-    "time_start": "15:00",
-    "time_end": null,
-    "description": "Second post-screening Q&A session with director Marine Atlan on her feature debut La Gradiva.",
-    "url": "",
-    "price": "varies",
-    "format": "talk",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:15:59.124Z"
-  },
-  {
     "id": "the-kitchen-2027-01-21-steffani-jemison-flight-theater-performa",
     "title": "Steffani Jemison: Flight Theater (performance series)",
     "venue_id": "the-kitchen",
@@ -1927,50 +1549,6 @@
     "discovered_at": "2026-11-15T08:17:26.090Z"
   },
   {
-    "id": "wendys-subway-2026-12-17-writing-club-at-home-with-zoe-imani-shar",
-    "title": "Writing Club at Home with Zoe Imani Sharpe: On Cuts",
-    "venue_id": "wendys-subway",
-    "venue_name": "Wendy's Subway",
-    "date": "2026-12-17",
-    "time_start": "19:00",
-    "time_end": "20:30",
-    "description": "Online writing session focusing on works by Sky Hopinka, Gordon Matta-Clark, and Betye Saar, exploring gesture, intimacy, and architecture.",
-    "url": "https://www.wendyssubway.com",
-    "price": "varies",
-    "format": "workshop",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:18:18.506Z"
-  },
-  {
-    "id": "center-for-book-arts-2026-12-16-hanji-here",
-    "title": "Hanji, Here",
-    "venue_id": "center-for-book-arts",
-    "venue_name": "Center for Book Arts",
-    "date": "2026-12-16",
-    "time_start": "18:00",
-    "description": "A book talk by artist Aimee Lee on hanji, traditional Korean handmade paper, and its contemporary art applications.",
-    "url": "https://shop.centerforbookarts.org/products/curatorial-walkthrough-of-paper-cuts-copy",
-    "price": "varies",
-    "format": "talk",
-    "interest_score": 2.2,
-    "tags": [
-      "contemporary-art"
-    ],
-    "matched_categories": [
-      "Language & Culture",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:24:54.657Z"
-  },
-  {
     "id": "printed-matter-2027-01-21-risolab-talks-vol-6-jia-sung",
     "title": "RisoLAB Talks Vol. 6: Jia Sung",
     "venue_id": "printed-matter",
@@ -2010,51 +1588,6 @@
     "discovered_at": "2026-11-15T08:27:46.517Z"
   },
   {
-    "id": "elsewhere-2026-12-18-shabe-yalda-with-club-joon",
-    "title": "Shabe Yalda with Club Joon",
-    "venue_id": "elsewhere",
-    "venue_name": "Elsewhere",
-    "date": "2026-12-18",
-    "time_start": "22:30",
-    "description": "A celebration of Shabe Yalda (Persian Winter Solstice Night) presented by Club Joon, featuring music rooted in Persian and Iranian diaspora culture.",
-    "url": "https://www.elsewhere.club/events/2004089579882",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "diaspora"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions",
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:31:18.869Z"
-  },
-  {
-    "id": "elsewhere-2026-12-18-combo-chimbita-10-year-anniversary-w-yas",
-    "title": "Combo Chimbita - 10 Year Anniversary w/ Yasser Tejeda, Discolocas",
-    "venue_id": "elsewhere",
-    "venue_name": "Elsewhere",
-    "date": "2026-12-18",
-    "time_start": "19:00",
-    "description": "Colombian psychedelic cumbia band Combo Chimbita celebrates its 10th anniversary at Elsewhere, joined by Dominican guitarist Yasser Tejeda and Discolocas.",
-    "url": "https://www.elsewhere.club/events/2004442030070",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "cumbia"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:31:18.870Z"
-  },
-  {
     "id": "the-brick-2027-01-14-the-exponential-festival-i-prefer-to-die",
     "title": "The Exponential Festival: I Prefer To Die In This Moment",
     "venue_id": "the-brick",
@@ -2074,26 +1607,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-15T08:31:18.890Z"
-  },
-  {
-    "id": "recess-art-2026-12-19-iron-palm-wine-koneh-pelawoe",
-    "title": "Iron + Palm Wine: Koneh Pelawoe",
-    "venue_id": "recess-art",
-    "venue_name": "Recess",
-    "date": "2026-12-19",
-    "description": "An on-view exhibition by YATTA at Recess, running November 11 through December 19, 2026, drawing on Liberian cultural tradition and material practice.",
-    "url": "https://www.recessart.org/projects/613-iron-palm-wine-koneh-pelawoe",
-    "price": "free",
-    "format": "gallery",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art",
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-15T08:32:06.895Z"
   },
   {
     "id": "terraza-7-2026-12-20-max-pollak-the-rumbatap-jam",
@@ -2315,26 +1828,6 @@
     "discovered_at": "2026-11-18T08:30:14.849Z"
   },
   {
-    "id": "elsewhere-2026-12-19-perreo-intenso-noche-buena",
-    "title": "Perreo Intenso: Noche Buena",
-    "venue_id": "elsewhere",
-    "venue_name": "Elsewhere",
-    "date": "2026-12-19",
-    "time_start": "22:30",
-    "description": "A Noche Buena-themed reggaetón and perreo dance party.",
-    "url": "https://www.elsewhere.club/events/2004433123430",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-18T08:33:14.480Z"
-  },
-  {
     "id": "pioneer-works-2027-02-06-tara-clerkin-trio",
     "title": "Tara Clerkin Trio",
     "venue_id": "pioneer-works",
@@ -2351,63 +1844,6 @@
     "source_agent": "aggregator:eventbrite",
     "status": "staged",
     "discovered_at": "2026-11-22T08:13:49.328Z"
-  },
-  {
-    "id": "recess-art-2026-12-18-black-wander-a-reading-with-camille-t-du",
-    "title": "Black Wander: A Reading with Camille T. Dungy & Patricia Spears Jones",
-    "venue_id": "recess-art",
-    "venue_name": "Recess",
-    "date": "2026-12-18",
-    "description": "The groundbreaking anthology edited by Camille T. Dungy Black Nature: Four Centuries of African American Nature Poetry (UGA, 2009)",
-    "url": "https://www.eventbrite.com/e/black-wander-a-reading-with-camille-t-dungy-patricia-spears-jones-tickets-2005057405675",
-    "format": "reading",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Climate & Environment"
-    ],
-    "source_agent": "aggregator:eventbrite",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:13:49.342Z"
-  },
-  {
-    "id": "culturehub-2026-12-17-livestream-allegra-and-the-cello-in-move",
-    "title": "LIVESTREAM | Allegra and the Cello, In Movements",
-    "venue_id": "culturehub",
-    "venue_name": "CultureHub",
-    "date": "2026-12-17",
-    "time_start": null,
-    "time_end": null,
-    "description": "CultureHub's monthly livestream of a La MaMa production, broadcast using CultureHub's own broadcasting tool, the CultureHub Broadcaster.",
-    "url": "https://culturehub.org/events/allegra-and-the-cello-in-movements",
-    "price": null,
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Art & technology, generative art, creative coding, new media, interactive installation"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:02.562Z"
-  },
-  {
-    "id": "la-mama-2026-12-17-allegra-the-cello-in-movements-new-opera",
-    "title": "Allegra & The Cello, In Movements (new opera, streaming)",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-12-17",
-    "time_start": "19:30",
-    "description": "A new opera by Catherine Filloux (libretto) and Julia Schwartz (music) about the first female doctor to take the opera stage, set in the tense days before a high-stakes trial. Streamed live from La MaMa.",
-    "format": "performance",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:19:15.784Z"
   },
   {
     "id": "drom-2027-03-25-farah-siraj",
@@ -2559,24 +1995,6 @@
     "discovered_at": "2026-11-22T08:26:00.864Z"
   },
   {
-    "id": "architectural-league-2026-12-17-design-work-in-the-city-a-listening-sess",
-    "title": "Design Work in the City: A Listening Session with the Department of Cultural Affairs",
-    "venue_id": "architectural-league",
-    "venue_name": "Architectural League of New York",
-    "date": "2026-12-17",
-    "description": "A listening session with NYC Department of Cultural Affairs Commissioner Diya Vij, organized with the Public Design Alliance, on design work in the city.",
-    "url": "https://archleague.org/event/design-work-in-the-city/",
-    "format": "talk",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:26:29.192Z"
-  },
-  {
     "id": "nyas-2027-05-06-2027-annual-symposium-for-the-leon-levy-",
     "title": "2027 Annual Symposium for the Leon Levy Scholarships in Neuroscience",
     "venue_id": "nyas",
@@ -2637,25 +2055,6 @@
     "discovered_at": "2026-11-22T08:26:29.203Z"
   },
   {
-    "id": "bard-graduate-center-2026-12-17-gallery-tour-goddesses-in-the-machine-fa",
-    "title": "Gallery Tour: Goddesses in the Machine: Fashion...",
-    "venue_id": "bard-graduate-center",
-    "venue_name": "Bard Graduate Center",
-    "date": "2026-12-17",
-    "description": "Guided gallery tour of the exhibition \"Goddesses in the Machine: Fashion...\" at Bard Graduate Center.",
-    "url": "https://www.bgc.bard.edu/events/1656/17-dec-2026-gallery-tour",
-    "format": "tour",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Art & technology",
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:26:29.215Z"
-  },
-  {
     "id": "elsewhere-2026-12-26-disco-tehran-end-of-year-party",
     "title": "Disco Tehran - End of Year Party",
     "venue_id": "elsewhere",
@@ -2712,65 +2111,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-22T08:31:08.672Z"
-  },
-  {
-    "id": "film-forum-2026-12-18-accident-joseph-losey-",
-    "title": "ACCIDENT (Joseph Losey)",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-12-18",
-    "description": "A repertory run of Joseph Losey's British drama Accident, screening December 18-24.",
-    "url": "https://filmforum.org/film/accident-2026",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:31:12.584Z"
-  },
-  {
-    "id": "la-mama-2026-12-17-allegra-the-cello-in-movements-a-new-ope",
-    "title": "Allegra & the Cello, In Movements, a New Opera",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-12-17",
-    "time_start": "19:30",
-    "time_end": null,
-    "description": "A new opera streamed live from La MaMa on December 17 at 7:30pm Eastern Time.",
-    "url": "https://lamama.org/allegra-the-cello-in-movements/",
-    "price": null,
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary art (general)"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:31:24.325Z"
-  },
-  {
-    "id": "nitehawk-2026-12-16-the-most-wonderful-time-holiday-shorts-p",
-    "title": "The Most Wonderful Time: Holiday Shorts Program w/ Q&A",
-    "venue_id": "nitehawk",
-    "venue_name": "Nitehawk Cinema",
-    "date": "2026-12-16",
-    "description": "A collection of six Christmas and family-themed short films by award-winning filmmakers, followed by a Q&A with the filmmakers.",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [
-      "short-film"
-    ],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:12:03.909Z"
   },
   {
     "id": "the-sultan-room-2027-04-17-r-evolve-festival-inaugural-edition-",
@@ -2837,26 +2177,6 @@
     "discovered_at": "2026-11-25T08:22:26.302Z"
   },
   {
-    "id": "roulette-2026-12-17-ka-baird-chris-ryan-williams-enthalpy-re",
-    "title": "Ka Baird & Chris Ryan Williams \"Enthalpy\" Record Release // Leila Bordreuil & Luke Stewart",
-    "venue_id": "roulette",
-    "venue_name": "Roulette",
-    "date": "2026-12-17",
-    "time_start": "20:00",
-    "description": "Ka Baird and Chris Ryan Williams celebrate their first duo album on Outside Time Records, opened by an improvised cello and bass duo from Leila Bordreuil and Luke Stewart.",
-    "url": "https://roulette.org/event/ka-baird-chris-ryan-williams-leila-bordreuil-luke-stewart/",
-    "price": "$25",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-25T08:22:59.375Z"
-  },
-  {
     "id": "danspace-project-2027-01-14-malcolm-x-betts-fly-baby-fly",
     "title": "Malcolm-X Betts: Fly Baby Fly",
     "venue_id": "danspace-project",
@@ -2873,27 +2193,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-25T08:27:36.801Z"
-  },
-  {
-    "id": "film-at-lincoln-center-2026-12-17-marine-atlan-in-person-la-gradiva-q-a",
-    "title": "Marine Atlan in Person: La Gradiva Q&A",
-    "venue_id": "film-at-lincoln-center",
-    "venue_name": "Film at Lincoln Center",
-    "date": "2026-12-17",
-    "time_start": "18:30",
-    "time_end": null,
-    "description": "Director Marine Atlan in person for a Q&A following her feature debut La Gradiva, an NYFF64 Main Slate selection.",
-    "url": "https://www.filmlinc.org",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:14:36.213Z"
   },
   {
     "id": "columbia-gsapp-2027-02-05-columbia-gsapp-world-conference-on-housi",
@@ -2919,26 +2218,6 @@
     "discovered_at": "2026-11-29T08:14:36.249Z"
   },
   {
-    "id": "e-flux-2026-12-17-fault-lines-films-from-the-9th-edition-o",
-    "title": "Fault Lines: Films from the 9th Edition of the Lubumbashi Biennale",
-    "venue_id": "e-flux",
-    "venue_name": "e-flux",
-    "date": "2026-12-17",
-    "time_start": "18:00",
-    "description": "A film program presenting works from the 9th edition of the Lubumbashi Biennale, organized with international collaborators as part of e-flux's symposia and screening series.",
-    "url": "https://www.e-flux.com/events/6783409/fault-lines-films-from-the-9th-edition-of-the-lubumbashi-biennale/",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:15:43.354Z"
-  },
-  {
     "id": "public-records-2027-02-10-shane-parish-autechre-guitar-",
     "title": "Shane Parish – 'Autechre Guitar'",
     "venue_id": "public-records",
@@ -2961,26 +2240,6 @@
     "discovered_at": "2026-11-29T08:18:40.679Z"
   },
   {
-    "id": "roulette-2026-12-18-aacm-nyc-celebrating-61-years-of-creativ",
-    "title": "AACM NYC: Celebrating 61 Years of Creative Music with Thurman Barker, The Rhythm Method, Noah Barker, and David Virelles",
-    "venue_id": "roulette",
-    "venue_name": "Roulette",
-    "date": "2026-12-18",
-    "time_start": "20:00",
-    "description": "One of the longest-standing musicians' associations in the United States celebrates 61 years of fostering creative music.",
-    "url": "https://roulette.org/event/aacm-celebrating-61-years-of-creative-music-2/",
-    "price": "$35",
-    "format": "music",
-    "interest_score": 2.5,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:20:16.582Z"
-  },
-  {
     "id": "national-sawdust-2027-04-28-national-sawdust-presents-silkroad-up-cl",
     "title": "National Sawdust Presents: Silkroad Up-Close featuring Shane Shanahan Quartet and Edward Perez Trio with guest Mahya Hamedi",
     "venue_id": "national-sawdust",
@@ -2998,25 +2257,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:20:16.606Z"
-  },
-  {
-    "id": "white-columns-2026-12-19-a-closing-event-holiday-party-",
-    "title": "A Closing Event & Holiday Party!",
-    "venue_id": "white-columns",
-    "venue_name": "White Columns",
-    "date": "2026-12-19",
-    "time_start": "16:00",
-    "description": "Closing event and holiday party for the Marc Hundley and Claire Watson exhibitions, featuring a talk between Marc Hundley and Collier Schorr moderated by Matthew Higgs, followed by drinks and refreshments.",
-    "url": "https://whitecolumns.org/exhibitions/marc-hundley/",
-    "format": "talk",
-    "interest_score": 2.5,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-29T08:23:08.188Z"
   },
   {
     "id": "green-wood-2026-12-20-rest-in-pace-winter-solstice",
@@ -3057,23 +2297,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-11-29T08:24:30.206Z"
-  },
-  {
-    "id": "nitehawk-2026-12-16-carol-w-drag-pre-show-",
-    "title": "Carol (w/ drag pre-show)",
-    "venue_id": "nitehawk",
-    "venue_name": "Nitehawk Cinema",
-    "date": "2026-12-16",
-    "description": "Miss Malice Presents a holiday drag show ahead of a screening of Todd Haynes' Carol.",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:14:13.755Z"
   },
   {
     "id": "nitehawk-2026-12-31-the-shining",
@@ -3153,28 +2376,6 @@
     "discovered_at": "2026-12-02T08:14:13.840Z"
   },
   {
-    "id": "wave-farm-2026-12-18-sovereign-sound-systems-embodied-practic",
-    "title": "Sovereign Sound Systems: Embodied Practices",
-    "venue_id": "wave-farm",
-    "venue_name": "Wave Farm",
-    "date": "2026-12-18",
-    "time_start": "15:00",
-    "time_end": "16:00",
-    "description": "Episode exploring Indigenous approaches to experimental sound, poetry, and field recording with works by January Rogers, Jeneen Frei Njootli, Edzi'u, RUTMEAT, Layli Long Soldier, and John Hill.",
-    "format": "other",
-    "interest_score": 3,
-    "tags": [
-      "field-recording"
-    ],
-    "matched_categories": [
-      "Sound & Music",
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:14:13.853Z"
-  },
-  {
     "id": "wave-farm-2026-12-20-while-the-crash-of-collapsing-walls-soun",
     "title": "while the crash of collapsing walls sounds in our ears",
     "venue_id": "wave-farm",
@@ -3196,25 +2397,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-02T08:14:13.853Z"
-  },
-  {
-    "id": "wave-farm-2026-12-18-wave-farm-holiday-party",
-    "title": "Wave Farm Holiday Party",
-    "venue_id": "wave-farm",
-    "venue_name": "Wave Farm",
-    "date": "2026-12-18",
-    "time_start": "19:00",
-    "time_end": "21:00",
-    "description": "Holiday party at the Wave Farm Catskill studio with a live DJ set from SVB, live broadcast, and the experimental radio community.",
-    "format": "performance",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:14:13.852Z"
   },
   {
     "id": "amant-2027-01-22-ciccio-the-grid",
@@ -3279,46 +2461,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-02T08:21:07.961Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-19-ec-george-landow-aka-owen-land",
-    "title": "EC: George Landow, aka Owen Land",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-19",
-    "time_start": "16:15",
-    "description": "An Essential Cinema program devoted to the structuralist and conceptually playful films of George Landow (Owen Land).",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62244",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema",
-      "Experimental animation, video art, moving image, game engine cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:21:07.979Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-19-ec-l-ger-murphy-picabia-clair-man-ray-du",
-    "title": "EC: Léger & Murphy / Picabia & Clair / Man Ray & Duchamp",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-19",
-    "time_start": "20:15",
-    "description": "An Essential Cinema program of early 20th-century avant-garde film collaborations between modernist painters and filmmakers, including Fernand Léger, Francis Picabia, and Man Ray.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62247",
-    "format": "screening",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Film & cinema — repertory, experimental, horror, documentary, Southeast Asian cinema",
-      "Experimental animation, video art, moving image, game engine cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-02T08:21:07.979Z"
   },
   {
     "id": "anthology-film-archives-2026-12-20-mono-no-aware-xx-redux-program",
@@ -3403,24 +2545,6 @@
     "discovered_at": "2026-12-06T08:14:03.066Z"
   },
   {
-    "id": "film-at-lincoln-center-2026-12-17-la-gradiva-nyff64-selection-with-marine-",
-    "title": "La Gradiva (NYFF64 selection, with Marine Atlan in person)",
-    "venue_id": "film-at-lincoln-center",
-    "venue_name": "Film at Lincoln Center",
-    "date": "2026-12-17",
-    "time_start": "18:30",
-    "description": "NY premiere engagement of Marine Atlan's acclaimed feature debut about French teenagers on a school trip to Naples, with the director in person for Q&As over opening weekend.",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:14:03.132Z"
-  },
-  {
     "id": "union-docs-2027-01-22-re-enactment-finding-possibility-in-reco",
     "title": "Re/enactment: Finding Possibility in Recollection",
     "venue_id": "union-docs",
@@ -3498,26 +2622,6 @@
     "discovered_at": "2026-12-06T08:15:55.057Z"
   },
   {
-    "id": "maysles-documentary-center-2026-12-18-a-people-s-holiday-mill-in-i-love-booste",
-    "title": "A People's Holiday: Mill-In + I Love Boosters",
-    "venue_id": "maysles-documentary-center",
-    "venue_name": "Maysles Documentary Center",
-    "date": "2026-12-18",
-    "description": "A double bill of documentary shorts, Mill-In and I Love Boosters, pairing labor-organizing history with stories of consumer resistance and shoplifting, at Maysles Documentary Center.",
-    "url": "https://www.maysles.org/calendar/shoplifting-the-revolution-mill-in-boosters",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [
-      "documentary"
-    ],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:16:00.067Z"
-  },
-  {
     "id": "brooklyn-rail-2027-01-25-the-new-social-environment-1423-abigail-",
     "title": "The New Social Environment #1423: Abigail Lucien — Blood of the Earth",
     "venue_id": "brooklyn-rail",
@@ -3534,29 +2638,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-06T08:17:52.698Z"
-  },
-  {
-    "id": "national-sawdust-2026-12-16-national-sawdust-and-new-sounds-live-pre",
-    "title": "National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Egan",
-    "venue_id": "national-sawdust",
-    "venue_name": "National Sawdust",
-    "date": "2026-12-16",
-    "time_start": "19:30",
-    "description": "An intimate Silkroad Ensemble showcase pairing Malian griot kora player Yacouba Sissoko with cellist Mike Block, and Celtic harpist Maeve Gilchrist with Irish flutist Seamus Egan, tracing global musical lineages.",
-    "url": "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilchrist-and-seamus-egan",
-    "format": "music",
-    "interest_score": 5,
-    "tags": [
-      "global-music",
-      "griot",
-      "kora"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:21:20.920Z"
   },
   {
     "id": "national-sawdust-2027-01-13-national-sawdust-and-new-sounds-live-pre",
@@ -3943,25 +3024,6 @@
     "discovered_at": "2026-12-06T08:21:22.075Z"
   },
   {
-    "id": "participant-inc-2026-12-19-the-janiken-dansen-show-starring-claywor",
-    "title": "The Janiken Dansen Show, Starring Clayworman, Erin Markey, and More",
-    "venue_id": "participant-inc",
-    "venue_name": "Participant Inc",
-    "date": "2026-12-19",
-    "time_start": "19:00",
-    "description": "A night of performance hosted by Janiken Dansen featuring Clayworman (Claywoman), Erin Markey, and additional guests.",
-    "url": "https://participantinc.org/seasons/season-25/the-janiken-dansen-show-with-special-guestclaywoman",
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:28:42.312Z"
-  },
-  {
     "id": "participant-inc-2026-12-20-the-janiken-dansen-show-starring-claywor",
     "title": "The Janiken Dansen Show, Starring Clayworman, Erin Markey, and More",
     "venue_id": "participant-inc",
@@ -3981,45 +3043,6 @@
     "discovered_at": "2026-12-06T08:28:42.312Z"
   },
   {
-    "id": "recess-art-2026-12-18-yatta-iron-palm-wine-koneh-pelawoe",
-    "title": "YATTA: Iron + Palm Wine: Koneh Pelawoe",
-    "venue_id": "recess-art",
-    "venue_name": "Recess",
-    "date": "2026-12-18",
-    "description": "Exhibition by artist YATTA exploring Liberian iron and palm-wine traditions, on view at Recess through December 18.",
-    "url": "https://www.recessart.org/projects/613-iron-palm-wine-koneh-pelawoe",
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:28:42.325Z"
-  },
-  {
-    "id": "recess-art-2026-12-18-black-wander-a-reading-with-camille-t-du",
-    "title": "Black Wander: A Reading with Camille T. Dungy, Marilyn Nelson, & Patricia Spears Jones",
-    "venue_id": "recess-art",
-    "venue_name": "Recess",
-    "date": "2026-12-18",
-    "time_start": "18:00",
-    "time_end": "21:00",
-    "description": "A poetry reading at Recess featuring Camille T. Dungy, Marilyn Nelson, and Patricia Spears Jones.",
-    "url": "https://www.recessart.org/events/649-black-wander-a-reading-with-camille-t-dungy-marilyn-nelson-patricia-spears-jones",
-    "format": "reading",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Climate & Environment"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:28:42.324Z"
-  },
-  {
     "id": "jack-arts-2027-01-14-sarah-k-finn-the-right-thing-to-be-doing",
     "title": "Sarah K Finn: The Right Thing to Be Doing",
     "venue_id": "jack-arts",
@@ -4036,60 +3059,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-06T08:28:42.832Z"
-  },
-  {
-    "id": "terraza-7-2026-12-17-the-pedro-giraudo-quartet-contemporary-t",
-    "title": "The Pedro Giraudo Quartet — Contemporary Tango | First Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-17",
-    "description": "The Pedro Giraudo Quartet performs contemporary tango compositions rooted in the Argentine tradition.",
-    "url": "https://www.terraza7.com/detalles-y-registro/the-pedro-giraudo-quartet-contemporary-tango-first-set-10",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:28:42.864Z"
-  },
-  {
-    "id": "terraza-7-2026-12-17-the-pedro-giraudo-quartet-contemporary-t",
-    "title": "The Pedro Giraudo Quartet — Contemporary Tango | Second Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-17",
-    "description": "Second set of The Pedro Giraudo Quartet's contemporary tango program rooted in the Argentine tradition.",
-    "url": "https://www.terraza7.com/detalles-y-registro/the-pedro-giraudo-quartet-contemporary-tango-second-set-10",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:28:42.865Z"
-  },
-  {
-    "id": "film-forum-2026-12-18-accident",
-    "title": "Accident",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-12-18",
-    "description": "Theatrical run opens for Joseph Losey's Accident.",
-    "url": "https://filmforum.org/film/accident-2026",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:28:43.318Z"
   },
   {
     "id": "film-forum-2026-12-25-trouble-in-paradise-35mm-",
@@ -4126,25 +3095,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-06T08:28:43.318Z"
-  },
-  {
-    "id": "elsewhere-2026-12-19-lpr-presents-son-lux-friends",
-    "title": "LPR Presents: Son Lux & Friends",
-    "venue_id": "elsewhere",
-    "venue_name": "Elsewhere",
-    "date": "2026-12-19",
-    "time_start": "19:00",
-    "description": "Experimental art-rock/electronic act Son Lux, known for genre-blending film scoring work, performs with friends at The Hall.",
-    "url": "https://www.elsewhere.club/events/2006005649899",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:28:43.372Z"
   },
   {
     "id": "elsewhere-2027-01-09-hellotones-el-hijo-de-pueblayork-",
@@ -4296,23 +3246,6 @@
     "discovered_at": "2026-12-09T08:12:19.203Z"
   },
   {
-    "id": "la-mama-2026-12-16-holiday-on-ice-poetry-electric-live-mag",
-    "title": "Holiday On Ice: Poetry Electric & Live Mag",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-12-16",
-    "description": "Poetry and performance event at La MaMa.",
-    "format": "reading",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-09T08:12:19.203Z"
-  },
-  {
     "id": "vera-list-center-2027-01-13-teju-cole-borders-portals-and-the-imposs",
     "title": "Teju Cole: Borders, Portals, and the Impossible Image (AICA-USA Kippy Stroud Distinguished Critic Lecture)",
     "venue_id": "vera-list-center",
@@ -4393,46 +3326,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-09T08:19:36.468Z"
-  },
-  {
-    "id": "wonderville-2026-12-17-wordhack-feat-blake-andrews-cecilia-d-an",
-    "title": "WordHack feat. Blake Andrews, Cecilia D'Anastasio and The Open Projector",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-17",
-    "time_start": "19:00",
-    "time_end": "22:00",
-    "description": "WordHack is a recurring NYC series at the intersection of code, text, and art; this installment features journalist/writer Cecilia D'Anastasio, Blake Andrews, and The Open Projector.",
-    "url": "https://www.wonderville.nyc/events/wordhack-12-17-26",
-    "format": "talk",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Art & Technology",
-      "Games & Interactive"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-09T08:23:57.662Z"
-  },
-  {
-    "id": "wonderville-2026-12-19-yule-log-",
-    "title": "Yule.log()",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-19",
-    "time_start": "19:00",
-    "description": "Holiday-themed creative-tech/hacker night at Wonderville, playing on the \"Yule log\" broadcast tradition with a code-punning event name.",
-    "url": "https://www.wonderville.nyc/events/yulelog-12-19-26",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Hackerspaces & Creative Tech"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-09T08:23:57.662Z"
   },
   {
     "id": "swiss-institute-2027-02-17-si-offsite-osama-al-rayyan-sleepers-open",
@@ -4589,105 +3482,6 @@
     "discovered_at": "2026-12-09T08:28:04.479Z"
   },
   {
-    "id": "morus-2026-12-19-2026-annual-holiday-market",
-    "title": "2026 Annual Holiday Market",
-    "venue_id": "morus",
-    "venue_name": "Museum of Reclaimed Urban Space",
-    "date": "2026-12-19",
-    "time_start": "12:00",
-    "time_end": "18:00",
-    "description": "MoRUS's annual holiday market featuring handmade zines, pins, prints, and other items from local makers Fly and Carla; free admission.",
-    "url": "https://morusnyc.org/2026-annual-holiday-market/",
-    "price": "free",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & Urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-09T08:28:04.491Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-16-ghassan-salhab-untitled-then-with",
-    "title": "Ghassan Salhab: Untitled, Then With",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-16",
-    "time_start": "19:00",
-    "description": "Two essay-films by Beirut-based director Ghassan Salhab on witnessing war and absence in Lebanon, coinciding with a new book of his conversations with an anthropologist and a philosopher.",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema",
-      "Philosophy & Critical Theory"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.599Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-18-narrow-rooms-terence-davies-trilogy",
-    "title": "Narrow Rooms: Terence Davies Trilogy",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-18",
-    "time_start": "19:00",
-    "description": "Terence Davies's black-and-white autobiographical short-film trilogy (Children, Madonna and Child, Death and Transfiguration) on Catholic guilt, queerness, and family.",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.599Z"
-  },
-  {
-    "id": "museum-of-moving-image-2026-12-17--ramones-1976-listening-session-with-tin",
-    "title": "\"Ramones\" (1976) Listening Session with Tina Weymouth, Chris Frantz, Justin Strauss & Delphine Blue",
-    "venue_id": "museum-of-moving-image",
-    "venue_name": "Museum of the Moving Image",
-    "date": "2026-12-17",
-    "time_start": "18:30",
-    "description": "50th-anniversary communal Dolby Atmos listening session for the Ramones' debut album, followed by a conversation with special guests.",
-    "price": "free with RSVP",
-    "format": "talk",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.619Z"
-  },
-  {
-    "id": "museum-of-moving-image-2026-12-17-cozy-classic-consoles",
-    "title": "Cozy Classic Consoles",
-    "venue_id": "museum-of-moving-image",
-    "venue_name": "Museum of the Moving Image",
-    "date": "2026-12-17",
-    "description": "Free, playable showcase of rotating classic video-game consoles from the '80s and '90s, running through January 3.",
-    "price": "free",
-    "format": "other",
-    "interest_score": 3,
-    "tags": [
-      "playable"
-    ],
-    "matched_categories": [
-      "Games & Interactive"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.619Z"
-  },
-  {
     "id": "museum-of-moving-image-2026-12-29--80s-getaway-marathon",
     "title": "'80s Getaway Marathon",
     "venue_id": "museum-of-moving-image",
@@ -4724,25 +3518,6 @@
     "discovered_at": "2026-12-13T08:12:20.639Z"
   },
   {
-    "id": "film-at-lincoln-center-2026-12-18-la-gradiva-marine-atlan-in-person",
-    "title": "La Gradiva — Marine Atlan in Person",
-    "venue_id": "film-at-lincoln-center",
-    "venue_name": "Film at Lincoln Center",
-    "date": "2026-12-18",
-    "time_start": "18:00",
-    "description": "Marine Atlan's acclaimed feature debut about French teenagers on a high-school trip to Naples, opening with Q&As from the director.",
-    "price": "ticketed",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.639Z"
-  },
-  {
     "id": "onassis-onx-2027-01-08-techne-second-nature-under-the-radar-202",
     "title": "TECHNE: Second Nature (Under the Radar 2027)",
     "venue_id": "onassis-onx",
@@ -4759,105 +3534,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-13T08:12:20.647Z"
-  },
-  {
-    "id": "abrons-arts-center-2026-12-16-en-par-bola-conversations-on-tragedy-cur",
-    "title": "En Parábola / Conversations on Tragedy — Curator-Led Tour",
-    "venue_id": "abrons-arts-center",
-    "venue_name": "Abrons Arts Center",
-    "date": "2026-12-16",
-    "time_start": "18:00",
-    "description": "Curator-led tour of Natalia Lassalle-Morillo's film installation reassembling the Antigone myth through nonprofessional actors from Puerto Rico and NYC's Puerto Rican diaspora.",
-    "price": "free",
-    "format": "tour",
-    "interest_score": 3,
-    "tags": [
-      "installation",
-      "diaspora"
-    ],
-    "matched_categories": [
-      "Contemporary Art",
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.655Z"
-  },
-  {
-    "id": "barbes-2026-12-16-the-archipelago-book-club-murmurs-of-the",
-    "title": "The Archipelago Book Club: Murmurs of the Hills",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-12-16",
-    "time_start": "18:00",
-    "description": "Discussion of Scholastique Mukasonga's \"Murmurs of the Hills\" with translator Mark Polizzotti and Archipelago Books editors.",
-    "price": "varies",
-    "format": "reading",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.665Z"
-  },
-  {
-    "id": "barbes-2026-12-16-mamady-kouyate-s-mandingo-ambassadors",
-    "title": "Mamady Kouyate's Mandingo Ambassadors",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-12-16",
-    "time_start": "22:00",
-    "description": "Guinean 1970s-style funk from Mamady Kouyate, veteran of the legendary Syliphone label.",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.666Z"
-  },
-  {
-    "id": "barbes-2026-12-17-a-special-reading-curated-by-sarah-lawre",
-    "title": "A Special Reading curated by Sarah Lawrence MFA students",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-12-17",
-    "time_start": "17:00",
-    "description": "Literary reading curated and presented by current Sarah Lawrence MFA students.",
-    "price": "varies",
-    "format": "reading",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.666Z"
-  },
-  {
-    "id": "barbes-2026-12-18-erik-della-penna-s-byzantine-stompers",
-    "title": "Erik Della Penna's Byzantine Stompers",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-12-18",
-    "time_start": "20:00",
-    "description": "An \"archaeological dig into ancient music\" blending Mediterranean antiquity with American roots music traditions.",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.666Z"
   },
   {
     "id": "national-sawdust-2027-02-27-peni-candra-reni-w-shahzad-ismaily-andy-",
@@ -4882,24 +3558,6 @@
     "discovered_at": "2026-12-13T08:12:20.694Z"
   },
   {
-    "id": "caveat-2026-12-19-phd-d",
-    "title": "PhD&D",
-    "venue_id": "caveat",
-    "venue_name": "Caveat",
-    "date": "2026-12-19",
-    "description": "Caveat plays D&D the only way we know how: WITH SCIENCE!",
-    "url": "https://www.eventbrite.com/e/phdd-tickets-2004676791247",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Games & Interactive"
-    ],
-    "source_agent": "tier3-claude",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:14:01.110Z"
-  },
-  {
     "id": "caveat-2027-01-08-the-earth-is-flat-and-other-facts",
     "title": "The Earth is Flat, and Other Facts",
     "venue_id": "caveat",
@@ -4916,26 +3574,6 @@
     "source_agent": "tier3-claude",
     "status": "staged",
     "discovered_at": "2026-12-13T08:14:01.111Z"
-  },
-  {
-    "id": "nyc-resistor-2026-12-19-soldering-workshop-make-an-led-tile",
-    "title": "Soldering Workshop: Make an LED Tile",
-    "venue_id": "nyc-resistor",
-    "venue_name": "NYC Resistor",
-    "date": "2026-12-19",
-    "description": "Soldering is one of the most important skills you'll need for working with electronics. Come join us for an introductory through-hole solder",
-    "url": "https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2005237010879",
-    "format": "workshop",
-    "interest_score": 3,
-    "tags": [
-      "soldering"
-    ],
-    "matched_categories": [
-      "Hackerspaces & Creative Tech"
-    ],
-    "source_agent": "tier3-claude",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:14:01.646Z"
   },
   {
     "id": "nyc-resistor-2026-12-20-soldering-workshop-absolute-beginner-cir",
@@ -5014,44 +3652,6 @@
     "discovered_at": "2026-12-13T08:14:01.648Z"
   },
   {
-    "id": "pioneer-works-2026-12-18-black-wander-camille-t-dungy-marilyn-nel",
-    "title": "Black Wander: Camille T. Dungy, Marilyn Nelson & Patricia Spears Jones LIVE",
-    "venue_id": "pioneer-works",
-    "venue_name": "Pioneer Works",
-    "date": "2026-12-18",
-    "description": "Live readings from the groundbreaking anthology by Camille T. Dungy Black Nature: Four Centuries of African American Nature Poetry",
-    "url": "https://www.eventbrite.com/e/black-wander-camille-t-dungy-marilyn-nelson-patricia-spears-jones-live-tickets-2005057405675",
-    "format": "reading",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Language & Culture",
-      "Climate & Environment"
-    ],
-    "source_agent": "tier3-claude",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:14:02.139Z"
-  },
-  {
-    "id": "pioneer-works-2026-12-19--cpr-easy-baby-an-electro-opera-wip-",
-    "title": "@CPR | Easy Baby: an electro-opera (WIP)",
-    "venue_id": "pioneer-works",
-    "venue_name": "Pioneer Works",
-    "date": "2026-12-19",
-    "description": "An electro-opera adaptation of \"The Third Baby is the Easiest\" by Shirley Jackson,",
-    "url": "https://www.eventbrite.com/e/cpr-easy-baby-an-electro-opera-wip-tickets-2005798367913",
-    "format": "other",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music",
-      "Experimental Animation & Moving Image"
-    ],
-    "source_agent": "tier3-claude",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:14:02.139Z"
-  },
-  {
     "id": "pioneer-works-2026-12-22-afro-future-summit-2026-6th-annual-editi",
     "title": "Afro Future Summit 2026 (6th Annual Edition)",
     "venue_id": "pioneer-works",
@@ -5122,24 +3722,6 @@
     "source_agent": "tier3-claude",
     "status": "staged",
     "discovered_at": "2026-12-13T08:14:02.138Z"
-  },
-  {
-    "id": "pioneer-works-2026-12-16-interference-archive-collections-work-pa",
-    "title": "Interference Archive Collections Work Party",
-    "venue_id": "pioneer-works",
-    "venue_name": "Pioneer Works",
-    "date": "2026-12-16",
-    "description": "This Wed., December 16, 6:30-8:30PM, is Interference's monthly Collections Work Party. No experience needed—come work with our collection!",
-    "url": "https://www.eventbrite.com/e/interference-archive-collections-work-party-tickets-2006467960683",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Language & Culture"
-    ],
-    "source_agent": "tier3-claude",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:14:02.139Z"
   },
   {
     "id": "mono-no-aware-2026-12-20-mono-no-aware-xx-20th-anniversary-expand",
@@ -5219,43 +3801,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-13T08:18:34.971Z"
-  },
-  {
-    "id": "wendys-subway-2026-12-17-writing-club-with-zoe-imani-sharpe",
-    "title": "Writing Club with Zoe Imani Sharpe",
-    "venue_id": "wendys-subway",
-    "venue_name": "Wendy's Subway",
-    "date": "2026-12-17",
-    "time_start": "19:00",
-    "time_end": "20:30",
-    "description": "A writing workshop co-hosted with MoMA and led by writer Zoe Imani Sharpe, held at Wendy's Subway.",
-    "url": "https://wendyssubway.com/programs/workshops",
-    "format": "workshop",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:18:34.980Z"
-  },
-  {
-    "id": "interference-archive-2026-12-16-collections-work-party",
-    "title": "Collections Work Party",
-    "venue_id": "interference-archive",
-    "venue_name": "Interference Archive",
-    "date": "2026-12-16",
-    "time_start": "18:30",
-    "description": "Hands-on volunteer session with Interference Archive's Collections Management working group, organizing the donation backlog, cataloging books, and working on the online catalog. No experience necessary; bring a laptop if you have one.",
-    "url": "https://interferencearchive.org/event/collections-work-party-24/",
-    "format": "workshop",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:18:43.860Z"
   },
   {
     "id": "maysles-documentary-center-2026-12-20-sunday-with-genet-cinema-desire-and-revo",
@@ -5382,44 +3927,6 @@
     "discovered_at": "2026-12-13T08:22:05.353Z"
   },
   {
-    "id": "public-records-2026-12-18-spencer-zahn-and-friends-play-vince-guar",
-    "title": "Spencer Zahn and friends play Vince Guaraldi's 'A Charlie Brown Christmas' [Early Show]",
-    "venue_id": "public-records",
-    "venue_name": "Public Records",
-    "date": "2026-12-18",
-    "time_start": "18:30",
-    "description": "Spencer Zahn and friends perform a live interpretation of Vince Guaraldi's holiday jazz score for 'A Charlie Brown Christmas' in the Sound Room.",
-    "url": "https://link.dice.fm/U6bc49ad0ee3",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:22:05.351Z"
-  },
-  {
-    "id": "public-records-2026-12-18-spencer-zahn-and-friends-play-vince-guar",
-    "title": "Spencer Zahn and friends play Vince Guaraldi's 'A Charlie Brown Christmas' [Late Show]",
-    "venue_id": "public-records",
-    "venue_name": "Public Records",
-    "date": "2026-12-18",
-    "time_start": "20:30",
-    "description": "Second, later performance of Spencer Zahn and friends' live interpretation of Vince Guaraldi's 'A Charlie Brown Christmas' score in the Sound Room.",
-    "url": "https://link.dice.fm/D38822662faa",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:22:05.351Z"
-  },
-  {
     "id": "public-records-2027-01-21-kino-disk-eden-aurelius-live-psalm-star-",
     "title": "Kino Disk: Eden Aurelius [Live], Psalm Star Electric [Live], Millia, 40099",
     "venue_id": "public-records",
@@ -5520,28 +4027,6 @@
     "discovered_at": "2026-12-13T08:22:39.246Z"
   },
   {
-    "id": "center-for-architecture-2026-12-19-walking-tour-madison-avenue-high-fashion",
-    "title": "Walking Tour: Madison Avenue, High Fashion, and Historic Preservation",
-    "venue_id": "center-for-architecture",
-    "venue_name": "Center for Architecture / AIA New York",
-    "date": "2026-12-19",
-    "time_start": "13:00",
-    "time_end": "15:00",
-    "description": "AIANY and the Madison Avenue BID lead a walking tour through the history behind Madison Avenue's landmark buildings and how high-fashion retail has been incorporated into historic preservation.",
-    "url": "https://calendar.aiany.org/2026/12/19/walking-tour-madison-avenue-high-fashion-and-historic-preservation-48/",
-    "format": "walk",
-    "interest_score": 3,
-    "tags": [
-      "preservation"
-    ],
-    "matched_categories": [
-      "Architecture & Urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:22:39.255Z"
-  },
-  {
     "id": "cooper-union-2027-01-26-philip-glass-beyond-measure",
     "title": "Philip Glass: Beyond Measure",
     "venue_id": "cooper-union",
@@ -5614,23 +4099,6 @@
     "discovered_at": "2026-12-13T08:22:44.092Z"
   },
   {
-    "id": "center-for-book-arts-2026-12-18-2026-winter-market",
-    "title": "2026 Winter Market",
-    "venue_id": "center-for-book-arts",
-    "venue_name": "Center for Book Arts",
-    "date": "2026-12-18",
-    "time_start": "17:00",
-    "description": "Center for Book Arts' annual winter market featuring book artists and small publishers.",
-    "url": "https://shop.centerforbookarts.org/products/2026-winter-market",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:22:44.107Z"
-  },
-  {
     "id": "center-for-book-arts-2027-01-26-virtual-bookbinding-i-introduction-to-so",
     "title": "Virtual Bookbinding I: Introduction to Softcover Books",
     "venue_id": "center-for-book-arts",
@@ -5667,170 +4135,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-13T08:22:44.108Z"
-  },
-  {
-    "id": "brooklyn-raga-massive-2026-12-17-arkinetics-concert-jam",
-    "title": "Arkinetics: Concert & Jam",
-    "venue_id": "brooklyn-raga-massive",
-    "venue_name": "Brooklyn Raga Massive",
-    "date": "2026-12-17",
-    "time_start": "20:00",
-    "description": "Electro-acoustic improvising group Arkinetics blends avant-garde jazz, Indian classical music, West African rhythms, and electronics, followed by an open jam session.",
-    "url": "https://www.brooklynragamassive.org",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music",
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.806Z"
-  },
-  {
-    "id": "terraza-7-2026-12-16-the-royale-tango-trio-contemporary-tango",
-    "title": "The Royale Tango Trio | Contemporary Tango",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-16",
-    "time_start": "19:30",
-    "description": "Guitar, violin, and piano explore tango's rhythm and expressive depth, drawing on Horacio Salgán and the Quinteto Real tradition.",
-    "url": "https://terraza7.com",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.823Z"
-  },
-  {
-    "id": "terraza-7-2026-12-18-la-china-sonidera-nyc-ensemble-cumbia-oa",
-    "title": "La China Sonidera NYC Ensemble | Cumbia Oaxaqueña",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-18",
-    "time_start": "20:30",
-    "description": "A mother-daughter-led ensemble brings Oaxacan cumbia to New York, fusing Mexican tradition with original sound.",
-    "url": "https://terraza7.com",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "cumbia"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.825Z"
-  },
-  {
-    "id": "terraza-7-2026-12-19-cristina-candela-flamenco",
-    "title": "Cristina Candela | Flamenco",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-19",
-    "time_start": "19:30",
-    "description": "A flamenco performance featuring cantaor Alfonso Mogaburo Cid and guitarist Anthony Tran.",
-    "url": "https://terraza7.com",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "flamenco"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.825Z"
-  },
-  {
-    "id": "lincoln-center-summer-2026-12-17-lyricist-lounge-presents-origin-stories",
-    "title": "Lyricist Lounge Presents Origin Stories",
-    "venue_id": "lincoln-center-summer",
-    "venue_name": "Lincoln Center (Summer for the City / Atrium)",
-    "date": "2026-12-17",
-    "time_start": "19:30",
-    "description": "Celebrating 35 years of Lyricist Lounge with music and conversation featuring Hip-Hop icons at the David Rubenstein Atrium.",
-    "url": "https://www.lincolncenter.org",
-    "price": "free",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.850Z"
-  },
-  {
-    "id": "lincoln-center-summer-2026-12-18-spotlight-boombox-burlesque",
-    "title": "Spotlight: Boombox Burlesque",
-    "venue_id": "lincoln-center-summer",
-    "venue_name": "Lincoln Center (Summer for the City / Atrium)",
-    "date": "2026-12-18",
-    "time_start": "19:30",
-    "description": "Remixes and Reveals fuses Hip-Hop elements and burlesque glamour in a high-energy theatrical showcase (18+).",
-    "url": "https://www.lincolncenter.org",
-    "price": "free",
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art",
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.850Z"
-  },
-  {
-    "id": "nitehawk-2026-12-17-feeders-2-slay-bells-w-q-a-visual-vengea",
-    "title": "FEEDERS 2: SLAY BELLS w/ Q&A (VISUAL VENGEANCE 50th show)",
-    "venue_id": "nitehawk",
-    "venue_name": "Nitehawk Cinema",
-    "date": "2026-12-17",
-    "description": "The 50th VISUAL VENGEANCE show, followed by a Q&A with director Mark Polonia.",
-    "url": "https://nitehawkcinema.com",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.863Z"
-  },
-  {
-    "id": "nitehawk-2026-12-16-the-most-wonderful-time-shorts-program-w",
-    "title": "THE MOST WONDERFUL TIME shorts program w/ Q&A",
-    "venue_id": "nitehawk",
-    "venue_name": "Nitehawk Cinema",
-    "date": "2026-12-16",
-    "description": "A Christmas and family-themed shorts program.",
-    "url": "https://nitehawkcinema.com",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.862Z"
   },
   {
     "id": "nitehawk-2027-01-12-gold-diggers-of-1933-35mm-",
@@ -5889,30 +4193,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-16T08:12:24.875Z"
-  },
-  {
-    "id": "guggenheim-2026-12-17-late-shift-julianna-barwick",
-    "title": "Late Shift: Julianna Barwick",
-    "venue_id": "guggenheim",
-    "venue_name": "Guggenheim",
-    "date": "2026-12-17",
-    "time_start": "18:30",
-    "time_end": "21:00",
-    "description": "Composer and vocalist Julianna Barwick loops and layers her own voice in real time to build an ambient soundscape in the museum's rotunda, as part of the Guggenheim's after-hours series.",
-    "url": "https://www.guggenheim.org",
-    "price": "varies",
-    "format": "performance",
-    "interest_score": 4,
-    "tags": [
-      "ambient"
-    ],
-    "matched_categories": [
-      "Sound & Music",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.886Z"
   },
   {
     "id": "asia-society-2027-01-16-performance-dishwasher-dreams",
@@ -5998,69 +4278,6 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-16T08:12:24.909Z"
-  },
-  {
-    "id": "moma-2026-12-19-holiday-jazz",
-    "title": "Holiday Jazz",
-    "venue_id": "moma",
-    "venue_name": "MoMA",
-    "date": "2026-12-19",
-    "time_start": "12:00",
-    "time_end": "14:00",
-    "description": "Live jazz performances in MoMA's Garden Lobby.",
-    "url": "https://www.moma.org",
-    "price": "free with admission",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.931Z"
-  },
-  {
-    "id": "la-mama-2026-12-16-mass-incarceration-the-prison-industrial",
-    "title": "Mass Incarceration, the Prison Industrial Complex, the Death Penalty: What We Talk About When We Talk About Protest & R for Rebel",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-12-16",
-    "time_start": "12:00",
-    "time_end": "16:30",
-    "description": "Zishan Ugurlu performs a continuous 28.5-hour durational reading on mass incarceration, the prison industrial complex, and the death penalty.",
-    "url": "https://lamama.org",
-    "price": "varies",
-    "format": "performance",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.964Z"
-  },
-  {
-    "id": "la-mama-2026-12-17-allegra-the-cello-in-movements-livestrea",
-    "title": "Allegra & The Cello, In Movements (livestream)",
-    "venue_id": "la-mama",
-    "venue_name": "La MaMa",
-    "date": "2026-12-17",
-    "time_start": "19:30",
-    "description": "A new opera by Cat Filloux and Julia Schwartz about the first female doctor to take the opera stage, set in the tense days before a high-stakes trial.",
-    "url": "https://lamama.org",
-    "price": "varies",
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art",
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:12:24.964Z"
   },
   {
     "id": "la-mama-2026-12-20-to-the-playground",
@@ -6170,103 +4387,6 @@
     "discovered_at": "2026-12-16T08:19:08.959Z"
   },
   {
-    "id": "anthology-film-archives-2026-12-18-cipr-maresco-pgm-1-cinema",
-    "title": "Ciprì & Maresco Pgm 1: Cinema",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-18",
-    "time_start": "18:45",
-    "description": "First program in a retrospective of Italian avant-garde duo Ciprì & Maresco, known for their surreal, grotesque Sicilian cinema. Repeats December 21.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62409",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:19:11.829Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-18-cipr-maresco-pgm-2-in-human-urges",
-    "title": "Ciprì & Maresco Pgm 2: (In)Human Urges",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-18",
-    "time_start": "20:45",
-    "description": "Second program in the Ciprì & Maresco retrospective. Repeats December 20.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62412",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:19:11.829Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-19-cipr-maresco-pgm-3-criminal-dis-organiza",
-    "title": "Ciprì & Maresco Pgm 3: Criminal (Dis)Organization",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-19",
-    "time_start": "18:30",
-    "description": "Third program in the Ciprì & Maresco retrospective. Repeats December 20.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62415",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:19:11.830Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-19-cipr-maresco-pgm-4-with-out-freedom",
-    "title": "Ciprì & Maresco Pgm 4: With(out) Freedom",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-19",
-    "time_start": "20:30",
-    "description": "Fourth program in the Ciprì & Maresco retrospective. Repeats December 21.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62418",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:19:11.831Z"
-  },
-  {
-    "id": "anthology-film-archives-2026-12-16--posthumous-no-title",
-    "title": "(Posthumous) + No Title",
-    "venue_id": "anthology-film-archives",
-    "venue_name": "Anthology Film Archives",
-    "date": "2026-12-16",
-    "time_start": "19:00",
-    "description": "A double bill of short films, (Posthumous) and No Title, screened at Anthology Film Archives.",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62442",
-    "format": "screening",
-    "interest_score": 2.1,
-    "tags": [
-      "short-film"
-    ],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:19:11.828Z"
-  },
-  {
     "id": "canal-projects-2027-02-19-do-ho-suh-i-dream-in-another-language",
     "title": "Do Ho Suh: I Dream in Another Language",
     "venue_id": "canal-projects",
@@ -6350,27 +4470,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-16T08:24:11.196Z"
-  },
-  {
-    "id": "wonderville-2026-12-16-killer-queen-open-hive-night",
-    "title": "Killer Queen Open Hive Night",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-16",
-    "time_start": "20:00",
-    "time_end": null,
-    "description": "An open-play arcade night for Killer Queen, the 10-player cabinet strategy game, at Wonderville's Brooklyn arcade.",
-    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-12-16-26",
-    "price": null,
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Games & Interactive"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.192Z"
   },
   {
     "id": "wonderville-2026-12-23-killer-queen-open-hive-night",
@@ -6566,170 +4665,6 @@
     "discovered_at": "2026-12-16T08:24:11.223Z"
   },
   {
-    "id": "moma-ps1-2026-12-16-courtyard-commission-precious-okoyomon",
-    "title": "Courtyard Commission: Precious Okoyomon",
-    "venue_id": "moma-ps1",
-    "venue_name": "MoMA PS1",
-    "date": "2026-12-16",
-    "time_start": null,
-    "time_end": null,
-    "description": "Precious Okoyomon's inaugural Courtyard Commission transforms the MoMA PS1 courtyard into a living, ever-growing woodland of interactive sculpture, plants, and sound, on view through 2028.",
-    "url": "https://www.momaps1.org/en/programs/747-courtyard-commission-precious-okoyomon",
-    "price": null,
-    "format": "gallery",
-    "interest_score": 5,
-    "tags": [
-      "sculpture"
-    ],
-    "matched_categories": [
-      "Art & Technology",
-      "Climate & Environment",
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.237Z"
-  },
-  {
-    "id": "moma-ps1-2026-12-16-homeroom-artists-against-the-bomb",
-    "title": "Homeroom: Artists Against the Bomb",
-    "venue_id": "moma-ps1",
-    "venue_name": "MoMA PS1",
-    "date": "2026-12-16",
-    "time_start": null,
-    "time_end": null,
-    "description": "An international artistic campaign exhibition supporting nuclear disarmament, spanning posters, design, film, photography, literature, music, and sculpture; on view through February 8, 2027.",
-    "url": "https://www.momaps1.org/en/programs/838-homeroom-artists-against-the-bomb",
-    "price": null,
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [
-      "sculpture",
-      "photography"
-    ],
-    "matched_categories": [
-      "Contemporary Art",
-      "Philosophy & Critical Theory"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.237Z"
-  },
-  {
-    "id": "moma-ps1-2026-12-16-teresa-margolles-en-el-lugar-de-los-hech",
-    "title": "Teresa Margolles: En el Lugar de los Hechos (At the Scene)",
-    "venue_id": "moma-ps1",
-    "venue_name": "MoMA PS1",
-    "date": "2026-12-16",
-    "time_start": null,
-    "time_end": null,
-    "description": "Trained as a forensic pathologist, Teresa Margolles presents site-responsive work examining transnational violence and disappearance along the US-Mexico border; on view through February 8, 2027.",
-    "url": "https://www.momaps1.org/en/programs/760-teresa-margolles",
-    "price": null,
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art",
-      "Science & Technology Studies / History of Science"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.237Z"
-  },
-  {
-    "id": "moma-ps1-2026-12-16-new-york-fashion-at-ps1-1980-1984",
-    "title": "New York Fashion at PS1, 1980-1984",
-    "venue_id": "moma-ps1",
-    "venue_name": "MoMA PS1",
-    "date": "2026-12-16",
-    "time_start": null,
-    "time_end": null,
-    "description": "An archival exhibition revisiting MoMA PS1's early-1980s fashion program, part of its wider multidisciplinary program spanning sound, performance, poetry, film, and architecture; on view through March 15, 2027.",
-    "url": "https://www.momaps1.org/en/programs/793-new-york-fashion-at-ps1-1980-1984",
-    "price": null,
-    "format": "gallery",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art",
-      "Architecture & Urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.238Z"
-  },
-  {
-    "id": "moma-ps1-2026-12-16-hard-art",
-    "title": "Hard Art",
-    "venue_id": "moma-ps1",
-    "venue_name": "MoMA PS1",
-    "date": "2026-12-16",
-    "time_start": null,
-    "time_end": null,
-    "description": "A survey of abstract painting by Black artists in the US from 1969 to today, featuring over forty artists across painting, sculpture, video, and sound; on view through March 15, 2027.",
-    "url": "https://www.momaps1.org/en/programs/744-hard-art",
-    "price": null,
-    "format": "gallery",
-    "interest_score": 2.5,
-    "tags": [
-      "sculpture",
-      "painting"
-    ],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.238Z"
-  },
-  {
-    "id": "moma-ps1-2026-12-16-modern-spotlight-fred-wilson",
-    "title": "Modern Spotlight: Fred Wilson",
-    "venue_id": "moma-ps1",
-    "venue_name": "MoMA PS1",
-    "date": "2026-12-16",
-    "time_start": null,
-    "time_end": null,
-    "description": "A focused presentation of Fred Wilson's sculpture To Die Upon a Kiss, a chandelier work made with Murano glassblowers inspired by Shakespeare's Othello; on view through September 6, 2027.",
-    "url": "https://www.momaps1.org/en/programs/884-modern-spotlight-fred-wilson",
-    "price": null,
-    "format": "gallery",
-    "interest_score": 2.2,
-    "tags": [
-      "sculpture"
-    ],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.238Z"
-  },
-  {
-    "id": "moma-ps1-2026-12-16-masao-gozu-windows-and-bars",
-    "title": "Masao Gozu: Windows and Bars",
-    "venue_id": "moma-ps1",
-    "venue_name": "MoMA PS1",
-    "date": "2026-12-16",
-    "time_start": null,
-    "time_end": null,
-    "description": "The first US museum exhibition of photographer Masao Gozu, surveying his Windows and Harry's Bar series photographed through NYC tenement windows from the 1970s to today; on view through March 15, 2027.",
-    "url": "https://www.momaps1.org/en/programs/799-masao-gozu-windows-and-bars",
-    "price": null,
-    "format": "gallery",
-    "interest_score": 2.2,
-    "tags": [
-      "museum-exhibition"
-    ],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.238Z"
-  },
-  {
     "id": "national-sawdust-2027-01-14-2027-composers-now-festival-kick-off-con",
     "title": "2027 Composers Now Festival Kick-Off Concert",
     "venue_id": "national-sawdust",
@@ -6783,47 +4718,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-16T08:24:14.102Z"
-  },
-  {
-    "id": "bard-graduate-center-2026-12-17-goddesses-in-the-machine-fashion-gallery",
-    "title": "Goddesses in the Machine: Fashion… (Gallery Tour)",
-    "venue_id": "bard-graduate-center",
-    "venue_name": "Bard Graduate Center",
-    "date": "2026-12-17",
-    "description": "A guided gallery tour of an exhibition exploring the intersection of fashion, mechanism, and the feminine figure through historical and artistic objects.",
-    "url": "https://www.bgc.bard.edu/events/1656/17-dec-2026-gallery-tour",
-    "format": "tour",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art",
-      "Art & Technology"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:16.944Z"
-  },
-  {
-    "id": "center-for-book-arts-2026-12-16-hanji-here-book-talk-with-aimee-lee-",
-    "title": "Hanji, Here (Book Talk with Aimee Lee)",
-    "venue_id": "center-for-book-arts",
-    "venue_name": "Center for Book Arts",
-    "date": "2026-12-16",
-    "time_start": "18:00",
-    "description": "A curatorial walkthrough and book talk with artist Aimee Lee on hanji, traditional Korean handmade paper, and its use in contemporary book arts.",
-    "url": "https://shop.centerforbookarts.org/products/curatorial-walkthrough-of-paper-cuts-copy",
-    "format": "talk",
-    "interest_score": 2.2,
-    "tags": [
-      "curatorial"
-    ],
-    "matched_categories": [
-      "Contemporary Art",
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:16.970Z"
   },
   {
     "id": "center-for-book-arts-2027-01-27-2025-2026-artists-in-residence",
@@ -6979,66 +4873,6 @@
     "discovered_at": "2026-12-16T08:29:25.683Z"
   },
   {
-    "id": "drom-2026-12-17-anatolian-folk-ensemble",
-    "title": "Anatolian Folk Ensemble",
-    "venue_id": "drom",
-    "venue_name": "DROM",
-    "date": "2026-12-17",
-    "time_start": "18:00",
-    "description": "Live performance of traditional Turkish, Kurdish, Armenian, Arabic, and Persian folk music at DROM.",
-    "url": "https://dromnyc.com/event/anatolian-folk-ensemble/",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.079Z"
-  },
-  {
-    "id": "drom-2026-12-17-fantcha-ces-ria-vora-15-year-anniversary",
-    "title": "Fantcha: Cesária Évora 15-Year Anniversary",
-    "venue_id": "drom",
-    "venue_name": "DROM",
-    "date": "2026-12-17",
-    "time_start": "21:00",
-    "description": "Cape Verdean vocalist Fantcha performs a tribute concert marking 15 years since Cesária Évora, featuring morna, coladeira, and Afro-Cuban-Portuguese rhythms.",
-    "url": "https://dromnyc.com/event/fantcha-cesaria-evora-15-year-anniversary/",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions",
-      "Language & Culture"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.080Z"
-  },
-  {
-    "id": "drom-2026-12-18-ny-gypsy-all-stars-holiday-party",
-    "title": "NY Gypsy All-Stars Holiday Party",
-    "venue_id": "drom",
-    "venue_name": "DROM",
-    "date": "2026-12-18",
-    "time_start": "22:30",
-    "description": "The New York Gypsy All-Stars play a high-energy fusion of Balkan beats and jazz grooves in a holiday-themed show at DROM.",
-    "url": "https://dromnyc.com/event/ny-gypsy-all-stars-holiday-party-3/",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "balkan"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.081Z"
-  },
-  {
     "id": "drom-2026-12-20-sertab-erener",
     "title": "Sertab Erener",
     "venue_id": "drom",
@@ -7099,50 +4933,6 @@
     "discovered_at": "2026-12-16T08:29:29.123Z"
   },
   {
-    "id": "film-forum-2026-12-18-to-hold-a-mountain-q-a-with-filmmakers-b",
-    "title": "To Hold a Mountain: Q&A with Filmmakers Biljana Tutorov & Petar Glomazić (co-presented by Chicken & Egg Films)",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-12-18",
-    "time_start": "19:50",
-    "description": "Screening of the documentary To Hold a Mountain followed by a Q&A with filmmakers Biljana Tutorov and Petar Glomazić, co-presented by Chicken & Egg Films.",
-    "url": "https://filmforum.org/events/event/to-hold-a-mountain-december-18",
-    "price": "$18",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [
-      "documentary"
-    ],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.145Z"
-  },
-  {
-    "id": "film-forum-2026-12-19-accident-introduced-by-joseph-losey-biog",
-    "title": "Accident: Introduced by Joseph Losey Biographer Foster Hirsch",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-12-19",
-    "time_start": "19:30",
-    "description": "Repertory screening of Joseph Losey's 1967 thriller Accident, introduced by Losey biographer Foster Hirsch.",
-    "url": "https://filmforum.org/events/event/accident-december-19",
-    "price": "$18",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [
-      "repertory-screening"
-    ],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.145Z"
-  },
-  {
     "id": "sculpture-center-2027-02-13-ground-loop-hum",
     "title": "ground loop hum",
     "venue_id": "sculpture-center",
@@ -7162,86 +4952,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-16T08:29:29.172Z"
-  },
-  {
-    "id": "whitney-2026-12-16-exhibition-tour-roy-lichtenstein-like-ne",
-    "title": "Exhibition Tour: Roy Lichtenstein: Like New",
-    "venue_id": "whitney",
-    "venue_name": "Whitney Museum of American Art",
-    "date": "2026-12-16",
-    "time_start": "12:00",
-    "description": "Free docent-led gallery tour of the exhibition Roy Lichtenstein: Like New, on Floor 5 of the Whitney.",
-    "url": "https://whitney.org/events/exhibition-tour-lichtenstein",
-    "price": "free",
-    "format": "tour",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.212Z"
-  },
-  {
-    "id": "whitney-2026-12-16-exhibition-tour-untitled-america-",
-    "title": "Exhibition Tour: \"Untitled\" (America)",
-    "venue_id": "whitney",
-    "venue_name": "Whitney Museum of American Art",
-    "date": "2026-12-16",
-    "time_start": "13:00",
-    "description": "Free docent-led gallery tour of the exhibition \"Untitled\" (America) on Floor 7 of the Whitney.",
-    "url": "https://whitney.org/events/untitled-america-exh-tour-2026",
-    "price": "free",
-    "format": "tour",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.212Z"
-  },
-  {
-    "id": "whitney-2026-12-16-exhibition-tour-the-lost-world-the-art-o",
-    "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
-    "venue_id": "whitney",
-    "venue_name": "Whitney Museum of American Art",
-    "date": "2026-12-16",
-    "time_start": "14:00",
-    "description": "Free docent-led gallery tour of The Lost World: The Art of Minnie Evans, on Floor 8 of the Whitney.",
-    "url": "https://whitney.org/events/minnie-evans-tour",
-    "price": "free",
-    "format": "tour",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.213Z"
-  },
-  {
-    "id": "whitney-2026-12-16-a-closer-look-guided-close-looking-throu",
-    "title": "A Closer Look: Guided Close-Looking Through Dialogue",
-    "venue_id": "whitney",
-    "venue_name": "Whitney Museum of American Art",
-    "date": "2026-12-16",
-    "time_start": "16:00",
-    "description": "A free, dialogue-based gallery program on Floor 7 of the Whitney inviting visitors into guided close-looking discussion of works on view.",
-    "url": "https://whitney.org/events/closer-look-fall2026",
-    "price": "free",
-    "format": "talk",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:29.213Z"
   },
   {
     "id": "elsewhere-2026-12-30-dylan-brady-nick-leon-monica-com",
@@ -7309,90 +5019,6 @@
     "discovered_at": "2026-12-16T08:29:32.668Z"
   },
   {
-    "id": "elsewhere-2026-12-17-reverend-baron-john-andrews-and-the-yawn",
-    "title": "Reverend Baron, John Andrews and the Yawns",
-    "venue_id": "elsewhere",
-    "venue_name": "Elsewhere",
-    "date": "2026-12-17",
-    "time_start": "19:00",
-    "time_end": null,
-    "description": "A live indie rock bill at Elsewhere's Zone One stage featuring Reverend Baron, John Andrews and the Yawns.",
-    "url": "https://www.elsewhere.club/events/2004310948000",
-    "price": null,
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:32.658Z"
-  },
-  {
-    "id": "elsewhere-2026-12-18-sosmula-till-the-last-star-dies-tour-202",
-    "title": "SOSMULA - Till the Last Star Dies Tour 2026 w/ Ricky Hil",
-    "venue_id": "elsewhere",
-    "venue_name": "Elsewhere",
-    "date": "2026-12-18",
-    "time_start": "19:00",
-    "time_end": null,
-    "description": "Tour stop for SOSMULA's \"Till the Last Star Dies\" tour with support from Ricky Hil, in Elsewhere's Zone One.",
-    "url": "https://www.elsewhere.club/events/2002591068795",
-    "price": null,
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:32.660Z"
-  },
-  {
-    "id": "elsewhere-2026-12-19-sour-widows-taxidermists-dimitri-giannop",
-    "title": "Sour Widows, Taxidermists, Dimitri Giannopoulos",
-    "venue_id": "elsewhere",
-    "venue_name": "Elsewhere",
-    "date": "2026-12-19",
-    "time_start": "19:00",
-    "time_end": null,
-    "description": "Indie rock triple bill with Sour Widows, Taxidermists, and Dimitri Giannopoulos in Zone One.",
-    "url": "https://www.elsewhere.club/events/2003012533407",
-    "price": null,
-    "format": "music",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:32.661Z"
-  },
-  {
-    "id": "morus-2026-12-19-radical-history-walking-tour",
-    "title": "Radical History Walking Tour",
-    "venue_id": "morus",
-    "venue_name": "Museum of Reclaimed Urban Space",
-    "date": "2026-12-19",
-    "time_start": "15:00",
-    "time_end": null,
-    "description": "MoRUS's regularly scheduled Saturday/Sunday walking tour through Lower East Side sites where community members faced off with gentrification and financial power, including community gardens and historic tenement buildings.",
-    "url": "https://morusnyc.org/join-our-tours/",
-    "price": null,
-    "format": "tour",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "Architecture & Urbanism"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:29:32.709Z"
-  },
-  {
     "id": "the-brick-2026-12-20-letters-from-tyra",
     "title": "Letters from Tyra",
     "venue_id": "the-brick",
@@ -7412,5 +5038,1403 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-16T08:29:32.731Z"
+  },
+  {
+    "id": "joe-s-pub-2027-01-13-bala-bila-balla-kouyat-matchume-zango-",
+    "title": "Bala-Bila (Balla Kouyaté & Matchume Zango)",
+    "venue_id": "joe-s-pub",
+    "venue_name": "Joe's Pub",
+    "date": "2027-01-13",
+    "description": "Afropop Worldwide presents Bala-Bila live: Malian balafon master Balla Kouyaté and Mozambican mbila master Matchume Zango bring West and southeastern African xylophone traditions into conversation.",
+    "url": "https://publictheater.org/joespub/",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.557Z"
+  },
+  {
+    "id": "the-kitchen-2027-01-21-steffani-jemison-cant-flight-theater-202",
+    "title": "Steffani Jemison: Cant — Flight Theater (2025–Present) performances",
+    "venue_id": "the-kitchen",
+    "venue_name": "The Kitchen",
+    "date": "2027-01-21",
+    "time_start": "19:00",
+    "description": "Live performances expanding Steffani Jemison's Flight Theater project, deploying textual and kinetic structures and recomposed scores as embodied enactments of flight and cadence. Additional performances Jan 28 and Feb 4.",
+    "url": "https://thekitchen.org/on-view",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.569Z"
+  },
+  {
+    "id": "the-kitchen-2027-02-13-charles-curtis-naldjorlak-2005-liane-rad",
+    "title": "Charles Curtis: Naldjorlak (2005) — Éliane Radigue: States of Listening",
+    "venue_id": "the-kitchen",
+    "venue_name": "The Kitchen",
+    "date": "2027-02-13",
+    "time_start": "16:30",
+    "description": "Cellist Charles Curtis performs Éliane Radigue's Naldjorlak (2005) for solo cello, co-presented with Dia Art Foundation. Curtis is the first performer to work with Radigue on an unamplified acoustic instrument piece.",
+    "url": "https://thekitchen.org/on-view",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.569Z"
+  },
+  {
+    "id": "the-kitchen-2027-04-15-dance-and-process-2027-malcolm-x-betts-m",
+    "title": "Dance and Process 2027: Malcolm-x Betts, Marguerite Hemmings, Mariana Valencia",
+    "venue_id": "the-kitchen",
+    "venue_name": "The Kitchen",
+    "date": "2027-04-15",
+    "description": "The Kitchen's longest-running program stages an interrogation of choreographic and dance practice methods, facilitated by mayfield brooks and Niall Jones, with new works in residence since February. Runs April 15–17.",
+    "url": "https://thekitchen.org/on-view",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.569Z"
+  },
+  {
+    "id": "the-kitchen-2027-05-06-dominique-white-if-we-must-die",
+    "title": "Dominique White: If we must die",
+    "venue_id": "the-kitchen",
+    "venue_name": "The Kitchen",
+    "date": "2027-05-06",
+    "time_start": "19:00",
+    "description": "Dominique White's first institutional solo US exhibition, exploring 'shipwreck' as metaphor for abolition and reimagined futures through sculpture; opening performance May 6, exhibition runs through June 26.",
+    "url": "https://thekitchen.org/on-view",
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [
+      "sculpture"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.571Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-20-object-re-oriented-debris-chiara-passa",
+    "title": "Object (Re)Oriented Debris — Chiara Passa",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-20",
+    "description": "Generative digital sculpture on the Schlosser Media Wall whose form changes through programmed behavior and visitor interaction; touchable objects reshape the piece. On view through February 7. Final commission in the Distributed Materials series.",
+    "url": "https://movingimage.us/calendar/",
+    "format": "gallery",
+    "interest_score": 4,
+    "tags": [
+      "sculpture"
+    ],
+    "matched_categories": [
+      "Art & Technology",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.585Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-26-return-to-oz-35mm-",
+    "title": "Return to Oz (35mm)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-26",
+    "time_start": "15:00",
+    "description": "Walter Murch's only directorial feature: a brilliant, entirely surreal, Oscar-nominated-effects Disney sequel to The Wizard of Oz. Part of Practical Magic series.",
+    "url": "https://movingimage.us/calendar/",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.584Z"
+  },
+  {
+    "id": "museum-of-moving-image-2027-04-01-marvels-of-media-festival-2027",
+    "title": "Marvels of Media Festival 2027",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2027-04-01",
+    "description": "Festival celebrating autistic media-makers, featuring moving-image works by autistic artists. Runs April 1–3 at MoMI.",
+    "url": "https://movingimage.us/calendar/",
+    "format": "festival",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.585Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-27-the-four-horsemen-of-the-apocalypse-35mm",
+    "title": "The Four Horsemen of the Apocalypse (35mm)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-27",
+    "time_start": "12:15",
+    "description": "Vincente Minnelli's drama starring Glenn Ford as an Argentinean rancher who moves to Europe and joins the French Resistance; part of The Minnellis retrospective.",
+    "url": "https://movingimage.us/calendar/",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.584Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2027-01-01-goodbye-south-goodbye-hou-hsiao-hsien-",
+    "title": "Goodbye South, Goodbye (Hou Hsiao-hsien)",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2027-01-01",
+    "description": "NYFF64 Revivals selection: one of Hou Hsiao-hsien's unassailable 1990s masterpieces, a mesmerizing generational portrait of young men and women in the age of get-rich-quick late capitalism.",
+    "url": "https://www.filmlinc.org/calendar/",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.597Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2027-01-08-one-plus-one-double-bills-by-luca-guadag",
+    "title": "One Plus One: Double Bills by Luca Guadagnino",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2027-01-08",
+    "description": "11 curated double bills chosen by Guadagnino pairing stalwarts and descendants of classical Hollywood, the Nouvelle Vague, Japanese New Wave, New Hollywood, Taiwanese New Cinema, and more; special pairings through Jan 14 with Guadagnino in person at select screenings.",
+    "url": "https://www.filmlinc.org/calendar/",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.596Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2027-01-15-finding-clarissa-arie-chuko-esiri-select",
+    "title": "Finding Clarissa: Arie & Chuko Esiri Selects",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2027-01-15",
+    "description": "15-film series curated by filmmakers Arie & Chuko Esiri illuminating influences on their film Clarissa, featuring Ousmane Sembène, Djibril Diop Mambéty, Michelangelo Antonioni, Satyajit Ray, and Márta Mészáros. Runs through Jan 21; the Esiri brothers in person for intros and Q&As at select screenings.",
+    "url": "https://www.filmlinc.org/calendar/",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.596Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2027-02-22-the-congress-ari-folman-",
+    "title": "The Congress (Ari Folman)",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2027-02-22",
+    "description": "Ari Folman's eerily prescient, psychedelic blend of animation and live action; Robin Wright stars as an actress who rebels after a studio uses her image for CG blockbusters. Organized with the Jewish Museum for the New York Jewish Film Festival.",
+    "url": "https://www.filmlinc.org/calendar/",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "animation",
+      "film-festival"
+    ],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Worldbuilding & Speculative Design",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.597Z"
+  },
+  {
+    "id": "japan-society-2027-02-26-contemporary-dance-festival-japan-east-a",
+    "title": "Contemporary Dance Festival: Japan + East Asia",
+    "venue_id": "japan-society",
+    "venue_name": "Japan Society",
+    "date": "2027-02-26",
+    "description": "Japan Society's performing arts program presenting contemporary dance from Japan and East Asia, supported by the Taipei Cultural Center in New York and The Harkness Foundation for Dance. Runs Feb 26–27.",
+    "url": "https://japansociety.org/",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.605Z"
+  },
+  {
+    "id": "union-docs-2027-01-21-by-the-time-it-gets-dark-dao-khanong-wit",
+    "title": "By the Time it Gets Dark (Dao Khanong) with Anocha Suwichakornpong",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2027-01-21",
+    "time_start": "19:30",
+    "description": "An encounter between a filmmaker and a former student activist sets in motion a dreamlike unraveling of history, memory, and identity; Thai director Anocha Suwichakornpong in person.",
+    "url": "https://uniondocs.org/events/category/screenings-events/",
+    "format": "screening",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.613Z"
+  },
+  {
+    "id": "union-docs-2027-01-07-jesus-general-contractor-james-n-kienitz",
+    "title": "Jesus, General Contractor — James N. Kienitz Wilkins",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2027-01-07",
+    "time_start": "19:30",
+    "description": "Filmmaker and writer James N. Kienitz Wilkins gives a live reading of his short story, a darkly funny critique of class privilege and labor dynamics, followed by a conversation with Chloe Lizotte of Filmmaker Magazine.",
+    "url": "https://uniondocs.org/events/category/screenings-events/",
+    "format": "reading",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.614Z"
+  },
+  {
+    "id": "union-docs-2027-01-14-chekhovian-adult-film-",
+    "title": "Chekhovian (Adult Film)",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2027-01-14",
+    "time_start": "19:30",
+    "description": "Neighborhood premiere of Chekhovian: an ensemble of actors spends a year staging Chekhov's The Seagull with no guarantee of success, collapsing theatre and cinema into a film about making a play about a play. Winner, Best Documentary Feature, Bowery Film Festival.",
+    "url": "https://uniondocs.org/events/category/screenings-events/",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "film-festival",
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.614Z"
+  },
+  {
+    "id": "union-docs-2027-02-12-contingency-control-moving-through-uncer",
+    "title": "Contingency & Control: Moving through Uncertainty in Non-fiction",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2027-02-12",
+    "description": "Documentary practice workshop on the relationship between contingency and control, with Toby Lee, Beny Wagner, Lakshmi Padmanabhan & Clark Filio. Runs Feb 12–14.",
+    "url": "https://uniondocs.org/events/category/screenings-events/",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.614Z"
+  },
+  {
+    "id": "union-docs-2027-03-27-critical-care-the-documentary-clinic",
+    "title": "Critical Care: The Documentary Clinic",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2027-03-27",
+    "description": "Intensive documentary workshop with Paul Dallas and Ruth Somalo to help diagnose, refine, and move a documentary project forward. Runs March 27–April 3.",
+    "url": "https://uniondocs.org/events/category/screenings-events/",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.614Z"
+  },
+  {
+    "id": "bard-graduate-center-2027-03-04-wilhelm-k-ge-sh-ji-hamada-ceramics-acros",
+    "title": "Wilhelm Kåge & Shōji Hamada: Ceramics Across Borders",
+    "venue_id": "bard-graduate-center",
+    "venue_name": "Bard Graduate Center",
+    "date": "2027-03-04",
+    "description": "Exhibition exploring the work and artistic exchange of two influential 20th-century ceramicists.",
+    "url": "https://www.bgc.bard.edu/events",
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.620Z"
+  },
+  {
+    "id": "bard-graduate-center-2027-04-07-iris-foundation-awards-30th-anniversary",
+    "title": "Iris Foundation Awards — 30th Anniversary",
+    "venue_id": "bard-graduate-center",
+    "venue_name": "Bard Graduate Center",
+    "date": "2027-04-07",
+    "description": "BGC celebrates the 30th anniversary of the Iris Foundation Awards, recognizing people who have shaped the study and appreciation of decorative arts and material culture.",
+    "url": "https://www.bgc.bard.edu/events",
+    "format": "other",
+    "interest_score": 2.5,
+    "tags": [
+      "material-culture"
+    ],
+    "matched_categories": [
+      "Contemporary Art",
+      "Science & Technology Studies / History of Science"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.620Z"
+  },
+  {
+    "id": "printed-matter-2027-01-07-bike-life-brian-finke-in-conversation",
+    "title": "Bike Life — Brian Finke in conversation",
+    "venue_id": "printed-matter",
+    "venue_name": "Printed Matter",
+    "date": "2027-01-07",
+    "description": "Conversation with photographer Brian Finke on Bike Life (Blurring Books), documenting a community of young riders who express individual style through bike tricks and freestyle performances; Finke signs copies, joined by featured riders.",
+    "url": "https://www.printedmatter.org/programs",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.628Z"
+  },
+  {
+    "id": "the-shed-2026-12-20-virgil-abloh-the-codes",
+    "title": "Virgil Abloh: The Codes",
+    "venue_id": "the-shed",
+    "venue_name": "The Shed",
+    "date": "2026-12-20",
+    "description": "Exhibition on Virgil Abloh's cross-disciplinary practice spanning DJing, design, skateboarding, and sneakers, activated by panel discussions, pop-up performances, and DJ sets; includes a Walking Lecture Series Tuesdays/Fridays 12-4pm. Runs through Jan 18.",
+    "url": "https://theshed.org/program",
+    "format": "gallery",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.634Z"
+  },
+  {
+    "id": "barbes-2026-12-22-slavic-soul-party",
+    "title": "Slavic Soul Party",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-22",
+    "time_start": "21:00",
+    "description": "Weekly Tuesday residency: Balkan brass bacchanalia, every Tuesday, forever.",
+    "url": "https://www.barbesbrooklyn.com/calendar",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "balkan"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.640Z"
+  },
+  {
+    "id": "barbes-2026-12-23-mamady-kouyate-s-mandingo-ambassadors",
+    "title": "Mamady Kouyate's Mandingo Ambassadors",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-23",
+    "time_start": "22:00",
+    "description": "The sound of Guinea's 70s funk from one of the masters of the legendary Syliphone label.",
+    "url": "https://www.barbesbrooklyn.com/calendar",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.640Z"
+  },
+  {
+    "id": "barbes-2026-12-31-new-year-s-eve-with-los-cumplea-os",
+    "title": "New Year's Eve with Los Cumpleaños",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-31",
+    "description": "Tropical psychedelia — cumbia, porro, salsa for New Year's Eve.",
+    "url": "https://www.barbesbrooklyn.com/calendar",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "cumbia",
+      "salsa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:12:58.640Z"
+  },
+  {
+    "id": "culturehub-2027-02-06-textile-speakers-crafting-messages-of-lo",
+    "title": "Textile Speakers: Crafting Messages of Love & Care",
+    "venue_id": "culturehub",
+    "venue_name": "CultureHub",
+    "date": "2027-02-06",
+    "description": "A workshop with Liza Stark where participants craft a bespoke fabric speaker with an embedded audio message as a gift for someone in their lives.",
+    "url": "https://www.culturehub.org/events/textile-speakers-crafting-messages-of-love-care",
+    "format": "workshop",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.224Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-20-cipr-maresco-pgm-2-in-human-urges",
+    "title": "Ciprì & Maresco Pgm 2: (In)Human Urges",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-20",
+    "time_start": "18:30",
+    "description": "Retrospective screening devoted to Italian filmmaking duo Daniele Ciprì and Franco Maresco, known for dark, surreal, satirical Sicilian cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62413",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.569Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-20-cipr-maresco-pgm-3-criminal-dis-organiza",
+    "title": "Ciprì & Maresco Pgm 3: Criminal (Dis)organization",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-20",
+    "time_start": "20:30",
+    "description": "Retrospective screening devoted to Italian filmmaking duo Daniele Ciprì and Franco Maresco, known for dark, surreal, satirical Sicilian cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62416",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.569Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-21-cipr-maresco-pgm-4-with-out-freedom",
+    "title": "Ciprì & Maresco Pgm 4: With(out) Freedom",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-21",
+    "time_start": "18:45",
+    "description": "Retrospective screening devoted to Italian filmmaking duo Daniele Ciprì and Franco Maresco, known for dark, surreal, satirical Sicilian cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62419",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.569Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-21-cipr-maresco-pgm-1-cinema",
+    "title": "Ciprì & Maresco Pgm 1: Cinema",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-21",
+    "time_start": "20:45",
+    "description": "Retrospective screening devoted to Italian filmmaking duo Daniele Ciprì and Franco Maresco, known for dark, surreal, satirical Sicilian cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62410",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.569Z"
+  },
+  {
+    "id": "filmmakers-coop-2026-12-20-sunday-with-genet-cinema-desire-and-revo",
+    "title": "Sunday with Genet: Cinema, Desire, and Revolt",
+    "venue_id": "filmmakers-coop",
+    "venue_name": "Film-Makers' Cooperative",
+    "date": "2026-12-20",
+    "time_start": "19:00",
+    "description": "The Film-Makers' Cooperative partners with Maysles Documentary Center to screen their 16mm print of Jean Genet's UN CHANT D'AMOUR alongside a slate of rare films exploring the intersections of queer desire, Black liberation, and revolutionary internationalism.",
+    "url": "https://film-makerscoop.com/screenings/sunday-with-genet-cinema-desire-and-revolt",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.938Z"
+  },
+  {
+    "id": "wonderville-2026-12-26-35th-line-clear-3",
+    "title": "35th Line Clear 3",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-26",
+    "time_start": "20:00",
+    "description": "A community arcade tournament/gathering centered on line-clear style games (e.g. Tetris), part of an ongoing series at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/35th-line-clear-3-12-26-26",
+    "format": "other",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.256Z"
+  },
+  {
+    "id": "wonderville-2026-12-20-an-animal-crossing-christmas",
+    "title": "An Animal Crossing Christmas",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-20",
+    "time_start": "14:30",
+    "time_end": "18:00",
+    "description": "A holiday-themed community meetup at the arcade centered on Animal Crossing, with seasonal decor and casual multiplayer play.",
+    "url": "https://www.wonderville.nyc/events/an-animal-crossing-christmas-12-20-26",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.255Z"
+  },
+  {
+    "id": "wonderville-2026-12-31--the-sopranos-and-undertale-and-also-tor",
+    "title": "「THE SOPRANOS and UNDERTALE and also TORADORA NEW YEAR’S EVE RAVE (Toby Fox and New Jersey Solidarity)」 presented by WEEB ADJACENT",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-31",
+    "time_start": "21:00",
+    "description": "A New Year's Eve rave/party mashing up Sopranos, Undertale, and Toradora references, presented by the Weeb Adjacent collective with a New Jersey Solidarity benefit angle.",
+    "url": "https://www.wonderville.nyc/events/the-sopranos-and-undertale-and-also-toradora-new-years-eve-rave-12-31-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.258Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-05-14-las-nietas-de-non-la-pared-del-ojo",
+    "title": "Las Nietas de Nonó: La Pared del Ojo",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-05-14",
+    "description": "An interdisciplinary, embodied performance/installation work by Puerto Rican duo Las Nietas de Nonó, known for durational pieces engaging memory and colonial history.",
+    "url": "https://abronsartscenter.org/programs/lasnietasdenono",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [
+      "installation"
+    ],
+    "matched_categories": [
+      "Contemporary Art",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.276Z"
+  },
+  {
+    "id": "roulette-2027-01-28-improv-nights-2027-a-tribute-to-derek-ba",
+    "title": "Improv Nights 2027: A Tribute to Derek Bailey Curated by Gabby Fluke-Mogul (Night 1)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-28",
+    "time_start": "20:00",
+    "description": "The fifth annual three-night celebration of the late guitarist Derek Bailey, bringing together master improvisers to perform in his memory.",
+    "url": "https://roulette.org/event/improv-nights-2027-a-tribute-to-derek-bailey-night-1/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.704Z"
+  },
+  {
+    "id": "roulette-2027-01-29-improv-nights-2027-a-tribute-to-derek-ba",
+    "title": "Improv Nights 2027: A Tribute to Derek Bailey Curated by David Watson (Night 2)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-29",
+    "time_start": "20:00",
+    "description": "The fifth annual three-night celebration of the late guitarist Derek Bailey, bringing together master improvisers to perform in his memory.",
+    "url": "https://roulette.org/event/improv-nights-2027-a-tribute-to-derek-bailey-night-2/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.704Z"
+  },
+  {
+    "id": "roulette-2027-01-27-randy-coleman-memorial-concert",
+    "title": "Randy Coleman Memorial Concert",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-27",
+    "time_start": "20:00",
+    "description": "A memorial concert honoring Randolph Coleman, beloved professor of Composition and Music Theory at the Oberlin Conservatory of Music, who passed away in early 2025.",
+    "url": "https://roulette.org/event/randy-coleman-memorial-concert/",
+    "price": "free",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:22.704Z"
+  },
+  {
+    "id": "architectural-league-2027-01-13-after-hours-distance-edition-tatiana-bil",
+    "title": "After Hours—Distance Edition: Tatiana Bilbao Estudio",
+    "venue_id": "architectural-league",
+    "venue_name": "Architectural League of New York",
+    "date": "2027-01-13",
+    "description": "A virtual studio visit in which Tatiana Bilbao ESTUDIO guides League members through their firm's Mexico City office, discussing their design practice.",
+    "url": "https://archleague.org/event/after-hours-distance-edition-tatiana-bilbao-estudio/",
+    "price": "members only",
+    "format": "tour",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:23.064Z"
+  },
+  {
+    "id": "nyas-2027-04-01-expanding-the-endocrine-landscape-peptid",
+    "title": "Expanding the Endocrine Landscape: Peptide Hormones, Receptors, and the Microbiome",
+    "venue_id": "nyas",
+    "venue_name": "New York Academy of Sciences",
+    "date": "2027-04-01",
+    "description": "A hybrid scientific symposium on peptide hormone signaling, receptors, and the microbiome.",
+    "url": "https://www.nyas.org/shaping-science/events/expanding-the-endocrine-landscape-peptide-hormones-receptors-and-the-microbiome",
+    "price": "free for members",
+    "format": "conference",
+    "interest_score": 3.1,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:23.075Z"
+  },
+  {
+    "id": "white-columns-2027-01-16-looking-back-the-17th-white-columns-annu",
+    "title": "Looking Back / The 17th White Columns Annual, Selected by Mutt Art Review",
+    "venue_id": "white-columns",
+    "venue_name": "White Columns",
+    "date": "2027-01-16",
+    "description": "Annual group exhibition surveying the past year in contemporary art, selected by Mutt Art Review. On view January 16 through February 27, 2027.",
+    "url": "https://whitecolumns.org/exhibitions/2027-the-17th-white-columns-annual-selected-by-mutt-art-review/",
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [
+      "contemporary-art"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:23.466Z"
+  },
+  {
+    "id": "public-records-2027-02-19-new-york-records-and-culture-with-frank-",
+    "title": "New York Records and Culture with Frank Ramos",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-02-19",
+    "time_start": "18:00",
+    "description": "Talk and listening session on New York's record and music culture with Frank Ramos, held Upstairs.",
+    "url": "https://link.dice.fm/wf538559e10d",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:23:23.484Z"
+  },
+  {
+    "id": "recess-art-2027-01-07-opening-the-center-for-sonic-research-sp",
+    "title": "Opening: The Center for Sonic Research & Speculative Futures",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2027-01-07",
+    "time_start": "19:00",
+    "description": "Opening event at Recess for a new project exploring sonic research and speculative futures, part of the gallery's artist-led programming on sound, technology, and imagined worlds.",
+    "url": "https://www.recessart.org/events/687-opening-the-center-for-sonic-research-speculative-futures",
+    "format": "opening",
+    "interest_score": 4,
+    "tags": [
+      "speculative-futures"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Worldbuilding & Speculative Design",
+      "Art & Technology",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:05.701Z"
+  },
+  {
+    "id": "danspace-project-2027-01-22-new-voices-new-creations-early-career-sh",
+    "title": "New Voices, New Creations: Early Career Showcase with Wendell Gray II, Dominica Greene, Glenn Potter-Takata, and Annie Minghao Wang",
+    "venue_id": "danspace-project",
+    "venue_name": "Danspace Project",
+    "date": "2027-01-22",
+    "description": "An early-career choreographer showcase at Danspace Project featuring Wendell Gray II, Dominica Greene, Glenn Potter-Takata, and Annie Minghao Wang, Jan. 22-23, 2027.",
+    "url": "https://danspaceproject.org/calendar/ws2027-new-voices/",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:05.725Z"
+  },
+  {
+    "id": "flushing-town-hall-2027-01-13-monthly-jazz-jam-born-in-january-django-",
+    "title": "Monthly Jazz Jam | Born in January: Django, Golson & Jobim",
+    "venue_id": "flushing-town-hall",
+    "venue_name": "Flushing Town Hall",
+    "date": "2027-01-13",
+    "description": "A jazz jam celebrating January-born legends Django Reinhardt, Benny Golson, and Tom Jobim, led by Carol Sudhalter.",
+    "url": "https://www.flushingtownhall.org/show-details/monthly-jazz-jam-born-in-january",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.114Z"
+  },
+  {
+    "id": "flushing-town-hall-2027-01-29-shared-light-art-heritage-new-beginnings",
+    "title": "Shared Light: Art • Heritage • New Beginnings",
+    "venue_id": "flushing-town-hall",
+    "venue_name": "Flushing Town Hall",
+    "date": "2027-01-29",
+    "description": "Group exhibition curated by Stephanie S. Lee featuring 12 NYC artists exploring how heritage is carried forward and reimagined, timed to Lunar New Year. On view through Feb 22; free RSVP for the opening reception.",
+    "url": "https://www.flushingtownhall.org/show-details/shared-light-art-heritage-new-beginnings",
+    "price": "free",
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.114Z"
+  },
+  {
+    "id": "flushing-town-hall-2027-02-10-monthly-jazz-jam-queens-of-february-ida-",
+    "title": "Monthly Jazz Jam | Queens of February: Ida Cox, Nancy Wilson & Nina Simone",
+    "venue_id": "flushing-town-hall",
+    "venue_name": "Flushing Town Hall",
+    "date": "2027-02-10",
+    "description": "A jazz jam celebrating February-born legends Ida Cox, Nancy Wilson, Nina Simone, and Lil Hardin Armstrong, led by Carol Sudhalter.",
+    "url": "https://www.flushingtownhall.org/show-details/monthly-jazz-jam-queens-of-february",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.114Z"
+  },
+  {
+    "id": "terraza-7-2026-12-21-maestro-rom-n-d-az-la-rumba-de-los-lunes",
+    "title": "Maestro Román Díaz & La Rumba de los Lunes",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-21",
+    "description": "Weekly Monday-night Cuban rumba session led by master percussionist Román Díaz.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-3",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.122Z"
+  },
+  {
+    "id": "terraza-7-2026-12-27-caracas-trio-venezuelan-jazz-latin-gramm",
+    "title": "Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-27",
+    "description": "Latin Grammy-nominated Caracas Trio performs Venezuelan jazz.",
+    "url": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-first-set-2",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-27-caracas-trio-venezuelan-jazz-latin-gramm",
+    "title": "Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-27",
+    "description": "Latin Grammy-nominated Caracas Trio performs Venezuelan jazz, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-second-set-2",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-28-maestro-rom-n-d-az-la-rumba-de-los-lunes",
+    "title": "Maestro Román Díaz & La Rumba de los Lunes",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-28",
+    "description": "Weekly Monday-night Cuban rumba session led by master percussionist Román Díaz.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-4",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-31-guachinangos-nyc-son-jarocho-cumbia-a-ne",
+    "title": "Guachinangos | NYC Son Jarocho & Cumbia | A New Year's Eve Celebration",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-31",
+    "description": "Son jarocho and cumbia New Year's Eve celebration with Guachinangos.",
+    "url": "https://www.terraza7.com/detalles-y-registro/guachinangos-nyc-son-jarocho-cumbia-a-new-years-eve-celebration-2-1",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "cumbia",
+      "son-jarocho"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.124Z"
+  },
+  {
+    "id": "terraza-7-2026-12-23-xianix-barrera-nueva-york-flamenco-city-",
+    "title": "Xianix Barrera & Nueva York Flamenco City | Flamenco | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-23",
+    "description": "Flamenco performance by Xianix Barrera and Nueva York Flamenco City.",
+    "url": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-first-set-3",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "flamenco"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-23-xianix-barrera-nueva-york-flamenco-city-",
+    "title": "Xianix Barrera & Nueva York Flamenco City | Flamenco | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-23",
+    "description": "Flamenco performance by Xianix Barrera and Nueva York Flamenco City, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-second-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "flamenco"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-24-baden-goyo-trio-guachafita-navide-a-vene",
+    "title": "Baden Goyo Trio | Guachafita Navideña Venezolana | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-24",
+    "description": "Venezuelan holiday music ('Guachafita Navideña') from Baden Goyo Trio.",
+    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita-navidena-venezolana-first-set",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-24-baden-goyo-trio-guachafita-navide-a-vene",
+    "title": "Baden Goyo Trio | Guachafita Navideña Venezolana | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-24",
+    "description": "Venezuelan holiday music ('Guachafita Navideña') from Baden Goyo Trio, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita-navidena-venezolana-second-set",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-25-maria-raquel-quintet-salsa-first-set",
+    "title": "Maria Raquel Quintet - Salsa | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-25",
+    "description": "Live salsa set from Maria Raquel Quintet.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-first-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "salsa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-25-maria-raquel-quintet-salsa-second-set",
+    "title": "Maria Raquel Quintet - Salsa | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-25",
+    "description": "Live salsa set from Maria Raquel Quintet, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-second-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "salsa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "film-forum-2026-12-21-madame-dubarry-silent-lubitsch-",
+    "title": "Madame DuBarry (Silent Lubitsch)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-21",
+    "time_start": "18:00",
+    "description": "Silent-era Ernst Lubitsch feature screened as part of the Silent Lubitsch repertory series.",
+    "url": "https://filmforum.org/film/madame-dubarry-silent-lubitsch",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-08-david-bowie-movie-star",
+    "title": "David Bowie, Movie Star",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-08",
+    "description": "Repertory series surveying David Bowie's film career, running through Jan 21.",
+    "url": "https://filmforum.org/series/david-bowie-movie-star",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-08-rehearsals-for-a-revolution",
+    "title": "Rehearsals for a Revolution",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-08",
+    "description": "Opening engagement of the documentary Rehearsals for a Revolution.",
+    "url": "https://filmforum.org/film/rehearsals-for-a-revolution",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2.1,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-15-the-red-hangar",
+    "title": "The Red Hangar",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-15",
+    "description": "Opening engagement of The Red Hangar at Film Forum.",
+    "url": "https://filmforum.org/film/the-red-hangar",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-22-iron-boy",
+    "title": "Iron Boy",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-22",
+    "description": "Opening engagement of Iron Boy at Film Forum.",
+    "url": "https://filmforum.org/film/iron-boy",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.131Z"
+  },
+  {
+    "id": "film-forum-2027-01-22-jacques-tati",
+    "title": "Jacques Tati",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-22",
+    "description": "Repertory series devoted to the films of Jacques Tati, running through Feb 4.",
+    "url": "https://filmforum.org/series/jacques-tati",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.132Z"
+  },
+  {
+    "id": "film-forum-2027-02-05-trial-of-hein",
+    "title": "Trial of Hein",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-02-05",
+    "description": "Opening engagement of Trial of Hein at Film Forum.",
+    "url": "https://filmforum.org/film/trial-of-hein",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.132Z"
+  },
+  {
+    "id": "film-forum-2027-02-19-one-more-time",
+    "title": "One More Time",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-02-19",
+    "description": "Opening engagement of One More Time at Film Forum.",
+    "url": "https://filmforum.org/film/one-more-time",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.132Z"
+  },
+  {
+    "id": "elsewhere-2027-01-22-laylit",
+    "title": "Laylit",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-22",
+    "time_start": "21:00",
+    "description": "Laylit, NYC's celebrated SWANA (Southwest Asian & North African) diaspora dance party, takes over Elsewhere's full venue with Arabic, Persian, and Mediterranean club sounds.",
+    "url": "https://www.elsewhere.club/events/2006307796628",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "diaspora"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.501Z"
+  },
+  {
+    "id": "elsewhere-2027-01-01-new-year-s-day-soul-summit",
+    "title": "New Year's Day: Soul Summit",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-01",
+    "time_start": "23:00",
+    "description": "Brooklyn's long-running Soul Summit sound-system collective brings reggae, soul, and dub selections to ring in the New Year.",
+    "url": "https://www.elsewhere.club/events/2004449764203",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "reggae",
+      "dub"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.500Z"
+  },
+  {
+    "id": "elsewhere-2027-01-08-club-para-so-rave-del-mundo",
+    "title": "Club Paraíso: Rave del Mundo",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-08",
+    "time_start": "22:30",
+    "description": "Club Paraíso's \"Rave del Mundo\" full-venue takeover blends global club sounds with Latin dance rhythms.",
+    "url": "https://www.elsewhere.club/events/2005050995502",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.500Z"
+  },
+  {
+    "id": "morus-2026-12-20-radical-history-walking-tour",
+    "title": "Radical History Walking Tour",
+    "venue_id": "morus",
+    "venue_name": "Museum of Reclaimed Urban Space",
+    "date": "2026-12-20",
+    "time_start": "15:00",
+    "description": "MoRUS's Radical History Walking Tour visits Lower East Side sites of squatting, community gardens, and tenement activism where residents fought gentrification and financial power. Runs weekly every Saturday and Sunday at 3pm.",
+    "url": "https://morusnyc.org/join-our-tours/",
+    "price": "varies",
+    "format": "walk",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:28:06.516Z"
   }
 ]
