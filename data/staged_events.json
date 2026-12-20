@@ -5548,5 +5548,140 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-20T08:12:58.640Z"
+  },
+  {
+    "id": "culturehub-2027-02-06-textile-speakers-crafting-messages-of-lo",
+    "title": "Textile Speakers: Crafting Messages of Love & Care",
+    "venue_id": "culturehub",
+    "venue_name": "CultureHub",
+    "date": "2027-02-06",
+    "description": "A workshop with Liza Stark where participants craft a bespoke fabric speaker with an embedded audio message as a gift for someone in their lives.",
+    "url": "https://www.culturehub.org/events/textile-speakers-crafting-messages-of-love-care",
+    "format": "workshop",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.224Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-20-cipr-maresco-pgm-2-in-human-urges",
+    "title": "Ciprì & Maresco Pgm 2: (In)Human Urges",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-20",
+    "time_start": "18:30",
+    "description": "Retrospective screening devoted to Italian filmmaking duo Daniele Ciprì and Franco Maresco, known for dark, surreal, satirical Sicilian cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62413",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.569Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-20-cipr-maresco-pgm-3-criminal-dis-organiza",
+    "title": "Ciprì & Maresco Pgm 3: Criminal (Dis)organization",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-20",
+    "time_start": "20:30",
+    "description": "Retrospective screening devoted to Italian filmmaking duo Daniele Ciprì and Franco Maresco, known for dark, surreal, satirical Sicilian cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62416",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.569Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-21-cipr-maresco-pgm-4-with-out-freedom",
+    "title": "Ciprì & Maresco Pgm 4: With(out) Freedom",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-21",
+    "time_start": "18:45",
+    "description": "Retrospective screening devoted to Italian filmmaking duo Daniele Ciprì and Franco Maresco, known for dark, surreal, satirical Sicilian cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62419",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.569Z"
+  },
+  {
+    "id": "anthology-film-archives-2026-12-21-cipr-maresco-pgm-1-cinema",
+    "title": "Ciprì & Maresco Pgm 1: Cinema",
+    "venue_id": "anthology-film-archives",
+    "venue_name": "Anthology Film Archives",
+    "date": "2026-12-21",
+    "time_start": "20:45",
+    "description": "Retrospective screening devoted to Italian filmmaking duo Daniele Ciprì and Franco Maresco, known for dark, surreal, satirical Sicilian cinema.",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62410",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.569Z"
+  },
+  {
+    "id": "filmmakers-coop-2026-12-20-sunday-with-genet-cinema-desire-and-revo",
+    "title": "Sunday with Genet: Cinema, Desire, and Revolt",
+    "venue_id": "filmmakers-coop",
+    "venue_name": "Film-Makers' Cooperative",
+    "date": "2026-12-20",
+    "time_start": "19:00",
+    "description": "The Film-Makers' Cooperative partners with Maysles Documentary Center to screen their 16mm print of Jean Genet's UN CHANT D'AMOUR alongside a slate of rare films exploring the intersections of queer desire, Black liberation, and revolutionary internationalism.",
+    "url": "https://film-makerscoop.com/screenings/sunday-with-genet-cinema-desire-and-revolt",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.938Z"
+  },
+  {
+    "id": "creative-time-2026-12-17-consejos-de-las-estrellas",
+    "title": "Consejos de las Estrellas",
+    "venue_id": "creative-time",
+    "venue_name": "Creative Time",
+    "date": "2026-12-17",
+    "description": "A new public art commission by Guadalupe Maravilla, presented by Creative Time, on view at Synod Hall at the Cathedral of St. John the Divine through February 7, 2027.",
+    "url": "https://creativetime.org/projects/guadalupe-maravilla-consejos-de-las-estrellas/",
+    "price": "free",
+    "format": "gallery",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-20T08:17:53.953Z"
   }
 ]
