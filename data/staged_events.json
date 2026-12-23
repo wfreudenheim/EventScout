@@ -6034,5 +6034,124 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-23T08:11:09.414Z"
+  },
+  {
+    "id": "maysles-documentary-center-2027-01-06-dear-lara",
+    "title": "Dear Lara",
+    "venue_id": "maysles-documentary-center",
+    "venue_name": "Maysles Documentary Center",
+    "date": "2027-01-06",
+    "description": "A documentary film screening at Maysles Documentary Center, part of the venue's ongoing calendar of community-focused nonfiction cinema.",
+    "url": "https://www.maysles.org/calendar/dear-lara",
+    "format": "screening",
+    "interest_score": 2.1,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:21:21.270Z"
+  },
+  {
+    "id": "maysles-documentary-center-2027-01-07-sound-spring",
+    "title": "Sound Spring",
+    "venue_id": "maysles-documentary-center",
+    "venue_name": "Maysles Documentary Center",
+    "date": "2027-01-07",
+    "description": "A documentary film screening at Maysles Documentary Center, part of the venue's ongoing calendar of community-focused nonfiction cinema.",
+    "url": "https://www.maysles.org/calendar/sound-spring",
+    "format": "screening",
+    "interest_score": 2.1,
+    "tags": [
+      "documentary"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:21:21.271Z"
+  },
+  {
+    "id": "creative-time-2027-02-07-consejos-de-las-estrellas",
+    "title": "Consejos de las Estrellas",
+    "venue_id": "creative-time",
+    "venue_name": "Creative Time",
+    "date": "2027-02-07",
+    "description": "A new public art commission by Guadalupe Maravilla, on view at Synod Hall at the Cathedral of St. John the Divine from December 17, 2026 through February 7, 2027.",
+    "url": "https://creativetime.org/projects/guadalupe-maravilla-consejos-de-las-estrellas/",
+    "price": "free",
+    "format": "gallery",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:21:21.660Z"
+  },
+  {
+    "id": "wonderville-2027-01-03-the-iparty-an-ipad-variety-show-",
+    "title": "The iParty: An iPad Variety Show!",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-03",
+    "time_start": "14:30",
+    "time_end": "18:00",
+    "description": "An interactive variety show built around iPad-based apps and games, performed live at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/the-iparty-an-ipad-variety-show-1-3-26",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:21:21.675Z"
+  },
+  {
+    "id": "wonderville-2027-01-04-unregistered-hypercam-tales-from-the-aug",
+    "title": "Unregistered HyperCam: Tales From the Aughts",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-04",
+    "time_start": "20:00",
+    "time_end": "23:00",
+    "description": "A nostalgia-themed screening night at Wonderville revisiting 2000s internet video culture via HyperCam-era recordings.",
+    "url": "https://www.wonderville.nyc/events/unregistered-hypercam-tales-from-the-aughts-1-4-26",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology",
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:21:21.675Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-01-23-from-chinatown-with-love-lunar-new-year-",
+    "title": "From Chinatown, With Love: Lunar New Year Arts Afternoon",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-01-23",
+    "description": "A community arts afternoon celebrating Lunar New Year, part of the From Chinatown, With Love series at Abrons Arts Center.",
+    "url": "https://abronsartscenter.org/programs/lunar-new-year-arts-afternoon2027",
+    "format": "festival",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:21:21.696Z"
   }
 ]
