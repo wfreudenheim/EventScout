@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "morus",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:08.690Z",
-    "completed_at": "2026-11-22T08:31:08.690Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "jack-arts",
     "scrape_tier_used": 3,
     "started_at": "2026-11-22T08:31:12.550Z",
@@ -4999,6 +4989,16 @@
     "started_at": "2026-12-20T08:28:06.530Z",
     "completed_at": "2026-12-20T08:28:06.530Z",
     "events_found": 6,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "union-docs",
+    "scrape_tier_used": 2,
+    "started_at": "2026-12-23T06:41:13.262Z",
+    "completed_at": "2026-12-23T06:41:13.262Z",
+    "events_found": 0,
     "events_new": 0,
     "status": "completed"
   }
