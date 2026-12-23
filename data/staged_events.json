@@ -6153,5 +6153,65 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-23T08:21:21.696Z"
+  },
+  {
+    "id": "roulette-2027-01-30-improv-nights-2027-a-tribute-to-derek-ba",
+    "title": "Improv Nights 2027: A Tribute to Derek Bailey Curated by Jim Staley (Night 3)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-30",
+    "time_start": "20:00",
+    "description": "Third and final night of the tribute to free-improvisation pioneer Derek Bailey, curated by Jim Staley.",
+    "url": "https://roulette.org/event/improv-nights-2027-a-tribute-to-derek-bailey-night-3/",
+    "price": "$25",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "improvisation"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:25:03.530Z"
+  },
+  {
+    "id": "the-kitchen-2027-02-06-cant",
+    "title": "Cant",
+    "venue_id": "the-kitchen",
+    "venue_name": "The Kitchen",
+    "date": "2027-02-06",
+    "description": "Steffani Jemison's exhibition 'Cant' is on view at The Kitchen through February 6, 2027. Jemison's work engages experimental video, text, and movement-based practice.",
+    "url": "https://thekitchen.org/on-view/cant/",
+    "format": "gallery",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:25:03.545Z"
+  },
+  {
+    "id": "public-records-2027-01-29-endzeit-x-pr-g-architectural-barker-coba",
+    "title": "Endzeit x PR: [g], Architectural, Barker, Cobahn, Kamran Sadeghi, Katatonic Silentio, Kudeki & Torsion",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-29",
+    "time_start": "19:00",
+    "description": "An industrial/techno-leaning showcase from the Endzeit series featuring experimental electronic acts including Barker and Architectural.",
+    "url": "https://link.dice.fm/X12e3805876d",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:25:04.719Z"
   }
 ]
