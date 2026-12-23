@@ -1,75 +1,5 @@
 [
   {
-    "agent_type": "aggregator-agent",
-    "target_id": "participant-inc",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:24.306Z",
-    "completed_at": "2026-11-22T08:31:24.306Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "recess-art",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:24.314Z",
-    "completed_at": "2026-11-22T08:31:24.314Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "amant",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:24.322Z",
-    "completed_at": "2026-11-22T08:31:24.322Z",
-    "events_found": 3,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "la-mama",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:24.336Z",
-    "completed_at": "2026-11-22T08:31:24.336Z",
-    "events_found": 3,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "index-space",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:24.350Z",
-    "completed_at": "2026-11-22T08:31:24.350Z",
-    "events_found": 4,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "movement-research",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:24.363Z",
-    "completed_at": "2026-11-22T08:31:24.363Z",
-    "events_found": 3,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "danspace-project",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:24.370Z",
-    "completed_at": "2026-11-22T08:31:24.370Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
     "agent_type": "venue-agent",
     "target_id": "union-docs",
     "scrape_tier_used": 2,
@@ -4999,6 +4929,76 @@
     "started_at": "2026-12-23T08:11:09.424Z",
     "completed_at": "2026-12-23T08:11:09.424Z",
     "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "microscope-gallery",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:16:03.887Z",
+    "completed_at": "2026-12-23T08:16:03.887Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "sfpc",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:16:03.901Z",
+    "completed_at": "2026-12-23T08:16:03.901Z",
+    "events_found": 9,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "prismatic-ground",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:16:06.784Z",
+    "completed_at": "2026-12-23T08:16:06.784Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "culturehub",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:16:09.321Z",
+    "completed_at": "2026-12-23T08:16:09.321Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "onassis-onx",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:16:09.330Z",
+    "completed_at": "2026-12-23T08:16:09.330Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "world-music-institute",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:16:11.855Z",
+    "completed_at": "2026-12-23T08:16:11.855Z",
+    "events_found": 10,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "issue-project-room",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:16:11.860Z",
+    "completed_at": "2026-12-23T08:16:11.860Z",
+    "events_found": 5,
     "events_new": 0,
     "status": "completed"
   }
