@@ -1,86 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "jack-arts",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:12.550Z",
-    "completed_at": "2026-11-22T08:31:12.550Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "drom",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:12.561Z",
-    "completed_at": "2026-11-22T08:31:12.561Z",
-    "events_found": 4,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "flushing-town-hall",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:12.566Z",
-    "completed_at": "2026-11-22T08:31:12.566Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "terraza-7",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:12.581Z",
-    "completed_at": "2026-11-22T08:31:12.581Z",
-    "events_found": 11,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "film-forum",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:12.593Z",
-    "completed_at": "2026-11-22T08:31:12.593Z",
-    "events_found": 10,
-    "events_new": 6,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "columbia-gsapp",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:12.599Z",
-    "completed_at": "2026-11-22T08:31:12.599Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "sculpture-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:12.605Z",
-    "completed_at": "2026-11-22T08:31:12.605Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "white-columns",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-22T08:31:24.297Z",
-    "completed_at": "2026-11-22T08:31:24.297Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "participant-inc",
     "scrape_tier_used": 3,
     "started_at": "2026-11-22T08:31:24.306Z",
@@ -4999,6 +4919,86 @@
     "started_at": "2026-12-23T06:41:13.262Z",
     "completed_at": "2026-12-23T06:41:13.262Z",
     "events_found": 0,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "terraza-7",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:11:09.373Z",
+    "completed_at": "2026-12-23T08:11:09.373Z",
+    "events_found": 5,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "vera-list-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:11:09.379Z",
+    "completed_at": "2026-12-23T08:11:09.379Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "nitehawk",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:11:09.389Z",
+    "completed_at": "2026-12-23T08:11:09.389Z",
+    "events_found": 3,
+    "events_new": 3,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "asia-society",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:11:09.398Z",
+    "completed_at": "2026-12-23T08:11:09.398Z",
+    "events_found": 10,
+    "events_new": 7,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "film-at-lincoln-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:11:09.403Z",
+    "completed_at": "2026-12-23T08:11:09.403Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "sculpture-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:11:09.412Z",
+    "completed_at": "2026-12-23T08:11:09.412Z",
+    "events_found": 2,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "performance-space-ny",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:11:09.419Z",
+    "completed_at": "2026-12-23T08:11:09.419Z",
+    "events_found": 6,
+    "events_new": 6,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "danspace-project",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-23T08:11:09.424Z",
+    "completed_at": "2026-12-23T08:11:09.424Z",
+    "events_found": 1,
     "events_new": 0,
     "status": "completed"
   }
