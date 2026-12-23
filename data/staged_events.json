@@ -6213,5 +6213,232 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-23T08:25:04.719Z"
+  },
+  {
+    "id": "la-mama-2027-01-15-anima-mundi",
+    "title": "Anima Mundi",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2027-01-15",
+    "time_start": "18:30",
+    "description": "A streaming presentation at La MaMa themed around the concept of the world-soul (anima mundi), part of the venue's winter 2027 season.",
+    "url": "https://lamama.org/anima-mundi/",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.192Z"
+  },
+  {
+    "id": "recess-art-2027-01-08-open-lab-with-sonic-liberation-devices",
+    "title": "Open Lab with Sonic Liberation Devices",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2027-01-08",
+    "time_start": "12:00",
+    "time_end": "14:00",
+    "description": "Free, hands-on drop-in lab offering help with music software and hardware; bring questions, troubleshoot your setup, and learn alongside other practitioners.",
+    "url": "https://www.recessart.org/events/688-open-lab-with-sonic-liberation-devices",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.200Z"
+  },
+  {
+    "id": "recess-art-2027-01-08-community-synth-jam",
+    "title": "Community Synth Jam",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2027-01-08",
+    "description": "Community jam session for modular synth and electronic music makers at Recess.",
+    "url": "https://www.recessart.org/events/689-community-synth-jam",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "electronic-music",
+      "modular-synth"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.200Z"
+  },
+  {
+    "id": "recess-art-2027-01-09-community-synth-jam",
+    "title": "Community Synth Jam",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2027-01-09",
+    "description": "Community jam session for modular synth and electronic music makers at Recess.",
+    "url": "https://www.recessart.org/events/689-community-synth-jam",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "electronic-music",
+      "modular-synth"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.201Z"
+  },
+  {
+    "id": "recess-art-2027-01-15-open-lab-with-sonic-liberation-devices",
+    "title": "Open Lab with Sonic Liberation Devices",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2027-01-15",
+    "time_start": "12:00",
+    "time_end": "14:00",
+    "description": "Free, hands-on drop-in lab offering help with music software and hardware; bring questions, troubleshoot your setup, and learn alongside other practitioners.",
+    "url": "https://www.recessart.org/events/688-open-lab-with-sonic-liberation-devices",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Hackerspaces & Creative Tech",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.200Z"
+  },
+  {
+    "id": "recess-art-2027-01-15-community-synth-jam",
+    "title": "Community Synth Jam",
+    "venue_id": "recess-art",
+    "venue_name": "Recess",
+    "date": "2027-01-15",
+    "description": "Community jam session for modular synth and electronic music makers at Recess.",
+    "url": "https://www.recessart.org/events/689-community-synth-jam",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "electronic-music",
+      "modular-synth"
+    ],
+    "matched_categories": [
+      "Sound & Music",
+      "Hackerspaces & Creative Tech"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.201Z"
+  },
+  {
+    "id": "drom-2026-12-31-yoi-toki-a-future-funk-vaporwave-new-yea",
+    "title": "Yoi Toki: A Future Funk/Vaporwave New Year's Eve",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2026-12-31",
+    "time_start": "21:00",
+    "description": "A New Year's Eve dance party featuring future funk, city pop, disco, and anime-inspired vaporwave sets from DJs Faith in the Glitch, Valentine, and GreenTeaWasted.",
+    "url": "https://dromnyc.com/event/yoi-toki-a-future-funk-vaporwave-new-years-eve/",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.568Z"
+  },
+  {
+    "id": "drom-2027-01-09-mert-firat-sevdigimiz-sarkilar-",
+    "title": "Mert Firat \"Sevdigimiz Sarkilar\"",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2027-01-09",
+    "time_start": "19:00",
+    "description": "Turkish actor and singer Mert Firat performs a concert of beloved songs (\"Sevdigimiz Sarkilar\"), drawing on his Turkish, Circassian, and Arab heritage.",
+    "url": "https://dromnyc.com/event/mert-firat-sevdigimiz-sarkilar/",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.568Z"
+  },
+  {
+    "id": "film-forum-2027-01-04-filipi-ana-q-a-with-filmmaker-rafael-man",
+    "title": "Filipiñana: Q&A with Filmmaker Rafael Manuel",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-04",
+    "time_start": "19:50",
+    "description": "Screening of the Filipino film Filipiñana followed by a Q&A with filmmaker Rafael Manuel.",
+    "url": "https://filmforum.org/events/event/filipinana-january-4",
+    "price": "$12 member / $18 general",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.927Z"
+  },
+  {
+    "id": "film-forum-2027-01-01-raise-the-red-lantern",
+    "title": "Raise the Red Lantern",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-01",
+    "description": "Zhang Yimou's classic Raise the Red Lantern returns to Film Forum by popular demand.",
+    "url": "https://filmforum.org/film/raise-the-red-lantern",
+    "price": "$12 member / $18 general",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.929Z"
+  },
+  {
+    "id": "film-forum-2027-01-06-all-of-a-sudden-q-a-with-stars-virginie-",
+    "title": "All of a Sudden: Q&A with Stars Virginie Efira & Tao Okamoto",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-06",
+    "time_start": "18:00",
+    "description": "Screening of All of a Sudden followed by a Q&A with stars Virginie Efira and Tao Okamoto.",
+    "url": "https://filmforum.org/events/event/all-of-a-sudden-january-6",
+    "price": "$12 member / $18 general",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-23T08:28:54.928Z"
   }
 ]
