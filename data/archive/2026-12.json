@@ -11391,5 +11391,322 @@
     "source_agent": "aggregator:inbox",
     "status": "archived",
     "discovered_at": "2026-12-20T08:12:58.640Z"
+  },
+  {
+    "id": "wonderville-2026-12-23-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-23",
+    "time_start": "20:00",
+    "time_end": null,
+    "description": "An open-play arcade night for the 10-player cabinet game Killer Queen.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-12-23-26",
+    "price": null,
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-16T08:24:11.196Z"
+  },
+  {
+    "id": "barbes-2026-12-23-mamady-kouyate-s-mandingo-ambassadors",
+    "title": "Mamady Kouyate's Mandingo Ambassadors",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-23",
+    "time_start": "22:00",
+    "description": "The sound of Guinea's 70s funk from one of the masters of the legendary Syliphone label.",
+    "url": "https://www.barbesbrooklyn.com/calendar",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:12:58.640Z"
+  },
+  {
+    "id": "wonderville-2026-12-23-the-fort90-broadcast-system-presents-a-c",
+    "title": "THE FORT90 BROADCAST SYSTEM presents: \"A _____ CHRISTMAS!\" (2026 edition)",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-23",
+    "time_start": "20:00",
+    "time_end": null,
+    "description": "A repeat screening of Fort90 Broadcast System's public-access-style holiday broadcast variety show at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-23-26",
+    "price": null,
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-16T08:24:11.196Z"
+  },
+  {
+    "id": "terraza-7-2026-12-23-xianix-barrera-nueva-york-flamenco-city-",
+    "title": "Xianix Barrera & Nueva York Flamenco City | Flamenco | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-23",
+    "description": "Flamenco performance by Xianix Barrera and Nueva York Flamenco City.",
+    "url": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-first-set-3",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "flamenco"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-23-xianix-barrera-nueva-york-flamenco-city-",
+    "title": "Xianix Barrera & Nueva York Flamenco City | Flamenco | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-23",
+    "description": "Flamenco performance by Xianix Barrera and Nueva York Flamenco City, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-second-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "flamenco"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-24-baden-goyo-trio-guachafita-navide-a-vene",
+    "title": "Baden Goyo Trio | Guachafita Navideña Venezolana | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-24",
+    "description": "Venezuelan holiday music ('Guachafita Navideña') from Baden Goyo Trio.",
+    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita-navidena-venezolana-first-set",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-24-baden-goyo-trio-guachafita-navide-a-vene",
+    "title": "Baden Goyo Trio | Guachafita Navideña Venezolana | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-24",
+    "description": "Venezuelan holiday music ('Guachafita Navideña') from Baden Goyo Trio, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita-navidena-venezolana-second-set",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-25-maria-raquel-quintet-salsa-first-set",
+    "title": "Maria Raquel Quintet - Salsa | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-25",
+    "description": "Live salsa set from Maria Raquel Quintet.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-first-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "salsa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-25-maria-raquel-quintet-salsa-second-set",
+    "title": "Maria Raquel Quintet - Salsa | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-25",
+    "description": "Live salsa set from Maria Raquel Quintet, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-second-set-4",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "salsa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "film-forum-2026-12-25-trouble-in-paradise-35mm-",
+    "title": "Trouble in Paradise (35mm)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-25",
+    "description": "Theatrical run opens for Ernst Lubitsch's Trouble in Paradise, presented in 35mm.",
+    "url": "https://filmforum.org/film/trouble-in-paradise",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-06T08:28:43.318Z"
+  },
+  {
+    "id": "film-forum-2026-12-25-trouble-in-paradise-in-35mm-",
+    "title": "Trouble in Paradise (in 35mm)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2026-12-25",
+    "description": "A 35mm repertory screening of Ernst Lubitsch's 1932 romantic comedy Trouble in Paradise, playing December 25-31.",
+    "url": "https://filmforum.org/film/trouble-in-paradise",
+    "price": "$12 members / $18 general",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [
+      "repertory-screening"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-09T08:28:04.128Z"
+  },
+  {
+    "id": "wonderville-2026-12-26-35th-line-clear-3",
+    "title": "35th Line Clear 3",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-26",
+    "time_start": "20:00",
+    "description": "A community arcade tournament/gathering centered on line-clear style games (e.g. Tetris), part of an ongoing series at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/35th-line-clear-3-12-26-26",
+    "format": "other",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:23:22.256Z"
+  },
+  {
+    "id": "nyc-resistor-2026-12-26-a-very-merry-paintmas-partake-nyc",
+    "title": "A Very Merry Paintmas @ Partake NYC",
+    "venue_id": "nyc-resistor",
+    "venue_name": "NYC Resistor",
+    "date": "2026-12-26",
+    "description": "Keep the Christmas magic alive with festive painting fun for kids and a special meet & greet with Santa Claus at Partake NYC!",
+    "url": "https://www.eventbrite.com/e/a-very-merry-paintmas-partake-nyc-tickets-2005719659494",
+    "format": "other",
+    "interest_score": 2.2,
+    "tags": [
+      "painting"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "tier3-claude",
+    "status": "archived",
+    "discovered_at": "2026-12-13T08:14:01.648Z"
+  },
+  {
+    "id": "elsewhere-2026-12-26-disco-tehran-end-of-year-party",
+    "title": "Disco Tehran - End of Year Party",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2026-12-26",
+    "time_start": "22:30",
+    "description": "An end-of-year edition of Disco Tehran, a recurring party series blending Persian music traditions with disco and electronic DJ sets, taking over Elsewhere's full venue.",
+    "url": "https://www.eventbrite.com/e/disco-tehran-end-of-year-party-tickets-2003976487620",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World music & global traditions — raga, gamelan, flamenco, klezmer, qawwali, afrobeat, etc.",
+      "Experimental music, electronic music, sound art, noise, modular synth"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-11-22T08:31:08.672Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-26-return-to-oz-35mm-",
+    "title": "Return to Oz (35mm)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-26",
+    "time_start": "15:00",
+    "description": "Walter Murch's only directorial feature: a brilliant, entirely surreal, Oscar-nominated-effects Disney sequel to The Wizard of Oz. Part of Practical Magic series.",
+    "url": "https://movingimage.us/calendar/",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:12:58.584Z"
+  },
+  {
+    "id": "terraza-7-2026-12-26-ricardo-osorio-el-ni-o-flamenco",
+    "title": "Ricardo Osorio \"El Niño\": Flamenco",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-26",
+    "time_start": "19:30",
+    "time_end": "22:30",
+    "description": "Flamenco evening with dancer Ricardo Osorio, guitarist Ricardito, and singer Juan Pedro Jimenez.",
+    "url": "https://terraza7.com",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [
+      "flamenco"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-23T08:11:09.360Z"
   }
 ]

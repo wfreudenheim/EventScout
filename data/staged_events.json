@@ -1935,26 +1935,6 @@
     "discovered_at": "2026-11-22T08:26:29.203Z"
   },
   {
-    "id": "elsewhere-2026-12-26-disco-tehran-end-of-year-party",
-    "title": "Disco Tehran - End of Year Party",
-    "venue_id": "elsewhere",
-    "venue_name": "Elsewhere",
-    "date": "2026-12-26",
-    "time_start": "22:30",
-    "description": "An end-of-year edition of Disco Tehran, a recurring party series blending Persian music traditions with disco and electronic DJ sets, taking over Elsewhere's full venue.",
-    "url": "https://www.eventbrite.com/e/disco-tehran-end-of-year-party-tickets-2003976487620",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World music & global traditions — raga, gamelan, flamenco, klezmer, qawwali, afrobeat, etc.",
-      "Experimental music, electronic music, sound art, noise, modular synth"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-11-22T08:31:08.672Z"
-  },
-  {
     "id": "elsewhere-2026-12-30-dylan-brady-nick-le-n",
     "title": "Dylan Brady, Nick León",
     "venue_id": "elsewhere",
@@ -2793,24 +2773,6 @@
     "discovered_at": "2026-12-06T08:28:42.832Z"
   },
   {
-    "id": "film-forum-2026-12-25-trouble-in-paradise-35mm-",
-    "title": "Trouble in Paradise (35mm)",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-12-25",
-    "description": "Theatrical run opens for Ernst Lubitsch's Trouble in Paradise, presented in 35mm.",
-    "url": "https://filmforum.org/film/trouble-in-paradise",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-06T08:28:43.318Z"
-  },
-  {
     "id": "film-forum-2027-01-01-un-flic",
     "title": "Un Flic",
     "venue_id": "film-forum",
@@ -3111,27 +3073,6 @@
     "discovered_at": "2026-12-09T08:28:04.102Z"
   },
   {
-    "id": "film-forum-2026-12-25-trouble-in-paradise-in-35mm-",
-    "title": "Trouble in Paradise (in 35mm)",
-    "venue_id": "film-forum",
-    "venue_name": "Film Forum",
-    "date": "2026-12-25",
-    "description": "A 35mm repertory screening of Ernst Lubitsch's 1932 romantic comedy Trouble in Paradise, playing December 25-31.",
-    "url": "https://filmforum.org/film/trouble-in-paradise",
-    "price": "$12 members / $18 general",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [
-      "repertory-screening"
-    ],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-09T08:28:04.128Z"
-  },
-  {
     "id": "elsewhere-2027-01-22-elsewhere-presents-anna-von-hausswolff-k",
     "title": "Elsewhere Presents: Anna von Hausswolff @ Knockdown Center",
     "venue_id": "elsewhere",
@@ -3247,26 +3188,6 @@
     "source_agent": "tier3-claude",
     "status": "staged",
     "discovered_at": "2026-12-13T08:14:01.111Z"
-  },
-  {
-    "id": "nyc-resistor-2026-12-26-a-very-merry-paintmas-partake-nyc",
-    "title": "A Very Merry Paintmas @ Partake NYC",
-    "venue_id": "nyc-resistor",
-    "venue_name": "NYC Resistor",
-    "date": "2026-12-26",
-    "description": "Keep the Christmas magic alive with festive painting fun for kids and a special meet & greet with Santa Claus at Partake NYC!",
-    "url": "https://www.eventbrite.com/e/a-very-merry-paintmas-partake-nyc-tickets-2005719659494",
-    "format": "other",
-    "interest_score": 2.2,
-    "tags": [
-      "painting"
-    ],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "tier3-claude",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:14:01.648Z"
   },
   {
     "id": "nyc-resistor-2027-01-15-wikipedia-day-nyc-2027",
@@ -3921,27 +3842,6 @@
     "discovered_at": "2026-12-16T08:19:14.603Z"
   },
   {
-    "id": "wonderville-2026-12-23-the-fort90-broadcast-system-presents-a-c",
-    "title": "THE FORT90 BROADCAST SYSTEM presents: \"A _____ CHRISTMAS!\" (2026 edition)",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-23",
-    "time_start": "20:00",
-    "time_end": null,
-    "description": "A repeat screening of Fort90 Broadcast System's public-access-style holiday broadcast variety show at Wonderville.",
-    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-23-26",
-    "price": null,
-    "format": "performance",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Art & Technology"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.196Z"
-  },
-  {
     "id": "wonderville-2026-12-28-open-vcr-night",
     "title": "OPEN VCR Night",
     "venue_id": "wonderville",
@@ -3957,27 +3857,6 @@
     "tags": [],
     "matched_categories": [
       "Art & Technology"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.196Z"
-  },
-  {
-    "id": "wonderville-2026-12-23-killer-queen-open-hive-night",
-    "title": "Killer Queen Open Hive Night",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-23",
-    "time_start": "20:00",
-    "time_end": null,
-    "description": "An open-play arcade night for the 10-player cabinet game Killer Queen.",
-    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-12-23-26",
-    "price": null,
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Games & Interactive"
     ],
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
@@ -4587,25 +4466,6 @@
     "discovered_at": "2026-12-20T08:12:58.571Z"
   },
   {
-    "id": "museum-of-moving-image-2026-12-26-return-to-oz-35mm-",
-    "title": "Return to Oz (35mm)",
-    "venue_id": "museum-of-moving-image",
-    "venue_name": "Museum of the Moving Image",
-    "date": "2026-12-26",
-    "time_start": "15:00",
-    "description": "Walter Murch's only directorial feature: a brilliant, entirely surreal, Oscar-nominated-effects Disney sequel to The Wizard of Oz. Part of Practical Magic series.",
-    "url": "https://movingimage.us/calendar/",
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:12:58.584Z"
-  },
-  {
     "id": "museum-of-moving-image-2027-04-01-marvels-of-media-festival-2027",
     "title": "Marvels of Media Festival 2027",
     "venue_id": "museum-of-moving-image",
@@ -4901,25 +4761,6 @@
     "discovered_at": "2026-12-20T08:12:58.628Z"
   },
   {
-    "id": "barbes-2026-12-23-mamady-kouyate-s-mandingo-ambassadors",
-    "title": "Mamady Kouyate's Mandingo Ambassadors",
-    "venue_id": "barbes",
-    "venue_name": "Barbès",
-    "date": "2026-12-23",
-    "time_start": "22:00",
-    "description": "The sound of Guinea's 70s funk from one of the masters of the legendary Syliphone label.",
-    "url": "https://www.barbesbrooklyn.com/calendar",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:12:58.640Z"
-  },
-  {
     "id": "barbes-2026-12-31-new-year-s-eve-with-los-cumplea-os",
     "title": "New Year's Eve with Los Cumpleaños",
     "venue_id": "barbes",
@@ -4958,25 +4799,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-20T08:17:53.224Z"
-  },
-  {
-    "id": "wonderville-2026-12-26-35th-line-clear-3",
-    "title": "35th Line Clear 3",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-26",
-    "time_start": "20:00",
-    "description": "A community arcade tournament/gathering centered on line-clear style games (e.g. Tetris), part of an ongoing series at Wonderville.",
-    "url": "https://www.wonderville.nyc/events/35th-line-clear-3-12-26-26",
-    "format": "other",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Games & Interactive"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:23:22.256Z"
   },
   {
     "id": "wonderville-2026-12-31--the-sopranos-and-undertale-and-also-tor",
@@ -5336,122 +5158,6 @@
     "discovered_at": "2026-12-20T08:28:06.124Z"
   },
   {
-    "id": "terraza-7-2026-12-23-xianix-barrera-nueva-york-flamenco-city-",
-    "title": "Xianix Barrera & Nueva York Flamenco City | Flamenco | First Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-23",
-    "description": "Flamenco performance by Xianix Barrera and Nueva York Flamenco City.",
-    "url": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-first-set-3",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "flamenco"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
-  },
-  {
-    "id": "terraza-7-2026-12-23-xianix-barrera-nueva-york-flamenco-city-",
-    "title": "Xianix Barrera & Nueva York Flamenco City | Flamenco | Second Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-23",
-    "description": "Flamenco performance by Xianix Barrera and Nueva York Flamenco City, second set.",
-    "url": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-second-set-4",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "flamenco"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
-  },
-  {
-    "id": "terraza-7-2026-12-24-baden-goyo-trio-guachafita-navide-a-vene",
-    "title": "Baden Goyo Trio | Guachafita Navideña Venezolana | First Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-24",
-    "description": "Venezuelan holiday music ('Guachafita Navideña') from Baden Goyo Trio.",
-    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita-navidena-venezolana-first-set",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
-  },
-  {
-    "id": "terraza-7-2026-12-24-baden-goyo-trio-guachafita-navide-a-vene",
-    "title": "Baden Goyo Trio | Guachafita Navideña Venezolana | Second Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-24",
-    "description": "Venezuelan holiday music ('Guachafita Navideña') from Baden Goyo Trio, second set.",
-    "url": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita-navidena-venezolana-second-set",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
-  },
-  {
-    "id": "terraza-7-2026-12-25-maria-raquel-quintet-salsa-first-set",
-    "title": "Maria Raquel Quintet - Salsa | First Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-25",
-    "description": "Live salsa set from Maria Raquel Quintet.",
-    "url": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-first-set-4",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "salsa"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
-  },
-  {
-    "id": "terraza-7-2026-12-25-maria-raquel-quintet-salsa-second-set",
-    "title": "Maria Raquel Quintet - Salsa | Second Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-25",
-    "description": "Live salsa set from Maria Raquel Quintet, second set.",
-    "url": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-second-set-4",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [
-      "salsa"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
-  },
-  {
     "id": "film-forum-2027-01-08-david-bowie-movie-star",
     "title": "David Bowie, Movie Star",
     "venue_id": "film-forum",
@@ -5652,29 +5358,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-20T08:28:06.500Z"
-  },
-  {
-    "id": "terraza-7-2026-12-26-ricardo-osorio-el-ni-o-flamenco",
-    "title": "Ricardo Osorio \"El Niño\": Flamenco",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-26",
-    "time_start": "19:30",
-    "time_end": "22:30",
-    "description": "Flamenco evening with dancer Ricardo Osorio, guitarist Ricardito, and singer Juan Pedro Jimenez.",
-    "url": "https://terraza7.com",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 2,
-    "tags": [
-      "flamenco"
-    ],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-23T08:11:09.360Z"
   },
   {
     "id": "nitehawk-2027-01-13-trash-baby-w-q-a-the-future-of-film-is-f",
@@ -6440,5 +6123,445 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-23T08:28:54.928Z"
+  },
+  {
+    "id": "union-docs-2027-01-07-jesus-general-contractor-live-reading-an",
+    "title": "Jesus, General Contractor — live reading and conversation with James N. Kienitz Wilkins and Chloe Lizotte",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2027-01-07",
+    "time_start": "19:30",
+    "description": "A live reading and conversation with experimental filmmaker James N. Kienitz Wilkins.",
+    "url": "https://www.uniondocs.org/",
+    "price": "varies",
+    "format": "reading",
+    "interest_score": 3.8,
+    "tags": [
+      "experimental-film"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.859Z"
+  },
+  {
+    "id": "union-docs-2027-01-14-chekhovian-with-meg-case-brad-porter-and",
+    "title": "Chekhovian — with Meg Case, Brad Porter and Ryan Czerwonko",
+    "venue_id": "union-docs",
+    "venue_name": "UnionDocs",
+    "date": "2027-01-14",
+    "time_start": "19:30",
+    "description": "A young New York theatre company presents work built around one year, one Chekhov play, and no financial incentive or guarantee of success.",
+    "url": "https://www.uniondocs.org/",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.859Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2027-01-29-sh-hei-imamura-the-entomologist-centenni",
+    "title": "Shōhei Imamura: The Entomologist (centennial retrospective)",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2027-01-29",
+    "time_start": "00:00",
+    "description": "Retrospective honoring Shōhei Imamura's centennial with new 4K restorations, including Palme d'Or winners The Ballad of Narayama and The Eel. Runs through Feb 11.",
+    "url": "https://www.filmlinc.org/",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.878Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2027-01-21-clarissa-q-a-with-arie-and-chuko-esiri",
+    "title": "Clarissa — Q&A with Arie and Chuko Esiri",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2027-01-21",
+    "time_start": "18:00",
+    "description": "Oscar nominee Sophie Okonedo stars in twin filmmakers Arie and Chuko Esiri's adaptation of Mrs. Dalloway, transposed to contemporary Nigeria. Q&A with the directors.",
+    "url": "https://www.filmlinc.org/",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.878Z"
+  },
+  {
+    "id": "film-at-lincoln-center-2027-01-22-clarissa-q-a-with-arie-and-chuko-esiri-s",
+    "title": "Clarissa — Q&A with Arie and Chuko Esiri (second night)",
+    "venue_id": "film-at-lincoln-center",
+    "venue_name": "Film at Lincoln Center",
+    "date": "2027-01-22",
+    "time_start": "18:00",
+    "description": "Second Q&A screening of Clarissa with directors Arie and Chuko Esiri.",
+    "url": "https://www.filmlinc.org/",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.878Z"
+  },
+  {
+    "id": "national-sawdust-2027-02-27-peni-candra-rini-with-shahzad-ismaily-an",
+    "title": "Peni Candra Rini with Shahzad Ismaily & Andy McGraw",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-02-27",
+    "time_start": "00:00",
+    "description": "Indonesian vocalist/gamelan artist Peni Candra Rini performs with experimental musician Shahzad Ismaily and ethnomusicologist Andy McGraw, presented by World Music Institute.",
+    "url": "https://worldmusicinstitute.org/",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "experimental-music",
+      "indonesian",
+      "world-music",
+      "gamelan"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.896Z"
+  },
+  {
+    "id": "asia-society-2027-01-03-satan-s-slaves-q-a-with-joko-anwar",
+    "title": "Satan's Slaves — Q&A with Joko Anwar",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-03",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "description": "Indonesian horror master Joko Anwar's surreal, franchise-spawning hit about a rural family's haunting after their matriarch's death. Followed by a Q&A with the director.",
+    "url": "https://asiasociety.org/new-york",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "horror",
+      "indonesian"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.919Z"
+  },
+  {
+    "id": "asia-society-2027-01-15-let-us-through-dear-ancestors-q-a-with-l",
+    "title": "Let Us Through, Dear Ancestors — Q&A with Lav Diaz and Isabel Sandoval",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-15",
+    "time_start": "18:30",
+    "time_end": "21:00",
+    "description": "Lav Diaz's epic set in 1617 colonial Philippines, following a Spanish friar's half-Filipino son on a dangerous quest. Q&A with Diaz and Isabel Sandoval.",
+    "url": "https://asiasociety.org/new-york",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.919Z"
+  },
+  {
+    "id": "asia-society-2027-01-22-figures-in-a-landscape-the-small-town-an",
+    "title": "Figures in a Landscape: The Small Town and Cocoon (Nuri Bilge Ceylan)",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-22",
+    "time_start": "18:30",
+    "time_end": "20:15",
+    "description": "Part of a five-film Nuri Bilge Ceylan retrospective spanning the Turkish auteur's early career.",
+    "url": "https://asiasociety.org/new-york",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.919Z"
+  },
+  {
+    "id": "asia-society-2027-01-23-figures-in-a-landscape-distant-nuri-bilg",
+    "title": "Figures in a Landscape: Distant (Nuri Bilge Ceylan)",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-23",
+    "time_start": "14:00",
+    "time_end": "15:50",
+    "description": "Part of a five-film Nuri Bilge Ceylan retrospective.",
+    "url": "https://asiasociety.org/new-york",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.919Z"
+  },
+  {
+    "id": "asia-society-2027-01-23-figures-in-a-landscape-once-upon-a-time-",
+    "title": "Figures in a Landscape: Once Upon a Time in Anatolia (Nuri Bilge Ceylan)",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-23",
+    "time_start": "17:30",
+    "time_end": "20:00",
+    "description": "Part of a five-film Nuri Bilge Ceylan retrospective.",
+    "url": "https://asiasociety.org/new-york",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.919Z"
+  },
+  {
+    "id": "asia-society-2027-01-24-figures-in-a-landscape-winter-sleep-nuri",
+    "title": "Figures in a Landscape: Winter Sleep (Nuri Bilge Ceylan)",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-24",
+    "time_start": "14:00",
+    "time_end": "17:15",
+    "description": "Palme d'Or winner closing a five-film Nuri Bilge Ceylan retrospective.",
+    "url": "https://asiasociety.org/new-york",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "landscape"
+    ],
+    "matched_categories": [
+      "Film & Cinema",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.919Z"
+  },
+  {
+    "id": "asia-society-2027-01-07-your-mother-your-mother-your-mother-q-a-",
+    "title": "Your Mother Your Mother Your Mother — Q&A with Bassam Tariq",
+    "venue_id": "asia-society",
+    "venue_name": "Asia Society",
+    "date": "2027-01-07",
+    "time_start": "18:30",
+    "time_end": "21:00",
+    "description": "Bassam Tariq's hybrid of religious commentary, samurai action and family drama starring Mahershala Ali. Q&A with the director moderated by Tomris Laffly.",
+    "url": "https://asiasociety.org/new-york",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.919Z"
+  },
+  {
+    "id": "sculpture-center-2027-01-27-opening-reception-berenice-olmedo-epithu",
+    "title": "Opening Reception: Berenice Olmedo: Epithumia and In Practice: Jianxin Tian",
+    "venue_id": "sculpture-center",
+    "venue_name": "SculptureCenter",
+    "date": "2027-01-27",
+    "time_start": "18:00",
+    "time_end": "20:00",
+    "description": "Opening reception for two new exhibitions at SculptureCenter.",
+    "url": "https://www.sculpture-center.org/",
+    "price": "free",
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.926Z"
+  },
+  {
+    "id": "museum-of-moving-image-2027-01-02-the-red-shoes-song-dance-series-",
+    "title": "The Red Shoes (Song & Dance series)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2027-01-02",
+    "time_start": "15:00",
+    "description": "Powell and Pressburger's backstage ballet masterpiece starring Moira Shearer. Also screens Jan 3 at noon.",
+    "url": "https://movingimage.org/",
+    "price": "free for members",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.933Z"
+  },
+  {
+    "id": "museum-of-moving-image-2027-01-06-curators-choice-2026-incl-the-odyssey-in",
+    "title": "Curators' Choice 2026 (incl. The Odyssey in 70mm, Jan 23-24)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2027-01-06",
+    "time_start": "00:00",
+    "description": "Annual survey of favorite films that premiered theatrically this past year, 30+ titles selected by MoMI curators, including The Odyssey in 70mm and Coyote vs. Acme. Runs through Feb 20.",
+    "url": "https://movingimage.org/",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.933Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-28-e-t-the-extra-terrestrial-practical-magi",
+    "title": "E.T. the Extra-Terrestrial (Practical Magic series)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-28",
+    "time_start": "00:00",
+    "description": "Spielberg's sci-fi classic on the big screen as part of MoMI's Practical Magic repertory series. Runs through Dec 31.",
+    "url": "https://movingimage.org/",
+    "price": "free for members",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.933Z"
+  },
+  {
+    "id": "barbes-2026-12-31-los-cumplea-os-new-year-s-eve",
+    "title": "Los Cumpleaños — New Year's Eve",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2026-12-31",
+    "time_start": "00:00",
+    "description": "Tropical psychedelia — cumbia, porro, salsa — ringing in the new year at Barbès.",
+    "url": "https://www.barbesbrooklyn.com/",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "cumbia",
+      "salsa"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.939Z"
+  },
+  {
+    "id": "barbes-2027-01-02-banda-de-los-muertos",
+    "title": "Banda de los Muertos",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2027-01-02",
+    "time_start": "22:00",
+    "description": "Jacob Garchik and Oscar Noriega lead this Sinaloa-style Mexican banda.",
+    "url": "https://www.barbesbrooklyn.com/",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.940Z"
+  },
+  {
+    "id": "barbes-2027-01-03-daisy-castro",
+    "title": "Daisy Castro",
+    "venue_id": "barbes",
+    "venue_name": "Barbès",
+    "date": "2027-01-03",
+    "time_start": "22:00",
+    "description": "Virtuoso violinist Daisy Castro hopscotches between Gypsy jazz, Arabic and Balkan music.",
+    "url": "https://www.barbesbrooklyn.com/",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "balkan"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:12:17.940Z"
   }
 ]
