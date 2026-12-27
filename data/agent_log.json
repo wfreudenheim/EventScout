@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "e-flux",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:17:21.976Z",
-    "completed_at": "2026-11-25T08:17:21.976Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "light-industry",
     "scrape_tier_used": 3,
     "started_at": "2026-11-25T08:17:21.982Z",
@@ -4999,6 +4989,16 @@
     "started_at": "2026-12-23T08:28:55.313Z",
     "completed_at": "2026-12-23T08:28:55.313Z",
     "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "union-docs",
+    "scrape_tier_used": 2,
+    "started_at": "2026-12-27T06:38:57.094Z",
+    "completed_at": "2026-12-27T06:38:57.094Z",
+    "events_found": 0,
     "events_new": 0,
     "status": "completed"
   }
