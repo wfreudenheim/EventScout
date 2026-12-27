@@ -6563,5 +6563,115 @@
     "source_agent": "aggregator:inbox",
     "status": "staged",
     "discovered_at": "2026-12-27T08:12:17.940Z"
+  },
+  {
+    "id": "performance-space-ny-2027-02-21-sigrid-lauren-angel-talk",
+    "title": "Sigrid Lauren: Angel Talk",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-02-21",
+    "time_start": "16:00",
+    "description": "A ritual technology of consciousness in which the body serves as both oracle and laboratory; through guided movement scores, meditation, improvisation, and collective choreographic inquiry, participants explore perception, consciousness, and the interplay of matter and mystery. 18+.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 4,
+    "tags": [
+      "perception",
+      "consciousness",
+      "improvisation"
+    ],
+    "matched_categories": [
+      "Philosophy & Critical Theory",
+      "Neuroscience, AI & Cognitive Science",
+      "Contemporary Art",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:19:45.241Z"
+  },
+  {
+    "id": "performance-space-ny-2027-03-07-poncili-creaci-n-beyond-body",
+    "title": "Poncili Creación: Beyond Body",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-03-07",
+    "time_start": "16:00",
+    "description": "A workshop broadening what counts as 'the body,' using techniques from puppetry and theater of the oppressed to question how the body relates to reality.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Worldbuilding & Speculative Design"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:19:45.241Z"
+  },
+  {
+    "id": "performance-space-ny-2027-03-21-grace-woodward-stelliformism-me-you-we-d",
+    "title": "Grace Woodward: Stelliformism — Me You We Dream",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-03-21",
+    "time_start": "16:00",
+    "description": "An exploration of the microcosmic and macrocosmic resonance of dreams and identity through meditative embodiment, sounding, and movement, inspired by the Deep Listening practices of Pauline Oliveros, IONE, and Heloise Gold.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:19:45.242Z"
+  },
+  {
+    "id": "performance-space-ny-2027-02-14-wip-feedback-front-with-lalin-vva-gillia",
+    "title": "WIP Feedback Front with Lalin VVA & Gillian Monty",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-02-14",
+    "time_start": "18:00",
+    "description": "A showcase of works in progress from Performance Space New York's Open Movement community; artists present projects in a casual setting to get audience feedback while works are still developing.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "performance",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:19:45.241Z"
+  },
+  {
+    "id": "performance-space-ny-2027-04-11-the-language-of-things-storytelling-thro",
+    "title": "The Language of Things: Storytelling Through Puppetry & Sound",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-04-11",
+    "time_start": "16:00",
+    "description": "A workshop on nonverbal storytelling through puppetry and sound, covering puppetry fundamentals (breath, focus, weight) and sound-based creation of atmosphere and emotional context without voice.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:19:45.242Z"
   }
 ]

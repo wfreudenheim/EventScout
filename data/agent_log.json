@@ -1,116 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "center-for-book-arts",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:21:28.545Z",
-    "completed_at": "2026-11-25T08:21:28.545Z",
-    "events_found": 2,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "wonderville",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:26.283Z",
-    "completed_at": "2026-11-25T08:22:26.283Z",
-    "events_found": 2,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "abrons-arts-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:26.299Z",
-    "completed_at": "2026-11-25T08:22:26.299Z",
-    "events_found": 4,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "moma-ps1",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:26.314Z",
-    "completed_at": "2026-11-25T08:22:26.314Z",
-    "events_found": 4,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "fridman-gallery",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:26.728Z",
-    "completed_at": "2026-11-25T08:22:26.728Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "public-records",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:26.751Z",
-    "completed_at": "2026-11-25T08:22:26.751Z",
-    "events_found": 7,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "time-spans",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:26.760Z",
-    "completed_at": "2026-11-25T08:22:26.760Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "swiss-institute",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:26.767Z",
-    "completed_at": "2026-11-25T08:22:26.767Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "national-sawdust",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:59.369Z",
-    "completed_at": "2026-11-25T08:22:59.369Z",
-    "events_found": 7,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "roulette",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:59.390Z",
-    "completed_at": "2026-11-25T08:22:59.390Z",
-    "events_found": 4,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "center-for-architecture",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-25T08:22:59.399Z",
-    "completed_at": "2026-11-25T08:22:59.399Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "cooper-union",
     "scrape_tier_used": 3,
     "started_at": "2026-11-25T08:22:59.408Z",
@@ -5000,6 +4890,116 @@
     "completed_at": "2026-12-27T08:12:17.945Z",
     "events_found": 3,
     "events_new": 3,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "microscope-gallery",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:17:36.132Z",
+    "completed_at": "2026-12-27T08:17:36.132Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "vera-list-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:17:36.147Z",
+    "completed_at": "2026-12-27T08:17:36.147Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "prismatic-ground",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:17:38.648Z",
+    "completed_at": "2026-12-27T08:17:38.648Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "culturehub",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:17:38.656Z",
+    "completed_at": "2026-12-27T08:17:38.656Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "interference-archive",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:17:41.291Z",
+    "completed_at": "2026-12-27T08:17:41.291Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "maysles-documentary-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:17:41.305Z",
+    "completed_at": "2026-12-27T08:17:41.305Z",
+    "events_found": 2,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "japan-society",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:17:41.311Z",
+    "completed_at": "2026-12-27T08:17:41.311Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "onassis-onx",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:19:45.220Z",
+    "completed_at": "2026-12-27T08:19:45.220Z",
+    "events_found": 1,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "issue-project-room",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:19:45.233Z",
+    "completed_at": "2026-12-27T08:19:45.233Z",
+    "events_found": 5,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "bitforms",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:19:45.239Z",
+    "completed_at": "2026-12-27T08:19:45.239Z",
+    "events_found": 3,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "performance-space-ny",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-27T08:19:45.248Z",
+    "completed_at": "2026-12-27T08:19:45.248Z",
+    "events_found": 5,
+    "events_new": 5,
     "status": "completed"
   }
 ]
