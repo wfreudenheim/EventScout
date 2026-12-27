@@ -6819,5 +6819,322 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-27T08:24:28.215Z"
+  },
+  {
+    "id": "morus-2027-01-15-sonic-dissent-book-release-abc-no-rio-ha",
+    "title": "Sonic Dissent: Book Release — ABC No Rio Hardcore Punk Matinees 1989-2016",
+    "venue_id": "morus",
+    "venue_name": "Museum of Reclaimed Urban Space",
+    "date": "2027-01-15",
+    "time_start": "19:00",
+    "description": "Book release celebration for Freddy Alva's 'Sonic Dissent,' a deep dive into ABC No Rio's NYC punk and DIY history, featuring a panel discussion and a DJ set.",
+    "url": "https://morusnyc.org/book-release-event-sonic-dissent-on-rivington-street-abc-no-rio-hardcore-punk-matinees-1989-2016/",
+    "price": "varies",
+    "format": "talk",
+    "interest_score": 2.5,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:27:49.457Z"
+  },
+  {
+    "id": "la-mama-2027-01-08-spider-rabbit",
+    "title": "Spider Rabbit",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2027-01-08",
+    "description": "A new experimental theater/performance work presented at La MaMa, running January 8-12, 2027.",
+    "url": "https://lamama.org/spider-rabbit-2027/",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:28:37.098Z"
+  },
+  {
+    "id": "la-mama-2027-01-09-io-vomito-yuan",
+    "title": "Io Vomito Yuan",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2027-01-09",
+    "description": "An experimental performance work presented at La MaMa, running January 9-15, 2027.",
+    "url": "https://lamama.org/iovomitoyuan/",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:28:37.099Z"
+  },
+  {
+    "id": "la-mama-2027-01-14-the-life-and-times-of-daisy-forbes",
+    "title": "The Life and Times of Daisy Forbes",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2027-01-14",
+    "description": "An experimental theater/performance piece presented at La MaMa, running January 14-17, 2027.",
+    "url": "https://lamama.org/the-life-and-times-of-daisy-forbes-2/",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:28:37.099Z"
+  },
+  {
+    "id": "danspace-project-2027-01-29-glassworks-featuring-anton-batagov-and-l",
+    "title": "Glassworks+ featuring Anton Batagov and Lucinda Childs",
+    "venue_id": "danspace-project",
+    "venue_name": "Danspace Project",
+    "date": "2027-01-29",
+    "description": "A music-and-dance program at Danspace Project pairing pianist/composer Anton Batagov with legendary postmodern choreographer Lucinda Childs, January 29-30, 2027.",
+    "url": "https://danspaceproject.org/calendar/ws2027-glassworks/",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:28:37.123Z"
+  },
+  {
+    "id": "jack-arts-2027-01-22-khristian-mendez-aguirre-cucaracha",
+    "title": "Khristian Mendez Aguirre: Cucaracha",
+    "venue_id": "jack-arts",
+    "venue_name": "JACK",
+    "date": "2027-01-22",
+    "description": "A new performance piece, Cucaracha, by Khristian Mendez Aguirre presented at JACK, running January 22-24, 2027.",
+    "url": "https://www.jackny.org/khristianmendezaguirre-cucaracha",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:28:37.132Z"
+  },
+  {
+    "id": "terraza-7-2026-12-31-guachinangos-nyc-son-jarocho-cumbia-new-",
+    "title": "Guachinangos | NYC Son Jarocho & Cumbia — New Year's Eve Celebration",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-31",
+    "description": "NYC-based Guachinangos ring in the New Year with Mexican son jarocho and cumbia.",
+    "url": "https://www.terraza7.com/detalles-y-registro/guachinangos-nyc-son-jarocho-cumbia-a-new-years-eve-celebration-2-1",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "cumbia",
+      "son-jarocho"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.493Z"
+  },
+  {
+    "id": "terraza-7-2027-01-06-the-pedro-giraudo-quartet-contemporary-t",
+    "title": "The Pedro Giraudo Quartet — Contemporary Tango",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2027-01-06",
+    "description": "Grammy-nominated bandleader Pedro Giraudo leads a quartet performing contemporary Argentine tango across two sets.",
+    "url": "https://www.terraza7.com/detalles-y-registro/the-pedro-giraudo-quartet-contemporary-tango-first-set-11",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.494Z"
+  },
+  {
+    "id": "terraza-7-2027-01-09-moneco-chicha-peruana",
+    "title": "MONECO — Chicha Peruana",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2027-01-09",
+    "description": "MONECO performs chicha peruana, the psychedelic Peruvian cumbia tradition, across two sets.",
+    "url": "https://www.terraza7.com/detalles-y-registro/moneco-chicha-peruana-first-set-9",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "cumbia"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.494Z"
+  },
+  {
+    "id": "terraza-7-2026-12-29-fredy-guzm-n-chacra-blues-peruvian-folk-",
+    "title": "Fredy Guzmán & Chacra Blues — Peruvian Folk & Rock",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-29",
+    "description": "Fredy Guzmán & Chacra Blues perform Peruvian folk and rock across two sets.",
+    "url": "https://www.terraza7.com/detalles-y-registro/fredy-guzman-chacra-blues-peruvian-folk-rock-first-set-1",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.493Z"
+  },
+  {
+    "id": "terraza-7-2027-01-01-helio-alves-trio-brazilian-jazz",
+    "title": "Helio Alves Trio — Brazilian Jazz",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2027-01-01",
+    "description": "Brazilian jazz pianist Helio Alves leads his trio across two sets to open the new year.",
+    "url": "https://www.terraza7.com/detalles-y-registro/helio-alves-trio-brazilian-jazz-first-set-11",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.493Z"
+  },
+  {
+    "id": "terraza-7-2027-01-03-john-ben-tez-the-revolution-latin-jazz-p",
+    "title": "John Benítez & The Revolution — Latin Jazz (plus Jam Session)",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2027-01-03",
+    "description": "Bassist John Benítez & The Revolution perform one set of Latin jazz, followed by an open jam session.",
+    "url": "https://www.terraza7.com/detalles-y-registro/john-benitez-the-revolution-latin-jazz-one-set-only-followed-by-a-jam-session",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.493Z"
+  },
+  {
+    "id": "terraza-7-2027-01-04-terraza-big-band-symphonic-journeys",
+    "title": "Terraza Big Band — Symphonic Journeys",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2027-01-04",
+    "description": "Terraza Big Band performs a program of large-ensemble Latin jazz arrangements.",
+    "url": "https://www.terraza7.com/detalles-y-registro/terraza-big-band-symphonic-journeys-10",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.494Z"
+  },
+  {
+    "id": "terraza-7-2027-01-08-manuel-valera-trio-modern-cuban-jazz",
+    "title": "Manuel Valera Trio — Modern Cuban Jazz",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2027-01-08",
+    "description": "Pianist Manuel Valera leads a trio performing modern Cuban jazz across two sets.",
+    "url": "https://www.terraza7.com/detalles-y-registro/manuel-valera-trio-modern-cuban-jazz-first-set-7",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.494Z"
+  },
+  {
+    "id": "terraza-7-2026-12-30-transoceanic-music-radio-live-set",
+    "title": "Transoceanic Music Radio — Live Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-30",
+    "description": "Live set from Transoceanic Music Radio spanning global musical traditions, performed across two sets at Terraza 7.",
+    "url": "https://www.terraza7.com/detalles-y-registro/transoceanic-music-radio-live-set-first-set-4",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [
+      "global-music"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.493Z"
+  },
+  {
+    "id": "film-forum-2027-01-01-un-flic-jean-pierre-melville-repertory-r",
+    "title": "Un Flic (Jean-Pierre Melville Repertory Run)",
+    "venue_id": "film-forum",
+    "venue_name": "Film Forum",
+    "date": "2027-01-01",
+    "description": "One-week repertory run of Jean-Pierre Melville's noir Un Flic.",
+    "url": "https://filmforum.org/film/un-flic",
+    "price": "$18",
+    "format": "screening",
+    "interest_score": 2.1,
+    "tags": [
+      "noir"
+    ],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:30:07.506Z"
   }
 ]
