@@ -6673,5 +6673,87 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-27T08:19:45.242Z"
+  },
+  {
+    "id": "creative-time-2026-12-17-consejos-de-las-estrellas",
+    "title": "Consejos de las Estrellas",
+    "venue_id": "creative-time",
+    "venue_name": "Creative Time",
+    "date": "2026-12-17",
+    "description": "A new public art commission by Guadalupe Maravilla, on view at Synod Hall at the Cathedral of St. John the Divine through February 7, 2027. Maravilla's work blends healing, migration, and cosmology themes in a site-specific installation outside the traditional gallery context.",
+    "url": "https://creativetime.org/projects/guadalupe-maravilla-consejos-de-las-estrellas/",
+    "price": "free",
+    "format": "opening",
+    "interest_score": 3,
+    "tags": [
+      "installation"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:22:36.297Z"
+  },
+  {
+    "id": "wonderville-2026-12-28-the-fort90-broadcast-system-presents-it-",
+    "title": "THE FORT90 BROADCAST SYSTEM presents: \"IT'S STILL DEAN-MAS TO ME DAMNIT\"",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-28",
+    "time_start": "22:00",
+    "description": "A public-access-style broadcast/variety night at Wonderville from the Fort90 Broadcast System collective, playing on holiday-themed parody programming.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-28-26",
+    "price": "varies",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:22:36.312Z"
+  },
+  {
+    "id": "wonderville-2027-01-03-vrog-takeover-open-decks-edition",
+    "title": "Vrog Takeover: Open Decks Edition",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-03",
+    "time_start": "20:00",
+    "description": "An open-decks DJ night at Wonderville hosted by the Vrog Takeover crew.",
+    "url": "https://www.wonderville.nyc/events/vrog-takeover-open-decks-edition-1-3-26",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:22:36.313Z"
+  },
+  {
+    "id": "wonderville-2027-01-07-weird-theater-kid-rock-upstart-crows-mar",
+    "title": "Weird Theater Kid Rock: Upstart Crows, Mars Ray & the Raptures, The King's Opera",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-07",
+    "time_start": "20:00",
+    "time_end": "23:00",
+    "description": "A three-act live rock show at Wonderville featuring Upstart Crows, Mars Ray & the Raptures, and The King's Opera.",
+    "url": "https://www.wonderville.nyc/events/weird-theater-kid-rock-upstart-crows-mars-ray-the-raptures-the-kings-opera-1-7-27",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:22:36.313Z"
   }
 ]
