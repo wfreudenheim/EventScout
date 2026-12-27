@@ -6755,5 +6755,69 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-27T08:22:36.313Z"
+  },
+  {
+    "id": "roulette-2027-01-13-william-parker-s-75th-birthday-celebrati",
+    "title": "William Parker's 75th Birthday Celebration (Winter Jazzfest)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-13",
+    "time_start": "20:00",
+    "description": "A birthday celebration for free-jazz bassist William Parker, opening with a trio featuring drummer Hamid Drake and saxophonist Shabaka, alongside sets from Wadada Leo Smith with Sylvie Courvoisier and Black Cherry & Shamanic Principle.",
+    "url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
+    "price": "$55",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:24:28.203Z"
+  },
+  {
+    "id": "roulette-2027-01-19-spirits-of-coltrane-winter-jazzfest-",
+    "title": "Spirits of Coltrane (Winter Jazzfest)",
+    "venue_id": "roulette",
+    "venue_name": "Roulette",
+    "date": "2027-01-19",
+    "time_start": "20:00",
+    "description": "Ravi Coltrane leads a centennial tribute to John Coltrane with an all-star ensemble including Miguel Atwood-Ferguson, Gary Bartz, Aja Monet, Morgan Guerin, Joel Ross, Brandee Younger, and Justin Brown, performing extended improvisations inspired by his legacy.",
+    "url": "https://roulette.org/event/spirits-of-coltrane-ravi-coltrane-miguel-atwood-ferguson/",
+    "price": "$55-65",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:24:28.203Z"
+  },
+  {
+    "id": "moma-ps1-2027-06-01-courtyard-commission-precious-okoyomon-a",
+    "title": "Courtyard Commission: Precious Okoyomon — Among the Flowers I Learned to Love: A Garden of Decreation",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2027-06-01",
+    "description": "Precious Okoyomon's inaugural Courtyard Commission transforms the museum's courtyard into a living, ever-growing forest of native and invasive plants, interactive sculpture, and sound — a durational installation exploring ecological co-existence. On view through 2028.",
+    "url": "https://www.momaps1.org/en/programs/747-courtyard-commission-precious-okoyomon",
+    "price": "varies",
+    "format": "gallery",
+    "interest_score": 4,
+    "tags": [
+      "sculpture",
+      "installation"
+    ],
+    "matched_categories": [
+      "Climate & Environment",
+      "Art & Technology",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-27T08:24:28.215Z"
   }
 ]
