@@ -7519,5 +7519,133 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-30T08:22:52.038Z"
+  },
+  {
+    "id": "helix-center-2027-01-09-dance-and-performance",
+    "title": "Dance and Performance",
+    "venue_id": "helix-center",
+    "venue_name": "The Helix Center",
+    "date": "2027-01-09",
+    "time_start": null,
+    "time_end": null,
+    "description": "A free interdisciplinary roundtable exploring movement, dance, and performance beyond ballet and commercial forms, examining the place of language, consciousness, spirit, and life in dance. Panelists bring perspectives from across disciplines to a subject largely unfamiliar even to art followers.",
+    "url": "https://www.helixcenter.org/roundtables/dance-and-performance/",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 4,
+    "tags": [
+      "consciousness"
+    ],
+    "matched_categories": [
+      "Philosophy & Critical Theory",
+      "Neuroscience, AI & Cognitive Science",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:26:58.866Z"
+  },
+  {
+    "id": "index-space-2027-02-07-musical-fabric-interfaces",
+    "title": "Musical Fabric Interfaces",
+    "venue_id": "index-space",
+    "venue_name": "Index Space",
+    "date": "2027-02-07",
+    "time_start": null,
+    "time_end": null,
+    "description": "A session hosted by Craftwork at Index Greenpoint exploring interactive fabric-based musical interfaces — an interdisciplinary mix of textile craft, electronics, and sound.",
+    "url": "https://www.index-space.org/programming/musical-fabric-interfaces-evt-AtlIP8G8FzW09cz?view=list",
+    "price": null,
+    "format": "workshop",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:26:58.919Z"
+  },
+  {
+    "id": "index-space-2027-01-24-intro-to-close-reading",
+    "title": "Intro to Close Reading",
+    "venue_id": "index-space",
+    "venue_name": "Index Space",
+    "date": "2027-01-24",
+    "time_start": null,
+    "time_end": null,
+    "description": "A workshop in close-reading practice hosted by Grace Perri Barnes at Index Greenpoint, part of Index's peer-led public programming.",
+    "url": "https://www.index-space.org/programming/intro-to-close-reading-evt-vQDRxMP6k2CR5wE?view=list",
+    "price": null,
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:26:58.919Z"
+  },
+  {
+    "id": "drom-2027-01-13-ara-dinkjian-the-new-york-gypsy-all-star",
+    "title": "Ara Dinkjian & The New York Gypsy All-Stars",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2027-01-13",
+    "time_start": "18:30",
+    "description": "World-renowned oud master Ara Dinkjian takes the stage with his quartet alongside the New York Gypsy All-Stars at DROM, for an evening of global musical mastery.",
+    "url": "https://dromnyc.com/event/ara-dinkjian-the-new-york-gypsy-all-stars/",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "global-music",
+      "oud"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:27:01.317Z"
+  },
+  {
+    "id": "morus-2027-01-15-book-release-sonic-dissent-on-rivington-",
+    "title": "Book Release: Sonic Dissent on Rivington Street — ABC No Rio Hardcore Punk Matinees 1989-2016",
+    "venue_id": "morus",
+    "venue_name": "Museum of Reclaimed Urban Space",
+    "date": "2027-01-15",
+    "time_start": "19:00",
+    "description": "Celebration of the release of Freddy Alva's book Sonic Dissent, a deep dive into ABC No Rio's NYC punk and DIY history, featuring a panel discussion and DJ set.",
+    "url": "https://morusnyc.org/book-release-event-sonic-dissent-on-rivington-street-abc-no-rio-hardcore-punk-matinees-1989-2016/",
+    "format": "reading",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:27:04.216Z"
+  },
+  {
+    "id": "elsewhere-2027-01-02-armana-khan-friends-w-amarji-king-sri-44",
+    "title": "Armana Khan & Friends w/ Amarji King, Sri, 444 + Spiral Sisters",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-02",
+    "time_start": "23:00",
+    "description": "A club night of global and diasporic sounds with Armana Khan and friends.",
+    "url": "https://www.eventbrite.com/e/armana-khan-friends-w-amarji-king-sri-444-spiral-sisters-tickets-2003466515279",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:27:04.229Z"
   }
 ]
