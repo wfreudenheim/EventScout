@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-27T06:39:12.962Z",
+  "fetched_at": "2026-12-30T06:42:36.325Z",
   "total": 134,
   "ok": 96,
-  "empty": 9,
-  "http": 21,
+  "empty": 8,
+  "http": 22,
   "error": 8,
   "venues": [
     {
@@ -12,7 +12,7 @@
       "url": "https://aaww.org/",
       "status": "ok",
       "http": 200,
-      "chars": 7760
+      "chars": 7822
     },
     {
       "id": "abrons-arts-center",
@@ -187,7 +187,7 @@
       "url": "https://bricartsmedia.org/celebrate-brooklyn/",
       "status": "ok",
       "http": 200,
-      "chars": 2448
+      "chars": 2449
     },
     {
       "id": "center-for-architecture",
@@ -195,7 +195,7 @@
       "url": "https://calendar.aiany.org/",
       "status": "ok",
       "http": 200,
-      "chars": 2080
+      "chars": 2967
     },
     {
       "id": "center-for-book-arts",
@@ -227,7 +227,7 @@
       "url": "https://www.arch.columbia.edu/events",
       "status": "ok",
       "http": 200,
-      "chars": 12791
+      "chars": 13079
     },
     {
       "id": "columbia-heyman",
@@ -330,7 +330,7 @@
       "url": "https://dromnyc.com/",
       "status": "ok",
       "http": 200,
-      "chars": 5461
+      "chars": 5290
     },
     {
       "id": "e-flux",
@@ -338,7 +338,7 @@
       "url": "https://www.e-flux.com/live",
       "status": "ok",
       "http": 200,
-      "chars": 2768
+      "chars": 3724
     },
     {
       "id": "electronic-arts-intermix",
@@ -354,7 +354,7 @@
       "url": "https://www.elsewhere.club/events",
       "status": "ok",
       "http": 200,
-      "chars": 7734
+      "chars": 7869
     },
     {
       "id": "emily-harvey-foundation",
@@ -395,7 +395,7 @@
       "url": "https://filmforum.org/now-playing",
       "status": "ok",
       "http": 200,
-      "chars": 15390
+      "chars": 15146
     },
     {
       "id": "film-noir-cinema",
@@ -426,9 +426,9 @@
       "id": "franklin-furnace",
       "name": "Franklin Furnace",
       "url": "https://franklinfurnace.org/",
-      "status": "ok",
-      "http": 200,
-      "chars": 6294
+      "status": "http",
+      "http": 409,
+      "note": "Conflict"
     },
     {
       "id": "fridman-gallery",
@@ -458,10 +458,9 @@
       "id": "guggenheim",
       "name": "Guggenheim",
       "url": "https://www.guggenheim.org/",
-      "status": "empty",
+      "status": "ok",
       "http": 200,
-      "chars": 264,
-      "note": "page text too short — likely JS-rendered"
+      "chars": 446
     },
     {
       "id": "harvestworks",
@@ -469,7 +468,7 @@
       "url": "https://www.harvestworks.org/",
       "status": "ok",
       "http": 200,
-      "chars": 2092
+      "chars": 2324
     },
     {
       "id": "helix-center",
@@ -477,7 +476,7 @@
       "url": "https://www.helixcenter.org/",
       "status": "ok",
       "http": 200,
-      "chars": 4031
+      "chars": 4723
     },
     {
       "id": "housing-works",
@@ -485,7 +484,7 @@
       "url": "https://www.housingworks.org/events",
       "status": "ok",
       "http": 200,
-      "chars": 3143
+      "chars": 3146
     },
     {
       "id": "index-space",
@@ -493,7 +492,7 @@
       "url": "https://www.index-space.org/",
       "status": "ok",
       "http": 200,
-      "chars": 8780
+      "chars": 9391
     },
     {
       "id": "interference-archive",
@@ -501,7 +500,7 @@
       "url": "https://interferencearchive.org/",
       "status": "ok",
       "http": 200,
-      "chars": 5361
+      "chars": 6113
     },
     {
       "id": "issue-project-room",
@@ -533,7 +532,7 @@
       "url": "https://japansociety.org/",
       "status": "ok",
       "http": 200,
-      "chars": 14053
+      "chars": 14119
     },
     {
       "id": "knockdown-center",
@@ -549,7 +548,7 @@
       "url": "https://www.lamama.org/",
       "status": "ok",
       "http": 200,
-      "chars": 10233
+      "chars": 10217
     },
     {
       "id": "light-industry",
@@ -629,7 +628,7 @@
       "url": "https://www.momaps1.org/calendar",
       "status": "ok",
       "http": 200,
-      "chars": 9531
+      "chars": 9545
     },
     {
       "id": "mono-no-aware",
@@ -693,7 +692,7 @@
       "url": "https://nationalsawdust.org/performances",
       "status": "ok",
       "http": 200,
-      "chars": 28619
+      "chars": 30030
     },
     {
       "id": "new-museum",
@@ -766,7 +765,7 @@
       "url": "https://tisch.nyu.edu/itp/events",
       "status": "ok",
       "http": 200,
-      "chars": 5965
+      "chars": 5969
     },
     {
       "id": "onassis-onx",
@@ -774,7 +773,7 @@
       "url": "https://onx.studio/",
       "status": "ok",
       "http": 200,
-      "chars": 2610
+      "chars": 3623
     },
     {
       "id": "participant-inc",
@@ -782,7 +781,7 @@
       "url": "https://participantinc.org/",
       "status": "ok",
       "http": 200,
-      "chars": 1818
+      "chars": 1887
     },
     {
       "id": "performance-space-ny",
@@ -822,7 +821,7 @@
       "url": "https://publicrecords.nyc/",
       "status": "ok",
       "http": 200,
-      "chars": 15474
+      "chars": 15558
     },
     {
       "id": "recess-art",
@@ -909,7 +908,7 @@
       "url": "https://www.spectacletheater.com",
       "status": "ok",
       "http": 200,
-      "chars": 1737
+      "chars": 953
     },
     {
       "id": "storefront-art-arch",
@@ -940,7 +939,7 @@
       "url": "https://terraza7.com/",
       "status": "ok",
       "http": 200,
-      "chars": 7890
+      "chars": 7923
     },
     {
       "id": "the-brick",
@@ -948,7 +947,7 @@
       "url": "https://www.bricktheater.com/",
       "status": "ok",
       "http": 200,
-      "chars": 6750
+      "chars": 6770
     },
     {
       "id": "the-drawing-center",
@@ -980,7 +979,7 @@
       "url": "https://www.thelotradio.com/",
       "status": "ok",
       "http": 200,
-      "chars": 2651
+      "chars": 2656
     },
     {
       "id": "the-new-school",
@@ -1061,7 +1060,7 @@
       "url": "https://whitney.org/events",
       "status": "ok",
       "http": 200,
-      "chars": 5401
+      "chars": 5473
     },
     {
       "id": "wonderville",
@@ -1069,7 +1068,7 @@
       "url": "https://www.wonderville.nyc/",
       "status": "ok",
       "http": 200,
-      "chars": 8276
+      "chars": 8186
     },
     {
       "id": "world-music-institute",

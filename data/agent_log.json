@@ -1,16 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "bard-graduate-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.196Z",
-    "completed_at": "2026-11-29T08:14:36.196Z",
-    "events_found": 1,
-    "events_new": 0,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "union-docs",
     "scrape_tier_used": 3,
     "started_at": "2026-11-29T08:14:36.204Z",
@@ -4999,6 +4989,16 @@
     "started_at": "2026-12-27T08:30:07.525Z",
     "completed_at": "2026-12-27T08:30:07.525Z",
     "events_found": 9,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "venue-agent",
+    "target_id": "union-docs",
+    "scrape_tier_used": 2,
+    "started_at": "2026-12-30T06:42:21.311Z",
+    "completed_at": "2026-12-30T06:42:21.311Z",
+    "events_found": 0,
     "events_new": 0,
     "status": "completed"
   }
