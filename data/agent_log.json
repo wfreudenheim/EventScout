@@ -1,86 +1,6 @@
 [
   {
     "agent_type": "aggregator-agent",
-    "target_id": "union-docs",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.204Z",
-    "completed_at": "2026-11-29T08:14:36.204Z",
-    "events_found": 4,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "anthology-film-archives",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.212Z",
-    "completed_at": "2026-11-29T08:14:36.212Z",
-    "events_found": 8,
-    "events_new": 2,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "film-at-lincoln-center",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.220Z",
-    "completed_at": "2026-11-29T08:14:36.220Z",
-    "events_found": 6,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "japan-society",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.227Z",
-    "completed_at": "2026-11-29T08:14:36.227Z",
-    "events_found": 4,
-    "events_new": 3,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "museum-of-moving-image",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.234Z",
-    "completed_at": "2026-11-29T08:14:36.234Z",
-    "events_found": 4,
-    "events_new": 4,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "triple-canopy",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.240Z",
-    "completed_at": "2026-11-29T08:14:36.240Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "pioneer-works",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.248Z",
-    "completed_at": "2026-11-29T08:14:36.248Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
-    "target_id": "columbia-gsapp",
-    "scrape_tier_used": 3,
-    "started_at": "2026-11-29T08:14:36.255Z",
-    "completed_at": "2026-11-29T08:14:36.255Z",
-    "events_found": 1,
-    "events_new": 1,
-    "status": "completed"
-  },
-  {
-    "agent_type": "aggregator-agent",
     "target_id": "brooklyn-rail",
     "scrape_tier_used": 3,
     "started_at": "2026-11-29T08:14:36.263Z",
@@ -5000,6 +4920,86 @@
     "completed_at": "2026-12-30T06:42:21.311Z",
     "events_found": 0,
     "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "nitehawk",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-30T08:12:02.473Z",
+    "completed_at": "2026-12-30T08:12:02.473Z",
+    "events_found": 5,
+    "events_new": 5,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "guggenheim",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-30T08:12:02.486Z",
+    "completed_at": "2026-12-30T08:12:02.486Z",
+    "events_found": 3,
+    "events_new": 3,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "terraza-7",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-30T08:12:02.495Z",
+    "completed_at": "2026-12-30T08:12:02.495Z",
+    "events_found": 4,
+    "events_new": 0,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "onassis-onx",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-30T08:12:02.505Z",
+    "completed_at": "2026-12-30T08:12:02.505Z",
+    "events_found": 2,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "film-at-lincoln-center",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-30T08:12:02.516Z",
+    "completed_at": "2026-12-30T08:12:02.516Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "la-mama",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-30T08:12:02.526Z",
+    "completed_at": "2026-12-30T08:12:02.526Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "the-shed",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-30T08:12:02.536Z",
+    "completed_at": "2026-12-30T08:12:02.536Z",
+    "events_found": 1,
+    "events_new": 1,
+    "status": "completed"
+  },
+  {
+    "agent_type": "aggregator-agent",
+    "target_id": "joe-s-pub",
+    "scrape_tier_used": 3,
+    "started_at": "2026-12-30T08:12:02.545Z",
+    "completed_at": "2026-12-30T08:12:02.545Z",
+    "events_found": 1,
+    "events_new": 1,
     "status": "completed"
   }
 ]

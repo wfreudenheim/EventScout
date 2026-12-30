@@ -11708,5 +11708,178 @@
     "source_agent": "aggregator:inbox",
     "status": "archived",
     "discovered_at": "2026-12-23T08:11:09.360Z"
+  },
+  {
+    "id": "terraza-7-2026-12-27-caracas-trio-venezuelan-jazz-latin-gramm",
+    "title": "Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | First Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-27",
+    "description": "Latin Grammy-nominated Caracas Trio performs Venezuelan jazz.",
+    "url": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-first-set-2",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "terraza-7-2026-12-27-caracas-trio-venezuelan-jazz-latin-gramm",
+    "title": "Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | Second Set",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-27",
+    "description": "Latin Grammy-nominated Caracas Trio performs Venezuelan jazz, second set.",
+    "url": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-second-set-2",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-27-the-four-horsemen-of-the-apocalypse-35mm",
+    "title": "The Four Horsemen of the Apocalypse (35mm)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-27",
+    "time_start": "12:15",
+    "description": "Vincente Minnelli's drama starring Glenn Ford as an Argentinean rancher who moves to Europe and joins the French Resistance; part of The Minnellis retrospective.",
+    "url": "https://movingimage.us/calendar/",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:12:58.584Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-28-e-t-the-extra-terrestrial-practical-magi",
+    "title": "E.T. the Extra-Terrestrial (Practical Magic series)",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-28",
+    "time_start": "00:00",
+    "description": "Spielberg's sci-fi classic on the big screen as part of MoMI's Practical Magic repertory series. Runs through Dec 31.",
+    "url": "https://movingimage.org/",
+    "price": "free for members",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-27T08:12:17.933Z"
+  },
+  {
+    "id": "terraza-7-2026-12-28-maestro-rom-n-d-az-la-rumba-de-los-lunes",
+    "title": "Maestro Román Díaz & La Rumba de los Lunes",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-28",
+    "description": "Weekly Monday-night Cuban rumba session led by master percussionist Román Díaz.",
+    "url": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-4",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-20T08:28:06.123Z"
+  },
+  {
+    "id": "wonderville-2026-12-28-open-vcr-night",
+    "title": "OPEN VCR Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-28",
+    "time_start": "19:00",
+    "time_end": "22:00",
+    "description": "A communal VHS-watching night at Wonderville where attendees bring and share analog video tapes.",
+    "url": "https://www.wonderville.nyc/events/openvcrnight-12-28-26",
+    "price": null,
+    "format": "screening",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-16T08:24:11.196Z"
+  },
+  {
+    "id": "wonderville-2026-12-28-the-fort90-broadcast-system-presents-it-",
+    "title": "THE FORT90 BROADCAST SYSTEM presents: \"IT'S STILL DEAN-MAS TO ME DAMNIT\"",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2026-12-28",
+    "time_start": "22:00",
+    "description": "A public-access-style broadcast/variety night at Wonderville from the Fort90 Broadcast System collective, playing on holiday-themed parody programming.",
+    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-28-26",
+    "price": "varies",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-27T08:22:36.312Z"
+  },
+  {
+    "id": "museum-of-moving-image-2026-12-29--80s-getaway-marathon",
+    "title": "'80s Getaway Marathon",
+    "venue_id": "museum-of-moving-image",
+    "venue_name": "Museum of the Moving Image",
+    "date": "2026-12-29",
+    "description": "All-day marathon of six beloved 1980s films, from The Great Muppet Caper to Risky Business, screened back-to-back.",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "archived",
+    "discovered_at": "2026-12-13T08:12:20.620Z"
+  },
+  {
+    "id": "terraza-7-2026-12-29-fredy-guzm-n-chacra-blues-peruvian-folk-",
+    "title": "Fredy Guzmán & Chacra Blues — Peruvian Folk & Rock",
+    "venue_id": "terraza-7",
+    "venue_name": "Terraza 7",
+    "date": "2026-12-29",
+    "description": "Fredy Guzmán & Chacra Blues perform Peruvian folk and rock across two sets.",
+    "url": "https://www.terraza7.com/detalles-y-registro/fredy-guzman-chacra-blues-peruvian-folk-rock-first-set-1",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "archived",
+    "discovered_at": "2026-12-27T08:30:07.493Z"
   }
 ]

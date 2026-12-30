@@ -1056,7 +1056,7 @@
     "scrape_tier": 3,
     "structured_source": null,
     "generated_scraper": null,
-    "last_checked": "2026-12-27T08:12:17.883Z"
+    "last_checked": "2026-12-30T08:12:02.514Z"
   },
   {
     "id": "museum-of-moving-image",
@@ -1133,7 +1133,7 @@
     "added_by": "manual",
     "status": "active",
     "scrape_notes": "Audit 2026-07: /calendar 404s, no obvious replacement (JS nav). WebFetch root and locate events path during sweep.",
-    "last_checked": "2026-12-16T08:12:24.894Z"
+    "last_checked": "2026-12-30T08:12:02.485Z"
   },
   {
     "id": "cooper-union",
@@ -1208,7 +1208,7 @@
     "added_by": "manual",
     "status": "active",
     "scrape_notes": "Sweep 2026-07: queue-it bot wall blocks fetching. Try off-peak or newsletter.",
-    "last_checked": "2026-12-20T08:12:58.638Z"
+    "last_checked": "2026-12-30T08:12:02.535Z"
   },
   {
     "id": "performance-space-ny",
@@ -2224,7 +2224,7 @@
     "relevance_score": 3,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-23T08:11:09.388Z"
+    "last_checked": "2026-12-30T08:12:02.472Z"
   },
   {
     "id": "japan-society",
@@ -2913,7 +2913,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-27T08:28:37.112Z"
+    "last_checked": "2026-12-30T08:12:02.525Z"
   },
   {
     "id": "harvestworks",
@@ -2960,7 +2960,7 @@
     "relevance_score": 4.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-27T08:19:45.219Z"
+    "last_checked": "2026-12-30T08:12:02.503Z"
   },
   {
     "id": "index-space",
@@ -3526,7 +3526,7 @@
     "relevance_score": 3.5,
     "added_by": "manual",
     "status": "active",
-    "last_checked": "2026-12-27T08:30:07.502Z"
+    "last_checked": "2026-12-30T08:12:02.493Z"
   },
   {
     "id": "lincoln-center-summer",
@@ -3646,7 +3646,7 @@
     "relevance_score": 2.5,
     "added_by": "aggregator",
     "status": "pending",
-    "last_checked": "2026-12-27T08:12:17.888Z"
+    "last_checked": "2026-12-30T08:12:02.543Z"
   },
   {
     "id": "nublu",
