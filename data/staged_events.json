@@ -7324,5 +7324,200 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-30T08:18:28.294Z"
+  },
+  {
+    "id": "wonderville-2027-01-02-kq-wonderville-monthly-byot-bring-your-o",
+    "title": "KQ Wonderville Monthly BYOT (Bring Your Own Team)!",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-02",
+    "time_start": "14:00",
+    "time_end": "18:00",
+    "description": "Monthly team-based Killer Queen cabinet tournament at Wonderville where players bring their own teams to compete.",
+    "url": "https://www.wonderville.nyc/events/kq-monthly-byot-1-2-27",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.631Z"
+  },
+  {
+    "id": "wonderville-2027-01-02-growl-arcade",
+    "title": "Growl ARCADE",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-02",
+    "time_start": "20:00",
+    "description": "A Growl-branded arcade/music night at Wonderville combining DJ sets with the venue's indie arcade cabinets.",
+    "url": "https://www.wonderville.nyc/events/growl-arcade-1-2-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.631Z"
+  },
+  {
+    "id": "wonderville-2027-01-06-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-06",
+    "time_start": "20:00",
+    "description": "A drop-in open-play community night for the four-player arcade cabinet game Killer Queen at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-1-6-27",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.632Z"
+  },
+  {
+    "id": "wonderville-2027-01-13-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-13",
+    "time_start": "20:00",
+    "description": "A drop-in open-play community night for the four-player arcade cabinet game Killer Queen at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-1-13-27",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.632Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-01-23-under-the-radar-symara-sarai-angelic-arc",
+    "title": "Under the Radar: Symara Sarai: Angelic Architectures",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-01-23",
+    "description": "A performance work presented as part of the Under the Radar festival at Abrons Arts Center, running January 13-23, 2027. Title suggests an interdisciplinary, site-specific exploration of architecture and embodiment.",
+    "url": "https://abronsartscenter.org/programs/UTR-angelic-architectures",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.652Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-02-28-from-chinatown-with-love-exhibition-resi",
+    "title": "From Chinatown, With Love — Exhibition: Resilient Roots",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-02-28",
+    "description": "A community exhibition at Abrons Arts Center, part of the From Chinatown, With Love series, on view January 16 through February 28, 2027 (closing date shown).",
+    "url": "https://abronsartscenter.org/programs/from-chinatown-with-love-exhibition2027",
+    "format": "gallery",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.652Z"
+  },
+  {
+    "id": "moma-ps1-2027-09-12-modern-spotlight-fred-wilson",
+    "title": "Modern Spotlight: Fred Wilson",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2027-09-12",
+    "description": "Single-work spotlight on Fred Wilson's sculpture To Die Upon A Kiss (2011), made with Murano glassblowers and titled after Othello's closing monologue. On view through Sep 12, 2027.",
+    "url": "https://www.momaps1.org/en/programs/884-modern-spotlight-fred-wilson",
+    "format": "gallery",
+    "interest_score": 2.2,
+    "tags": [
+      "sculpture"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:47.044Z"
+  },
+  {
+    "id": "national-sawdust-2027-01-08-icons-by-jill-steinberg",
+    "title": "ICONS by Jill Steinberg",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-01-08",
+    "time_start": "18:00",
+    "description": "Fifteen years of Jill Steinberg's photographic work captured primarily at National Sawdust and other stages (Barbican, Park Avenue Armory, Kennedy Center), exhibited at Bureau in Tribeca through Jan 22, 2027.",
+    "url": "https://www.nationalsawdust.org/event/icons-by-jill-steinberg",
+    "format": "opening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:47.066Z"
+  },
+  {
+    "id": "center-for-architecture-2027-01-06-nyserda-buildings-of-excellence-round-se",
+    "title": "NYSERDA Buildings of Excellence Round Seven Webinar",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2027-01-06",
+    "time_start": "10:00",
+    "time_end": "11:00",
+    "description": "A webinar with NYSERDA introducing Round Seven of the Buildings of Excellence Competition, which is open and accepting proposals through January 20, 2027.",
+    "url": "https://calendar.aiany.org/2027/01/06/nyserda-buildings-of-excellence-round-seven-webinar/",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:49.458Z"
+  },
+  {
+    "id": "public-records-2027-01-12-gentle-noise",
+    "title": "gentle—noise",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-12",
+    "time_start": "19:00",
+    "description": "Noise and experimental-sound event in the Sound Room, part of Public Records' sonically-immersive programming.",
+    "url": "https://luma.com/gentle-2jln",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "noise"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:52.038Z"
   }
 ]
