@@ -3096,24 +3096,6 @@
     "discovered_at": "2026-12-09T08:28:04.479Z"
   },
   {
-    "id": "museum-of-moving-image-2026-12-29--80s-getaway-marathon",
-    "title": "'80s Getaway Marathon",
-    "venue_id": "museum-of-moving-image",
-    "venue_name": "Museum of the Moving Image",
-    "date": "2026-12-29",
-    "description": "All-day marathon of six beloved 1980s films, from The Great Muppet Caper to Risky Business, screened back-to-back.",
-    "price": "varies",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-13T08:12:20.620Z"
-  },
-  {
     "id": "film-at-lincoln-center-2027-01-29-sh-hei-imamura-the-entomologist-retrospe",
     "title": "Shōhei Imamura: The Entomologist (retrospective)",
     "venue_id": "film-at-lincoln-center",
@@ -3842,27 +3824,6 @@
     "discovered_at": "2026-12-16T08:19:14.603Z"
   },
   {
-    "id": "wonderville-2026-12-28-open-vcr-night",
-    "title": "OPEN VCR Night",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-28",
-    "time_start": "19:00",
-    "time_end": "22:00",
-    "description": "A communal VHS-watching night at Wonderville where attendees bring and share analog video tapes.",
-    "url": "https://www.wonderville.nyc/events/openvcrnight-12-28-26",
-    "price": null,
-    "format": "screening",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "Art & Technology"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-16T08:24:11.196Z"
-  },
-  {
     "id": "wonderville-2026-12-30-killer-queen-open-hive-night",
     "title": "Killer Queen Open Hive Night",
     "venue_id": "wonderville",
@@ -4485,25 +4446,6 @@
     "discovered_at": "2026-12-20T08:12:58.585Z"
   },
   {
-    "id": "museum-of-moving-image-2026-12-27-the-four-horsemen-of-the-apocalypse-35mm",
-    "title": "The Four Horsemen of the Apocalypse (35mm)",
-    "venue_id": "museum-of-moving-image",
-    "venue_name": "Museum of the Moving Image",
-    "date": "2026-12-27",
-    "time_start": "12:15",
-    "description": "Vincente Minnelli's drama starring Glenn Ford as an Argentinean rancher who moves to Europe and joins the French Resistance; part of The Minnellis retrospective.",
-    "url": "https://movingimage.us/calendar/",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:12:58.584Z"
-  },
-  {
     "id": "film-at-lincoln-center-2027-01-01-goodbye-south-goodbye-hou-hsiao-hsien-",
     "title": "Goodbye South, Goodbye (Hou Hsiao-hsien)",
     "venue_id": "film-at-lincoln-center",
@@ -5079,62 +5021,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-20T08:28:06.114Z"
-  },
-  {
-    "id": "terraza-7-2026-12-27-caracas-trio-venezuelan-jazz-latin-gramm",
-    "title": "Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | First Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-27",
-    "description": "Latin Grammy-nominated Caracas Trio performs Venezuelan jazz.",
-    "url": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-first-set-2",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions",
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
-  },
-  {
-    "id": "terraza-7-2026-12-27-caracas-trio-venezuelan-jazz-latin-gramm",
-    "title": "Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | Second Set",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-27",
-    "description": "Latin Grammy-nominated Caracas Trio performs Venezuelan jazz, second set.",
-    "url": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-second-set-2",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions",
-      "Sound & Music"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
-  },
-  {
-    "id": "terraza-7-2026-12-28-maestro-rom-n-d-az-la-rumba-de-los-lunes",
-    "title": "Maestro Román Díaz & La Rumba de los Lunes",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-28",
-    "description": "Weekly Monday-night Cuban rumba session led by master percussionist Román Díaz.",
-    "url": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-4",
-    "format": "music",
-    "interest_score": 4,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-20T08:28:06.123Z"
   },
   {
     "id": "terraza-7-2026-12-31-guachinangos-nyc-son-jarocho-cumbia-a-ne",
@@ -6480,26 +6366,6 @@
     "discovered_at": "2026-12-27T08:12:17.933Z"
   },
   {
-    "id": "museum-of-moving-image-2026-12-28-e-t-the-extra-terrestrial-practical-magi",
-    "title": "E.T. the Extra-Terrestrial (Practical Magic series)",
-    "venue_id": "museum-of-moving-image",
-    "venue_name": "Museum of the Moving Image",
-    "date": "2026-12-28",
-    "time_start": "00:00",
-    "description": "Spielberg's sci-fi classic on the big screen as part of MoMI's Practical Magic repertory series. Runs through Dec 31.",
-    "url": "https://movingimage.org/",
-    "price": "free for members",
-    "format": "screening",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Film & Cinema"
-    ],
-    "source_agent": "aggregator:inbox",
-    "status": "staged",
-    "discovered_at": "2026-12-27T08:12:17.933Z"
-  },
-  {
     "id": "barbes-2026-12-31-los-cumplea-os-new-year-s-eve",
     "title": "Los Cumpleaños — New Year's Eve",
     "venue_id": "barbes",
@@ -6673,47 +6539,6 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-27T08:19:45.242Z"
-  },
-  {
-    "id": "creative-time-2026-12-17-consejos-de-las-estrellas",
-    "title": "Consejos de las Estrellas",
-    "venue_id": "creative-time",
-    "venue_name": "Creative Time",
-    "date": "2026-12-17",
-    "description": "A new public art commission by Guadalupe Maravilla, on view at Synod Hall at the Cathedral of St. John the Divine through February 7, 2027. Maravilla's work blends healing, migration, and cosmology themes in a site-specific installation outside the traditional gallery context.",
-    "url": "https://creativetime.org/projects/guadalupe-maravilla-consejos-de-las-estrellas/",
-    "price": "free",
-    "format": "opening",
-    "interest_score": 3,
-    "tags": [
-      "installation"
-    ],
-    "matched_categories": [
-      "Contemporary Art"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-27T08:22:36.297Z"
-  },
-  {
-    "id": "wonderville-2026-12-28-the-fort90-broadcast-system-presents-it-",
-    "title": "THE FORT90 BROADCAST SYSTEM presents: \"IT'S STILL DEAN-MAS TO ME DAMNIT\"",
-    "venue_id": "wonderville",
-    "venue_name": "Wonderville",
-    "date": "2026-12-28",
-    "time_start": "22:00",
-    "description": "A public-access-style broadcast/variety night at Wonderville from the Fort90 Broadcast System collective, playing on holiday-themed parody programming.",
-    "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-28-26",
-    "price": "varies",
-    "format": "other",
-    "interest_score": 2,
-    "tags": [],
-    "matched_categories": [
-      "Art & Technology"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-27T08:22:36.312Z"
   },
   {
     "id": "wonderville-2027-01-03-vrog-takeover-open-decks-edition",
@@ -6999,25 +6824,6 @@
     "discovered_at": "2026-12-27T08:30:07.494Z"
   },
   {
-    "id": "terraza-7-2026-12-29-fredy-guzm-n-chacra-blues-peruvian-folk-",
-    "title": "Fredy Guzmán & Chacra Blues — Peruvian Folk & Rock",
-    "venue_id": "terraza-7",
-    "venue_name": "Terraza 7",
-    "date": "2026-12-29",
-    "description": "Fredy Guzmán & Chacra Blues perform Peruvian folk and rock across two sets.",
-    "url": "https://www.terraza7.com/detalles-y-registro/fredy-guzman-chacra-blues-peruvian-folk-rock-first-set-1",
-    "price": "varies",
-    "format": "music",
-    "interest_score": 3,
-    "tags": [],
-    "matched_categories": [
-      "World Music & Global Traditions"
-    ],
-    "source_agent": "aggregator:web-sweep",
-    "status": "staged",
-    "discovered_at": "2026-12-27T08:30:07.493Z"
-  },
-  {
     "id": "terraza-7-2027-01-01-helio-alves-trio-brazilian-jazz",
     "title": "Helio Alves Trio — Brazilian Jazz",
     "venue_id": "terraza-7",
@@ -7136,5 +6942,710 @@
     "source_agent": "aggregator:web-sweep",
     "status": "staged",
     "discovered_at": "2026-12-27T08:30:07.506Z"
+  },
+  {
+    "id": "nitehawk-2027-01-25-enongo-w-q-a-",
+    "title": "ENONGO (w/ Q&A)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2027-01-25",
+    "description": "Award-winning animation-documentary hybrid about rapper, producer and PhD candidate Enongo Lumumba-Kasongo (SAMMUS), followed by a director Q&A.",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 4,
+    "tags": [
+      "animation",
+      "director-q&a",
+      "documentary"
+    ],
+    "matched_categories": [
+      "Experimental Animation & Moving Image",
+      "Sound & Music",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.454Z"
+  },
+  {
+    "id": "nitehawk-2027-01-02-2001-a-space-odyssey-35mm-",
+    "title": "2001: A Space Odyssey (35mm)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2027-01-02",
+    "description": "35mm screening of Kubrick's sci-fi classic as part of Nitehawk's 'The Story Continues' double-feature series pairing films with their decades-later sequels.",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Worldbuilding & Speculative Design",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.456Z"
+  },
+  {
+    "id": "nitehawk-2027-01-06-neo-tokyo-goku-midnight-eye-anime-after-",
+    "title": "Neo Tokyo & Goku: Midnight Eye (Anime After Dark)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2027-01-06",
+    "description": "Madhouse double feature kicking off Nitehawk's 2027 Anime After Dark series.",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Experimental Animation & Moving Image"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.456Z"
+  },
+  {
+    "id": "nitehawk-2027-01-08-beyond-the-black-rainbow",
+    "title": "Beyond the Black Rainbow",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2027-01-08",
+    "description": "Midnite screening of Panos Cosmatos's (Mandy) psychedelic sci-fi cult film, Nitehawk's first midnite movie of 2027.",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Worldbuilding & Speculative Design",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.456Z"
+  },
+  {
+    "id": "nitehawk-2027-01-11-2010-the-year-we-make-contact-35mm-",
+    "title": "2010: The Year We Make Contact (35mm)",
+    "venue_id": "nitehawk",
+    "venue_name": "Nitehawk Cinema",
+    "date": "2027-01-11",
+    "description": "35mm screening of the 2001 sequel, part of Nitehawk's 'The Story Continues' series.",
+    "price": "varies",
+    "format": "screening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Worldbuilding & Speculative Design",
+      "Film & Cinema"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.456Z"
+  },
+  {
+    "id": "guggenheim-2027-01-21-late-shift-kelly-moran",
+    "title": "Late Shift: Kelly Moran",
+    "venue_id": "guggenheim",
+    "venue_name": "Guggenheim",
+    "date": "2027-01-21",
+    "time_start": "18:30",
+    "time_end": "21:00",
+    "description": "Monthly after-hours series in the Guggenheim rotunda; NY composer/pianist Kelly Moran builds shimmering soundscapes live on piano, electronics, and custom software.",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.477Z"
+  },
+  {
+    "id": "guggenheim-2027-01-10-works-process-hudson-valley-shakespeare-",
+    "title": "Works & Process: Hudson Valley Shakespeare — The Minotaur",
+    "venue_id": "guggenheim",
+    "venue_name": "Guggenheim",
+    "date": "2027-01-10",
+    "time_start": "19:00",
+    "time_end": "20:15",
+    "description": "First look at The Minotaur, a new contemporary take on the myth by playwright Luis Quintero with director Lisa Peterson, developed at Eugene O'Neill Theater Center; presented with Under the Radar — Under Construction.",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.477Z"
+  },
+  {
+    "id": "guggenheim-2027-01-09-architecture-tours",
+    "title": "Architecture Tours",
+    "venue_id": "guggenheim",
+    "venue_name": "Guggenheim",
+    "date": "2027-01-09",
+    "time_start": "13:45",
+    "time_end": "14:45",
+    "description": "Hour-long docent tour of the Guggenheim's Frank Lloyd Wright building, covering its history, structure, and materials.",
+    "price": "varies",
+    "format": "tour",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.476Z"
+  },
+  {
+    "id": "onassis-onx-2027-01-09-hardcore-echoes",
+    "title": "hardcore echoes",
+    "venue_id": "onassis-onx",
+    "venue_name": "Onassis ONX",
+    "date": "2027-01-09",
+    "time_start": "19:30",
+    "description": "Ioanna Paraskevopoulou's sonic/choreographic piece collecting the lived memories of workers in now-fading hand-crafts (weaving, spinning, knitting); the body and hands as instruments of sensory memory. Part of Under the Radar 2027; runs through Jan 13. Installation on view after each showing.",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 5,
+    "tags": [
+      "installation"
+    ],
+    "matched_categories": [
+      "Contemporary Art",
+      "Philosophy & Critical Theory"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.497Z"
+  },
+  {
+    "id": "la-mama-2027-01-13-anima-mundi",
+    "title": "Anima Mundi",
+    "venue_id": "la-mama",
+    "venue_name": "La MaMa",
+    "date": "2027-01-13",
+    "description": "Degenerate Arts Ensemble's modern animist epic fusing visceral movement, live music and cinematic projected imagery, inspired by ancient ritual and Japanese supernatural woodblock prints — a meditation on reconnecting with the other-than-human world. Presented with Under the Radar Festival; runs through Jan 17, with a livestream performance Jan 15.",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 5,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Philosophy & Critical Theory",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.518Z"
+  },
+  {
+    "id": "the-shed-2027-01-03-imitation-of-life-final-performances-",
+    "title": "Imitation of Life (final performances)",
+    "venue_id": "the-shed",
+    "venue_name": "The Shed",
+    "date": "2027-01-03",
+    "description": "Final weekend of this reimagining of Fannie Hurst's story, with choreography by Baye & Asa and costumes by Qween Jean.",
+    "price": "varies",
+    "format": "performance",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.529Z"
+  },
+  {
+    "id": "joe-s-pub-2027-01-13-bala-bila",
+    "title": "BALA BILA",
+    "venue_id": "joe-s-pub",
+    "venue_name": "Joe's Pub",
+    "date": "2027-01-13",
+    "time_start": "21:30",
+    "description": "Balla Kouyate (Mali) and Matchume Zango (Mozambique) bring West and East African musical traditions — balafon, timbila, mbira, xitende — into kinetic conversation, mixing sampling and live loops.",
+    "price": "varies",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:inbox",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:12:02.538Z"
+  },
+  {
+    "id": "harvestworks-2026-12-30-hans-tammen-s-laschamps-excursion-for-th",
+    "title": "Hans Tammen's Laschamps Excursion for Third Eye Orchestra – Ideas, history and influences",
+    "venue_id": "harvestworks",
+    "venue_name": "Harvestworks",
+    "date": "2026-12-30",
+    "description": "A lecture by composer Hans Tammen on the ideas, history, and influences behind his Laschamps Excursion for Third Eye Orchestra, an experimental large-ensemble sound work.",
+    "url": "https://www.harvestworks.org/event/hans-tammens-laschamps-excursion-for-third-eye-orchestra-ideas-history-and-influences/",
+    "format": "talk",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Art & Technology"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:18:22.982Z"
+  },
+  {
+    "id": "e-flux-2027-01-12--other-subjects-of-desire-johanna-hedva-",
+    "title": "\"Other Subjects of Desire\": Johanna Hedva and Elvia Wilk in Conversation with Ben Eastham",
+    "venue_id": "e-flux",
+    "venue_name": "e-flux",
+    "date": "2027-01-12",
+    "time_start": "19:00",
+    "description": "Writers Johanna Hedva and Elvia Wilk -- both known for work spanning critical theory, illness and embodiment, and speculative fiction -- discuss their work in conversation with Ben Eastham at e-flux.",
+    "url": "https://www.eventbrite.com/e/other-subjects-of-desire-tickets-2008151382844",
+    "format": "talk",
+    "interest_score": 5,
+    "tags": [
+      "critical-theory"
+    ],
+    "matched_categories": [
+      "Philosophy & Critical Theory",
+      "Climate & Environment"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:18:25.784Z"
+  },
+  {
+    "id": "performance-space-ny-2027-05-09-puppies-puppies-posing-for-a-still-life",
+    "title": "Puppies Puppies: Posing for a Still Life",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-05-09",
+    "time_start": "16:00",
+    "description": "Conceptual and performance artist Puppies Puppies leads a workshop discussing and practicing poses used in still, durational performance.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [
+      "performance-art"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:18:25.804Z"
+  },
+  {
+    "id": "performance-space-ny-2027-05-16-kat-sotelo-object-permanence-abject-perm",
+    "title": "Kat Sotelo: Object Permanence // Abject Permanence",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-05-16",
+    "time_start": "16:00",
+    "description": "A workshop investigating how objects charged with history and memory can be incorporated into performance, played with, animated, and surrendered to -- exploring what happens when the object begins to hold the performer.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 3,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:18:25.804Z"
+  },
+  {
+    "id": "performance-space-ny-2027-04-25-amanda-schmidt-funto-omojola-wip-feedbac",
+    "title": "Amanda Schmidt & Funto Omojola: WIP Feedback Front",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-04-25",
+    "time_start": "18:00",
+    "description": "A showcase of works in progress from artists in Performance Space's extended network, presented in a casual setting for audience feedback.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:18:25.804Z"
+  },
+  {
+    "id": "performance-space-ny-2027-06-06-season-closing-wip-five-min-feedback-fro",
+    "title": "Season Closing: WIP Five Min Feedback Front",
+    "venue_id": "performance-space-ny",
+    "venue_name": "Performance Space New York",
+    "date": "2027-06-06",
+    "time_start": "16:00",
+    "description": "The Open Movement season closes with a rapid-fire works-in-progress showcase, offering artists brief feedback sessions in a casual, supportive setting.",
+    "url": "https://performancespacenewyork.org/shows/open-movement-spring-2027-duplicate/",
+    "price": "free",
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:18:25.804Z"
+  },
+  {
+    "id": "interference-archive-2027-01-16-listening-party-talk-on-barbara-dane-w-m",
+    "title": "Listening Party & Talk on Barbara Dane w/ Music Writer Jenn Pelly",
+    "venue_id": "interference-archive",
+    "venue_name": "Interference Archive",
+    "date": "2027-01-16",
+    "time_start": "19:00",
+    "description": "A listening party and talk centered on folk singer and activist Barbara Dane, examining her role in the international protest-song movement (including the Encuentro de la Canción Protesta in Cuba), with music writer Jenn Pelly.",
+    "url": "https://interferencearchive.org/event/listening-party-talk-on-barbara-dane-w-music-writer-jenn-pelly/",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:18:28.294Z"
+  },
+  {
+    "id": "wonderville-2027-01-02-kq-wonderville-monthly-byot-bring-your-o",
+    "title": "KQ Wonderville Monthly BYOT (Bring Your Own Team)!",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-02",
+    "time_start": "14:00",
+    "time_end": "18:00",
+    "description": "Monthly team-based Killer Queen cabinet tournament at Wonderville where players bring their own teams to compete.",
+    "url": "https://www.wonderville.nyc/events/kq-monthly-byot-1-2-27",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.631Z"
+  },
+  {
+    "id": "wonderville-2027-01-02-growl-arcade",
+    "title": "Growl ARCADE",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-02",
+    "time_start": "20:00",
+    "description": "A Growl-branded arcade/music night at Wonderville combining DJ sets with the venue's indie arcade cabinets.",
+    "url": "https://www.wonderville.nyc/events/growl-arcade-1-2-26",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music",
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.631Z"
+  },
+  {
+    "id": "wonderville-2027-01-06-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-06",
+    "time_start": "20:00",
+    "description": "A drop-in open-play community night for the four-player arcade cabinet game Killer Queen at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-1-6-27",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.632Z"
+  },
+  {
+    "id": "wonderville-2027-01-13-killer-queen-open-hive-night",
+    "title": "Killer Queen Open Hive Night",
+    "venue_id": "wonderville",
+    "venue_name": "Wonderville",
+    "date": "2027-01-13",
+    "time_start": "20:00",
+    "description": "A drop-in open-play community night for the four-player arcade cabinet game Killer Queen at Wonderville.",
+    "url": "https://www.wonderville.nyc/events/kq-open-hive-night-1-13-27",
+    "format": "other",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Games & Interactive"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.632Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-01-23-under-the-radar-symara-sarai-angelic-arc",
+    "title": "Under the Radar: Symara Sarai: Angelic Architectures",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-01-23",
+    "description": "A performance work presented as part of the Under the Radar festival at Abrons Arts Center, running January 13-23, 2027. Title suggests an interdisciplinary, site-specific exploration of architecture and embodiment.",
+    "url": "https://abronsartscenter.org/programs/UTR-angelic-architectures",
+    "format": "performance",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.652Z"
+  },
+  {
+    "id": "abrons-arts-center-2027-02-28-from-chinatown-with-love-exhibition-resi",
+    "title": "From Chinatown, With Love — Exhibition: Resilient Roots",
+    "venue_id": "abrons-arts-center",
+    "venue_name": "Abrons Arts Center",
+    "date": "2027-02-28",
+    "description": "A community exhibition at Abrons Arts Center, part of the From Chinatown, With Love series, on view January 16 through February 28, 2027 (closing date shown).",
+    "url": "https://abronsartscenter.org/programs/from-chinatown-with-love-exhibition2027",
+    "format": "gallery",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art",
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:44.652Z"
+  },
+  {
+    "id": "moma-ps1-2027-09-12-modern-spotlight-fred-wilson",
+    "title": "Modern Spotlight: Fred Wilson",
+    "venue_id": "moma-ps1",
+    "venue_name": "MoMA PS1",
+    "date": "2027-09-12",
+    "description": "Single-work spotlight on Fred Wilson's sculpture To Die Upon A Kiss (2011), made with Murano glassblowers and titled after Othello's closing monologue. On view through Sep 12, 2027.",
+    "url": "https://www.momaps1.org/en/programs/884-modern-spotlight-fred-wilson",
+    "format": "gallery",
+    "interest_score": 2.2,
+    "tags": [
+      "sculpture"
+    ],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:47.044Z"
+  },
+  {
+    "id": "national-sawdust-2027-01-08-icons-by-jill-steinberg",
+    "title": "ICONS by Jill Steinberg",
+    "venue_id": "national-sawdust",
+    "venue_name": "National Sawdust",
+    "date": "2027-01-08",
+    "time_start": "18:00",
+    "description": "Fifteen years of Jill Steinberg's photographic work captured primarily at National Sawdust and other stages (Barbican, Park Avenue Armory, Kennedy Center), exhibited at Bureau in Tribeca through Jan 22, 2027.",
+    "url": "https://www.nationalsawdust.org/event/icons-by-jill-steinberg",
+    "format": "opening",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:47.066Z"
+  },
+  {
+    "id": "center-for-architecture-2027-01-06-nyserda-buildings-of-excellence-round-se",
+    "title": "NYSERDA Buildings of Excellence Round Seven Webinar",
+    "venue_id": "center-for-architecture",
+    "venue_name": "Center for Architecture / AIA New York",
+    "date": "2027-01-06",
+    "time_start": "10:00",
+    "time_end": "11:00",
+    "description": "A webinar with NYSERDA introducing Round Seven of the Buildings of Excellence Competition, which is open and accepting proposals through January 20, 2027.",
+    "url": "https://calendar.aiany.org/2027/01/06/nyserda-buildings-of-excellence-round-seven-webinar/",
+    "format": "talk",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Architecture & Urbanism"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:49.458Z"
+  },
+  {
+    "id": "public-records-2027-01-12-gentle-noise",
+    "title": "gentle—noise",
+    "venue_id": "public-records",
+    "venue_name": "Public Records",
+    "date": "2027-01-12",
+    "time_start": "19:00",
+    "description": "Noise and experimental-sound event in the Sound Room, part of Public Records' sonically-immersive programming.",
+    "url": "https://luma.com/gentle-2jln",
+    "format": "music",
+    "interest_score": 3,
+    "tags": [
+      "noise"
+    ],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:22:52.038Z"
+  },
+  {
+    "id": "helix-center-2027-01-09-dance-and-performance",
+    "title": "Dance and Performance",
+    "venue_id": "helix-center",
+    "venue_name": "The Helix Center",
+    "date": "2027-01-09",
+    "time_start": null,
+    "time_end": null,
+    "description": "A free interdisciplinary roundtable exploring movement, dance, and performance beyond ballet and commercial forms, examining the place of language, consciousness, spirit, and life in dance. Panelists bring perspectives from across disciplines to a subject largely unfamiliar even to art followers.",
+    "url": "https://www.helixcenter.org/roundtables/dance-and-performance/",
+    "price": "free",
+    "format": "talk",
+    "interest_score": 4,
+    "tags": [
+      "consciousness"
+    ],
+    "matched_categories": [
+      "Philosophy & Critical Theory",
+      "Neuroscience, AI & Cognitive Science",
+      "Contemporary Art"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:26:58.866Z"
+  },
+  {
+    "id": "index-space-2027-02-07-musical-fabric-interfaces",
+    "title": "Musical Fabric Interfaces",
+    "venue_id": "index-space",
+    "venue_name": "Index Space",
+    "date": "2027-02-07",
+    "time_start": null,
+    "time_end": null,
+    "description": "A session hosted by Craftwork at Index Greenpoint exploring interactive fabric-based musical interfaces — an interdisciplinary mix of textile craft, electronics, and sound.",
+    "url": "https://www.index-space.org/programming/musical-fabric-interfaces-evt-AtlIP8G8FzW09cz?view=list",
+    "price": null,
+    "format": "workshop",
+    "interest_score": 4,
+    "tags": [],
+    "matched_categories": [
+      "Art & Technology",
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:26:58.919Z"
+  },
+  {
+    "id": "index-space-2027-01-24-intro-to-close-reading",
+    "title": "Intro to Close Reading",
+    "venue_id": "index-space",
+    "venue_name": "Index Space",
+    "date": "2027-01-24",
+    "time_start": null,
+    "time_end": null,
+    "description": "A workshop in close-reading practice hosted by Grace Perri Barnes at Index Greenpoint, part of Index's peer-led public programming.",
+    "url": "https://www.index-space.org/programming/intro-to-close-reading-evt-vQDRxMP6k2CR5wE?view=list",
+    "price": null,
+    "format": "workshop",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Language & Culture"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:26:58.919Z"
+  },
+  {
+    "id": "drom-2027-01-13-ara-dinkjian-the-new-york-gypsy-all-star",
+    "title": "Ara Dinkjian & The New York Gypsy All-Stars",
+    "venue_id": "drom",
+    "venue_name": "DROM",
+    "date": "2027-01-13",
+    "time_start": "18:30",
+    "description": "World-renowned oud master Ara Dinkjian takes the stage with his quartet alongside the New York Gypsy All-Stars at DROM, for an evening of global musical mastery.",
+    "url": "https://dromnyc.com/event/ara-dinkjian-the-new-york-gypsy-all-stars/",
+    "format": "music",
+    "interest_score": 4,
+    "tags": [
+      "global-music",
+      "oud"
+    ],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:27:01.317Z"
+  },
+  {
+    "id": "morus-2027-01-15-book-release-sonic-dissent-on-rivington-",
+    "title": "Book Release: Sonic Dissent on Rivington Street — ABC No Rio Hardcore Punk Matinees 1989-2016",
+    "venue_id": "morus",
+    "venue_name": "Museum of Reclaimed Urban Space",
+    "date": "2027-01-15",
+    "time_start": "19:00",
+    "description": "Celebration of the release of Freddy Alva's book Sonic Dissent, a deep dive into ABC No Rio's NYC punk and DIY history, featuring a panel discussion and DJ set.",
+    "url": "https://morusnyc.org/book-release-event-sonic-dissent-on-rivington-street-abc-no-rio-hardcore-punk-matinees-1989-2016/",
+    "format": "reading",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "Sound & Music"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:27:04.216Z"
+  },
+  {
+    "id": "elsewhere-2027-01-02-armana-khan-friends-w-amarji-king-sri-44",
+    "title": "Armana Khan & Friends w/ Amarji King, Sri, 444 + Spiral Sisters",
+    "venue_id": "elsewhere",
+    "venue_name": "Elsewhere",
+    "date": "2027-01-02",
+    "time_start": "23:00",
+    "description": "A club night of global and diasporic sounds with Armana Khan and friends.",
+    "url": "https://www.eventbrite.com/e/armana-khan-friends-w-amarji-king-sri-444-spiral-sisters-tickets-2003466515279",
+    "format": "music",
+    "interest_score": 2,
+    "tags": [],
+    "matched_categories": [
+      "World Music & Global Traditions"
+    ],
+    "source_agent": "aggregator:web-sweep",
+    "status": "staged",
+    "discovered_at": "2026-12-30T08:27:04.229Z"
   }
 ]

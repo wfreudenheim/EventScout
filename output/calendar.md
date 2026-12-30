@@ -1,73 +1,8 @@
 # NYC Event Scout — Upcoming Events
 
-Generated: Sunday, December 27, 2026
+Generated: Wednesday, December 30, 2026
 Window: next 6 weeks | Min score: 2
-Total events: 243
-
----
-
-## Sunday, December 27
-
-### Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | First Set 🆕
-●●●●○ Terraza 7 `music`
-`World Music & Global Traditions` `Sound & Music`
-> Latin Grammy-nominated Caracas Trio performs Venezuelan jazz.
-[View event](https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-first-set-2)
-
-### Caracas Trio | Venezuelan Jazz | Latin Grammy Nominated | Second Set 🆕
-●●●●○ Terraza 7 `music`
-`World Music & Global Traditions` `Sound & Music`
-> Latin Grammy-nominated Caracas Trio performs Venezuelan jazz, second set.
-[View event](https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-second-set-2)
-
-### The Four Horsemen of the Apocalypse (35mm) 🆕
-●●○○○ Museum of the Moving Image — 12:15 `screening`
-`Film & Cinema`
-> Vincente Minnelli's drama starring Glenn Ford as an Argentinean rancher who moves to Europe and joins the French Resistance; part of The Minnellis ret...
-[View event](https://movingimage.us/calendar/)
-
----
-
-## Monday, December 28
-
-### Maestro Román Díaz & La Rumba de los Lunes 🆕
-●●●●○ Terraza 7 `music`
-`World Music & Global Traditions`
-> Weekly Monday-night Cuban rumba session led by master percussionist Román Díaz.
-[View event](https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-4)
-
-### OPEN VCR Night 🆕
-●●●○○ Wonderville — 19:00–22:00 `screening`
-`Art & Technology`
-> A communal VHS-watching night at Wonderville where attendees bring and share analog video tapes.
-[View event](https://www.wonderville.nyc/events/openvcrnight-12-28-26)
-
-### E.T. the Extra-Terrestrial (Practical Magic series) 🆕
-●●○○○ Museum of the Moving Image — 00:00 | free for members `screening`
-`Film & Cinema`
-> Spielberg's sci-fi classic on the big screen as part of MoMI's Practical Magic repertory series. Runs through Dec 31.
-[View event](https://movingimage.org/)
-
-### THE FORT90 BROADCAST SYSTEM presents: "IT'S STILL DEAN-MAS TO ME DAMNIT" 🆕
-●●○○○ Wonderville — 22:00 | varies `other`
-`Art & Technology`
-> A public-access-style broadcast/variety night at Wonderville from the Fort90 Broadcast System collective, playing on holiday-themed parody programming...
-[View event](https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-28-26)
-
----
-
-## Tuesday, December 29
-
-### Fredy Guzmán & Chacra Blues — Peruvian Folk & Rock 🆕
-●●●○○ Terraza 7 | varies `music`
-`World Music & Global Traditions`
-> Fredy Guzmán & Chacra Blues perform Peruvian folk and rock across two sets.
-[View event](https://www.terraza7.com/detalles-y-registro/fredy-guzman-chacra-blues-peruvian-folk-rock-first-set-1)
-
-### '80s Getaway Marathon 🆕
-●●○○○ Museum of the Moving Image | varies `screening`
-`Film & Cinema`
-> All-day marathon of six beloved 1980s films, from The Great Muppet Caper to Risky Business, screened back-to-back.
+Total events: 271
 
 ---
 
@@ -84,6 +19,12 @@ Total events: 243
 `Sound & Music`
 > A club bill led by hyperpop/experimental producer Dylan Brady (100 gecs) alongside Nick Leon and monica.com, taking over the full venue.
 [View event](https://www.elsewhere.club/events/2004655022135)
+
+### Hans Tammen's Laschamps Excursion for Third Eye Orchestra – Ideas, history and influences 🆕
+●●●○○ Harvestworks `talk`
+`Sound & Music` `Art & Technology`
+> A lecture by composer Hans Tammen on the ideas, history, and influences behind his Laschamps Excursion for Third Eye Orchestra, an experimental large-...
+[View event](https://www.harvestworks.org/event/hans-tammens-laschamps-excursion-for-third-eye-orchestra-ideas-history-and-influences/)
 
 ### Killer Queen Open Hive Night 🆕
 ●●○○○ Wonderville — 20:00 `other`
@@ -221,6 +162,29 @@ Total events: 243
 > Guided sound meditation session led by Samer Ghadry in the Sound Room.
 [View event](https://link.dice.fm/m7baf70b6bfa)
 
+### 2001: A Space Odyssey (35mm) 🆕
+●●○○○ Nitehawk Cinema | varies `screening`
+`Worldbuilding & Speculative Design` `Film & Cinema`
+> 35mm screening of Kubrick's sci-fi classic as part of Nitehawk's 'The Story Continues' double-feature series pairing films with their decades-later se...
+
+### KQ Wonderville Monthly BYOT (Bring Your Own Team)! 🆕
+●●○○○ Wonderville — 14:00–18:00 `other`
+`Games & Interactive`
+> Monthly team-based Killer Queen cabinet tournament at Wonderville where players bring their own teams to compete.
+[View event](https://www.wonderville.nyc/events/kq-monthly-byot-1-2-27)
+
+### Growl ARCADE 🆕
+●●○○○ Wonderville — 20:00 `music`
+`Sound & Music` `Games & Interactive`
+> A Growl-branded arcade/music night at Wonderville combining DJ sets with the venue's indie arcade cabinets.
+[View event](https://www.wonderville.nyc/events/growl-arcade-1-2-26)
+
+### Armana Khan & Friends w/ Amarji King, Sri, 444 + Spiral Sisters 🆕
+●●○○○ Elsewhere — 23:00 `music`
+`World Music & Global Traditions`
+> A club night of global and diasporic sounds with Armana Khan and friends.
+[View event](https://www.eventbrite.com/e/armana-khan-friends-w-amarji-king-sri-444-spiral-sisters-tickets-2003466515279)
+
 ---
 
 ## Sunday, January 3
@@ -270,6 +234,11 @@ Total events: 243
 `World Music & Global Traditions` `Sound & Music`
 > Bassist John Benítez & The Revolution perform one set of Latin jazz, followed by an open jam session.
 [View event](https://www.terraza7.com/detalles-y-registro/john-benitez-the-revolution-latin-jazz-one-set-only-followed-by-a-jam-session)
+
+### Imitation of Life (final performances) 🆕
+●●●○○ The Shed | varies `performance`
+`Contemporary Art`
+> Final weekend of this reimagining of Fannie Hurst's story, with choreography by Baye & Asa and costumes by Qween Jean.
 
 ### Goddesses in the Machine: Fashion in American Silent Film 🆕
 ●●○○○ Bard Graduate Center | varies `gallery`
@@ -353,6 +322,23 @@ Total events: 243
 `Film & Cinema`
 > Screening of All of a Sudden followed by a Q&A with stars Virginie Efira and Tao Okamoto.
 [View event](https://filmforum.org/events/event/all-of-a-sudden-january-6)
+
+### Neo Tokyo & Goku: Midnight Eye (Anime After Dark) 🆕
+●●○○○ Nitehawk Cinema | varies `screening`
+`Experimental Animation & Moving Image`
+> Madhouse double feature kicking off Nitehawk's 2027 Anime After Dark series.
+
+### Killer Queen Open Hive Night 🆕
+●●○○○ Wonderville — 20:00 `other`
+`Games & Interactive`
+> A drop-in open-play community night for the four-player arcade cabinet game Killer Queen at Wonderville.
+[View event](https://www.wonderville.nyc/events/kq-open-hive-night-1-6-27)
+
+### NYSERDA Buildings of Excellence Round Seven Webinar 🆕
+●●○○○ Center for Architecture / AIA New York — 10:00–11:00 `talk`
+`Architecture & Urbanism`
+> A webinar with NYSERDA introducing Round Seven of the Buildings of Excellence Competition, which is open and accepting proposals through January 20, 2...
+[View event](https://calendar.aiany.org/2027/01/06/nyserda-buildings-of-excellence-round-seven-webinar/)
 
 ---
 
@@ -495,9 +481,25 @@ Total events: 243
 > A conspiracy conference where five free-thinking comedians will connect dots that you never knew existed.
 [View event](https://www.eventbrite.com/e/the-earth-is-flat-and-other-facts-tickets-2005666093276)
 
+### Beyond the Black Rainbow 🆕
+●●○○○ Nitehawk Cinema | varies `screening`
+`Worldbuilding & Speculative Design` `Film & Cinema`
+> Midnite screening of Panos Cosmatos's (Mandy) psychedelic sci-fi cult film, Nitehawk's first midnite movie of 2027.
+
+### ICONS by Jill Steinberg 🆕
+●●○○○ National Sawdust — 18:00 `opening`
+`Contemporary Art`
+> Fifteen years of Jill Steinberg's photographic work captured primarily at National Sawdust and other stages (Barbican, Park Avenue Armory, Kennedy Cen...
+[View event](https://www.nationalsawdust.org/event/icons-by-jill-steinberg)
+
 ---
 
 ## Saturday, January 9
+
+### hardcore echoes 🆕
+●●●●● Onassis ONX — 19:30 | varies `performance`
+`Contemporary Art` `Philosophy & Critical Theory`
+> Ioanna Paraskevopoulou's sonic/choreographic piece collecting the lived memories of workers in now-fading hand-crafts (weaving, spinning, knitting); t...
 
 ### LaJuné McMillian: To See for Oneself 🆕
 ●●●●○ bitforms gallery `gallery`
@@ -517,6 +519,12 @@ Total events: 243
 > MONECO performs chicha peruana, the psychedelic Peruvian cumbia tradition, across two sets.
 [View event](https://www.terraza7.com/detalles-y-registro/moneco-chicha-peruana-first-set-9)
 
+### Dance and Performance 🆕
+●●●●○ The Helix Center | free `talk`
+`Philosophy & Critical Theory` `Neuroscience, AI & Cognitive Science` `Contemporary Art`
+> A free interdisciplinary roundtable exploring movement, dance, and performance beyond ballet and commercial forms, examining the place of language, co...
+[View event](https://www.helixcenter.org/roundtables/dance-and-performance/)
+
 ### Community Synth Jam 🆕
 ●●●○○ Recess `music`
 `Sound & Music` `Hackerspaces & Creative Tech`
@@ -535,6 +543,11 @@ Total events: 243
 > Turkish actor and singer Mert Firat performs a concert of beloved songs ("Sevdigimiz Sarkilar"), drawing on his Turkish, Circassian, and Arab heritage...
 [View event](https://dromnyc.com/event/mert-firat-sevdigimiz-sarkilar/)
 
+### Architecture Tours 🆕
+●●○○○ Guggenheim — 13:45–14:45 | varies `tour`
+`Architecture & Urbanism`
+> Hour-long docent tour of the Guggenheim's Frank Lloyd Wright building, covering its history, structure, and materials.
+
 ---
 
 ## Sunday, January 10
@@ -543,6 +556,11 @@ Total events: 243
 ●●●○○ Japan Society | varies `gallery`
 `Contemporary Art` `Language & Culture`
 > First New York solo museum exhibition of Japanese painter Gen'ichiro Inokuma's twenty years in the city, tracing his exchanges with Jasper Johns, Mark...
+
+### Works & Process: Hudson Valley Shakespeare — The Minotaur 🆕
+●●●○○ Guggenheim — 19:00–20:15 | varies `performance`
+`Contemporary Art`
+> First look at The Minotaur, a new contemporary take on the myth by playwright Luis Quintero with director Lisa Peterson, developed at Eugene O'Neill T...
 
 ### Gen'ichirō Inokuma's NYC Salon 🆕
 ●●○○○ Japan Society | varies `gallery`
@@ -560,9 +578,20 @@ Total events: 243
 > Vocalist Magos Herrera presents a personal tribute to bossa nova composer Antonio Carlos Jobim on what would have been his 100th birthday, joined by M...
 [View event](https://www.nationalsawdust.org/event/magos-herrera-presents-antonio-carlos-jobim-tribute-with-special-guest-monica-salmaso-1-11-2027)
 
+### 2010: The Year We Make Contact (35mm) 🆕
+●●○○○ Nitehawk Cinema | varies `screening`
+`Worldbuilding & Speculative Design` `Film & Cinema`
+> 35mm screening of the 2001 sequel, part of Nitehawk's 'The Story Continues' series.
+
 ---
 
 ## Tuesday, January 12
+
+### "Other Subjects of Desire": Johanna Hedva and Elvia Wilk in Conversation with Ben Eastham 🆕
+●●●●● e-flux — 19:00 `talk`
+`Philosophy & Critical Theory` `Climate & Environment`
+> Writers Johanna Hedva and Elvia Wilk -- both known for work spanning critical theory, illness and embodiment, and speculative fiction -- discuss their...
+[View event](https://www.eventbrite.com/e/other-subjects-of-desire-tickets-2008151382844)
 
 ### Inside PROTOTYPE 2027—A Conversation with OperaWire 🆕
 ●●●○○ National Sawdust — 19:30 `talk`
@@ -575,6 +604,12 @@ Total events: 243
 `Contemporary Art`
 > A Festival presented by Pioneers Go East Collective: Gian Marco Riccardo Lo Forte, Remi Harris, Philip Treviño, and Alexa Grae
 [View event](https://www.eventbrite.com/e/out-front-fest-2027-presenting-ching-i-chang-tristan-koepke-tickets-2003307739376)
+
+### gentle—noise 🆕
+●●●○○ Public Records — 19:00 `music`
+`Sound & Music`
+> Noise and experimental-sound event in the Sound Room, part of Public Records' sonically-immersive programming.
+[View event](https://luma.com/gentle-2jln)
 
 ### Collective Radiance: Damon Locks Black Monument Ensemble / Jimetta Rose Presents MettaSun / Victor Campbell / Aja Monet (Winter Jazzfest) 🆕
 ●●○○○ Roulette — 18:30 | $45-50 `music`
@@ -597,6 +632,11 @@ Total events: 243
 `World Music & Global Traditions`
 > A Silkroad Ensemble showcase featuring Japanese taiko/shakuhachi artist Kaoru Watanabe and Lebanese violinist-composer Layale Chaker in an intimate se...
 [View event](https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-kaoru-watanabe-and-layale-chaker)
+
+### Anima Mundi 🆕
+●●●●● La MaMa | varies `performance`
+`Contemporary Art` `Philosophy & Critical Theory` `Sound & Music`
+> Degenerate Arts Ensemble's modern animist epic fusing visceral movement, live music and cinematic projected imagery, inspired by ancient ritual and Ja...
 
 ### Under the Radar: Symara Sarai: Angelic Architectures 🆕
 ●●●●○ Abrons Arts Center `performance`
@@ -634,6 +674,12 @@ Total events: 243
 > A birthday celebration for free-jazz bassist William Parker, opening with a trio featuring drummer Hamid Drake and saxophonist Shabaka, alongside sets...
 [View event](https://roulette.org/event/william-parkers-75th-birthday-celebration/)
 
+### Ara Dinkjian & The New York Gypsy All-Stars 🆕
+●●●●○ DROM — 18:30 `music`
+`World Music & Global Traditions`
+> World-renowned oud master Ara Dinkjian takes the stage with his quartet alongside the New York Gypsy All-Stars at DROM, for an evening of global music...
+[View event](https://dromnyc.com/event/ara-dinkjian-the-new-york-gypsy-all-stars/)
+
 ### Teju Cole: AICA-USA Kippy Stroud Distinguished Critic Lecture 🆕
 ●●●○○ Vera List Center for Art and Politics | free `talk`
 `Contemporary Art` `Philosophy & Critical Theory`
@@ -664,11 +710,22 @@ Total events: 243
 > Jacy Mairs' feature debut Trash Baby screens as the first Future of Film is Female selection of 2027, followed by a director Q&A.
 [View event](https://nitehawkcinema.com)
 
+### BALA BILA 🆕
+●●●○○ Joe's Pub — 21:30 | varies `music`
+`World Music & Global Traditions`
+> Balla Kouyate (Mali) and Matchume Zango (Mozambique) bring West and East African musical traditions — balafon, timbila, mbira, xitende — into kinetic ...
+
 ### Richard Pryor: Live on the Sunset Strip (35mm) 🆕
 ●●○○○ Nitehawk Cinema | varies `screening`
 `Film & Cinema`
 > ADVENTURES IN BLACK CINEMA: Richard Pryor returns to the stage after his near-fatal accident.
 [View event](https://nitehawkcinema.com)
+
+### Killer Queen Open Hive Night 🆕
+●●○○○ Wonderville — 20:00 `other`
+`Games & Interactive`
+> A drop-in open-play community night for the four-player arcade cabinet game Killer Queen at Wonderville.
+[View event](https://www.wonderville.nyc/events/kq-open-hive-night-1-13-27)
 
 ---
 
@@ -855,6 +912,12 @@ Total events: 243
 > A streaming presentation at La MaMa themed around the concept of the world-soul (anima mundi), part of the venue's winter 2027 season.
 [View event](https://lamama.org/anima-mundi/)
 
+### Book Release: Sonic Dissent on Rivington Street — ABC No Rio Hardcore Punk Matinees 1989-2016 🆕
+●●○○○ Museum of Reclaimed Urban Space — 19:00 `reading`
+`Sound & Music`
+> Celebration of the release of Freddy Alva's book Sonic Dissent, a deep dive into ABC No Rio's NYC punk and DIY history, featuring a panel discussion a...
+[View event](https://morusnyc.org/book-release-event-sonic-dissent-on-rivington-street-abc-no-rio-hardcore-punk-matinees-1989-2016/)
+
 ---
 
 ## Saturday, January 16
@@ -906,6 +969,12 @@ Total events: 243
 `World Music & Global Traditions`
 > Ethiopian-Israeli singer Gili Yalo blends traditional Ethiopian music with soul and funk.
 [View event](https://link.dice.fm/Uc8560ff250d)
+
+### Listening Party & Talk on Barbara Dane w/ Music Writer Jenn Pelly 🆕
+●●○○○ Interference Archive — 19:00 | free `talk`
+`Sound & Music`
+> A listening party and talk centered on folk singer and activist Barbara Dane, examining her role in the international protest-song movement (including...
+[View event](https://interferencearchive.org/event/listening-party-talk-on-barbara-dane-w-music-writer-jenn-pelly/)
 
 ---
 
@@ -1051,6 +1120,11 @@ Total events: 243
 `Film & Cinema` `Language & Culture`
 > An encounter between a filmmaker and a former student activist sets in motion a dreamlike unraveling of history, memory, and identity; Thai director A...
 [View event](https://uniondocs.org/events/category/screenings-events/)
+
+### Late Shift: Kelly Moran 🆕
+●●●●● Guggenheim — 18:30–21:00 | varies `performance`
+`Sound & Music` `Art & Technology`
+> Monthly after-hours series in the Guggenheim rotunda; NY composer/pianist Kelly Moran builds shimmering soundscapes live on piano, electronics, and cu...
 
 ### The Seen and the Unseen: An Evening of Two Visionary Chamber Operas About Women Who Listen for Voices the World Cannot Yet Hear 🆕
 ●●●●○ National Sawdust `performance`
@@ -1212,6 +1286,12 @@ Total events: 243
 > Part of a five-film Nuri Bilge Ceylan retrospective.
 [View event](https://asiasociety.org/new-york)
 
+### Under the Radar: Symara Sarai: Angelic Architectures 🆕
+●●●●○ Abrons Arts Center `performance`
+`Contemporary Art`
+> A performance work presented as part of the Under the Radar festival at Abrons Arts Center, running January 13-23, 2027. Title suggests an interdiscip...
+[View event](https://abronsartscenter.org/programs/UTR-angelic-architectures)
+
 ### Caamaño & Ameixeiras (WMI) 🆕
 ●●●○○ Joe's Pub — 19:00 `music`
 `world_music`
@@ -1275,6 +1355,12 @@ Total events: 243
 > Palme d'Or winner following a landlord and former actor at a mountaintop hotel, part of a retrospective of Ceylan's work.
 [View event](https://asiasociety.org)
 
+### Intro to Close Reading 🆕
+●●○○○ Index Space `workshop`
+`Language & Culture`
+> A workshop in close-reading practice hosted by Grace Perri Barnes at Index Greenpoint, part of Index's peer-led public programming.
+[View event](https://www.index-space.org/programming/intro-to-close-reading-evt-vQDRxMP6k2CR5wE?view=list)
+
 ---
 
 ## Monday, January 25
@@ -1284,6 +1370,11 @@ Total events: 243
 `Contemporary Art` `Sound & Music`
 > Two-week residency with invited artists Bria Bacon, Dorchel Haqq, and GENG PTP exploring labor, silent rage, and improvisational dance. Runs Jan 25-Fe...
 [View event](https://performancespacenewyork.org)
+
+### ENONGO (w/ Q&A) 🆕
+●●●●○ Nitehawk Cinema | varies `screening`
+`Experimental Animation & Moving Image` `Sound & Music` `Film & Cinema`
+> Award-winning animation-documentary hybrid about rapper, producer and PhD candidate Enongo Lumumba-Kasongo (SAMMUS), followed by a director Q&A.
 
 ### Seminar 9: Intelligencemaxxing 🆕
 ●●●○○ Vera List Center for Art and Politics | free `talk`
@@ -1591,10 +1682,71 @@ Total events: 243
 
 ## Sunday, February 7
 
+### Musical Fabric Interfaces 🆕
+●●●●○ Index Space `workshop`
+`Art & Technology` `Sound & Music`
+> A session hosted by Craftwork at Index Greenpoint exploring interactive fabric-based musical interfaces — an interdisciplinary mix of textile craft, e...
+[View event](https://www.index-space.org/programming/musical-fabric-interfaces-evt-AtlIP8G8FzW09cz?view=list)
+
 ### Consejos de las Estrellas 🆕
 ●●●○○ Creative Time | free `gallery`
 `Contemporary Art`
 > A new public art commission by Guadalupe Maravilla, on view at Synod Hall at the Cathedral of St. John the Divine from December 17, 2026 through Febru...
 [View event](https://creativetime.org/projects/guadalupe-maravilla-consejos-de-las-estrellas/)
+
+---
+
+## Monday, February 8
+
+### From Lab to Market: The Deep Tech Landscape Today 🆕
+●●●○○ New York Academy of Sciences | free (members) `talk`
+`Climate & Environment`
+> A virtual talk on the current deep tech investment and commercialization landscape.
+[View event](https://www.nyas.org/shaping-science/events/from-lab-to-market-the-deep-tech-landscape-today)
+
+### Homeroom: Artists Against the Bomb 🆕
+●●●○○ MoMA PS1 `gallery`
+`Contemporary Art` `Science & Technology Studies / History of Science`
+> An international artistic campaign (AATB) supporting the abolition of nuclear weapons presents posters, design, film, photography, literature, music, ...
+[View event](https://www.momaps1.org/en/programs/838-homeroom-artists-against-the-bomb)
+
+### Teresa Margolles: En el Lugar de los Hechos (At the Scene) 🆕
+●●●○○ MoMA PS1 `gallery`
+`Contemporary Art`
+> Forensic pathologist-trained artist Teresa Margolles examines transnational violence and the US-Mexico border through site-responsive interventions an...
+[View event](https://www.momaps1.org/en/programs/760-teresa-margolles)
+
+---
+
+## Wednesday, February 10
+
+### National Sawdust and New Sounds Live Present: Silkroad Up-Close featuring Shawn Conley and Kinan Azmeh Trio 🆕
+●●●●● National Sawdust — 19:30 `music`
+`World Music & Global Traditions`
+> A Silkroad Ensemble showcase featuring bassist Shawn Conley and Syrian clarinetist Kinan Azmeh's trio in an intimate exploration of their musical line...
+[View event](https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shawn-conley-and-kinan-azmeh-trio)
+
+### National Sawdust Presents: Silkroad Up-Close Featuring Shawn Conley and Kinan Azmeh Trio 🆕
+●●●●○ National Sawdust `music`
+`World Music & Global Traditions`
+> An intimate Silkroad Ensemble showcase featuring bassist Shawn Conley and the Kinan Azmeh Trio, led by Syrian clarinetist Kinan Azmeh, tracing global ...
+[View event](https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-shawn-conley-and-kinan-azmeh-trio)
+
+### Shane Parish – 'Autechre Guitar' 🆕
+●●●●○ Public Records — 19:00 `music`
+`Sound & Music` `Art & Technology`
+> Guitarist Shane Parish performs solo guitar arrangements of tracks by seminal experimental electronic duo Autechre.
+[View event](https://link.dice.fm/Bd3266e56f72)
+
+### EmYouEsEyeSee 🆕
+●●●○○ Issue Project Room `performance`
+`Sound & Music`
+> Tribute to composer/cornetist Butch Morris on what would be his 80th birthday, reviving his Conduction #141 with original Sound Infusion Orchestra mem...
+
+### Monthly Jazz Jam | Queens of February: Ida Cox, Nancy Wilson & Nina Simone 🆕
+●●●○○ Flushing Town Hall `music`
+`Sound & Music` `World Music & Global Traditions`
+> A jazz jam celebrating February-born legends Ida Cox, Nancy Wilson, Nina Simone, and Lil Hardin Armstrong, led by Carol Sudhalter.
+[View event](https://www.flushingtownhall.org/show-details/monthly-jazz-jam-queens-of-february)
 
 ---
